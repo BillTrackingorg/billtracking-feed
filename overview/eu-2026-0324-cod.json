@@ -1,4 +1,10 @@
 {
+ "committees": [
+  {
+   "code": "EMPL",
+   "name": "Employment and Social Affairs"
+  }
+ ],
  "start": {
   "kind": "proposed",
   "on": "2026-10-22"
