@@ -6,6 +6,10 @@
   }
  ],
  "lead": "Johan Van Overtveldt (ECR)",
+ "start": {
+  "kind": "proposed",
+  "on": "2025-12-10"
+ },
  "status": {
   "closed": false
  },

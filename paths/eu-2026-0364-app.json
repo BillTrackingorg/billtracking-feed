@@ -5,7 +5,7 @@
  "year": "2026",
  "number": "0364",
  "ptype": "APP",
- "built_at": "2026-11-26T23:56:21+00:00",
+ "built_at": "2026-11-29T12:39:31+00:00",
  "source": "oeil-key-events",
  "source_count": 1,
  "holds_full_record": true,
@@ -18,8 +18,8 @@
    "date": "2026-11-18",
    "text": "Preparatory document",
    "doc": "COM(2026)0637",
-   "family": null,
-   "label": null,
+   "family": "proposed",
+   "label": "Preparatory document",
    "tally": null,
    "method_note": null,
    "review_note": null,
@@ -27,7 +27,7 @@
    "spine": true,
    "subordinate": null,
    "key": "1-fc47e817ee25e624",
-   "emoji": null
+   "emoji": "📋"
   }
  ]
 }
