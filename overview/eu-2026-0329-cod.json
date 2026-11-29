@@ -1,4 +1,10 @@
 {
+ "committees": [
+  {
+   "code": "CULT",
+   "name": "Culture and Education"
+  }
+ ],
  "start": {
   "kind": "proposed",
   "on": "2026-10-23"
