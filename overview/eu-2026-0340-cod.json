@@ -1,4 +1,10 @@
 {
+ "committees": [
+  {
+   "code": "LIBE",
+   "name": "Civil Liberties, Justice and Home Affairs"
+  }
+ ],
  "start": {
   "kind": "proposed",
   "on": "2026-10-27"
