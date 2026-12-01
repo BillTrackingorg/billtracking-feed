@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "ssju00",
+      "name": "Judiciary"
+    }
+  ],
+  "congress": 119,
+  "lead": "Sen. John Cornyn (R-TX)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-04-27"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}
