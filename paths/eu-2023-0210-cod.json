@@ -5,9 +5,9 @@
  "year": "2023",
  "number": "0210",
  "ptype": "COD",
- "built_at": "2026-11-29T08:52:52+00:00",
+ "built_at": "2026-12-02T11:15:38+00:00",
  "source": "oeil-key-events",
- "source_count": 12,
+ "source_count": 13,
  "holds_full_record": true,
  "overrides_applied": null,
  "texture_count": 13,
@@ -438,6 +438,22 @@
    "subordinate": null,
    "key": "1-d09c6734e926b9a9",
    "emoji": null
+  },
+  {
+   "order": 25,
+   "date": "2026-12-01",
+   "text": "Vote in committee, 2nd reading",
+   "doc": null,
+   "family": "committee_recommendation_r2",
+   "label": "Lead committee adopted its 2nd-reading recommendation",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-f172d612cdbfa0f1",
+   "emoji": "🗳️"
   }
  ]
 }
