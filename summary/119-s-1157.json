@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-02T08:51:07Z",
+  "summary": {
+    "ai": {
+      "fp": "2c28e1db44b370f7ccc831e470116dc83cf065994b1869a9606d1e52a7c63e6d",
+      "model": "claude-haiku-5-5",
+      "text": "The Women and Lung Cancer Research and Preventive Services Act of 2025 asks the Department of Health and Human Services (HHS) to review federal work on lung cancer and update it where needed. The focus is on women and certain other groups, such as people aged 50 to 80 who have a history of smoking.\n\nAs part of the review, HHS must look at the research that already exists and identify where knowledge is missing. It must also look for new chances to work with other groups on research into what causes lung cancer and on improving prevention, screening, diagnosis, and treatment. In addition, HHS must assess current public health approaches to lung cancer screening and diagnosis, including whether the public needs more awareness.\n\nHHS must then report the results to Congress. The report must include any knowledge gaps it finds, any changes it makes to federal activities as a result, and recommendations for other changes."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Women and Lung Cancer Research and Preventive Services Act of 2025\nThis bill requires the Department of Health and Human Services (HHS) to conduct an interagency review and, as necessary, update federal activities related to lung cancer research, prevention, diagnosis, and treatment with respect to women and certain other populations (e.g., individuals aged 50-80 with a history of smoking).\nThe review must\nanalyze existing research and current knowledge gaps;\nidentify new opportunities for collaborative research to determine the causes of lung cancer and advance prevention, screening, diagnosis, and treatment; and\nassess current public health strategies for lung cancer screening and diagnosis, including the need for more public awareness.\nHHS must report to Congress on the results of the review, including any identified knowledge gaps, resulting changes to federal activities, and recommendations for other changes.",
+    "version": "Passed Senate"
+  },
+  "v": 1
+}

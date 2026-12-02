@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-02T08:51:08Z",
+  "summary": {
+    "ai": {
+      "fp": "1667f8931bab44066a362bf5201b76d2877435c114b2ae4c79dffbf726bc7c65",
+      "model": "claude-haiku-5-5",
+      "text": "The Promoting Police Leadership Act would have the Department of Justice create or find training courses for police commanders, meaning state, local, or tribal officers who manage or oversee law enforcement operations in a part of their jurisdiction. The courses would cover leadership and strategic thinking, responding to and managing critical incidents, risk management, officer wellness, using data to analyze and guide policing, making decisions based on evidence, and building trust with the community.\n\nIn developing these courses, the Department of Justice would be required to consult with state and local police agencies, police organizations and fraternal associations, universities that have relevant enforcement or leadership programs, and other groups. The department would also have to set up a process for certifying training programs that include these courses.\n\nFinally, the Government Accountability Office would review how the courses are developed and identified and how training programs are certified, and report on that review."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Promoting Police Leadership Act\nThis bill directs the Department of Justice (DOJ) to develop training curricula or identify existing training curricula for command-level personnel related to leadership and strategic thinking, critical incident response and management, risk management, officer wellness, data analysis and data-driven policing tactics, evidence-based decision-making, and building community trust. The term command-level personnel means state, local, or tribal law enforcement officers whose responsibilities include managing, directing, or overseeing law enforcement operations in a geographic subunit of the jurisdiction.\nIn developing and identifying curricula, the bill requires DOJ to consult with relevant state and local law enforcement agencies, organizations and fraternal associations, universities with appropriate enforcement or leadership programs, and other entities. DOJ must also develop a process for certifying training programs that include the curricula.\nFinally, the bill requires the Government Accountability Office to review and report on the process for developing and identifying curricula and the certification of training programs.",
+    "version": "Passed Senate"
+  },
+  "v": 1
+}

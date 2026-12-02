@@ -1,0 +1,21 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "ssju00",
+      "name": "Judiciary"
+    }
+  ],
+  "congress": 119,
+  "lead": "Sen. Jeanne Shaheen (D-NH)",
+  "start": {
+    "kind": "submitted",
+    "on": "2026-11-20"
+  },
+  "status": {
+    "closed": true,
+    "how": "agreed",
+    "on": "2026-11-30"
+  },
+  "v": 1
+}

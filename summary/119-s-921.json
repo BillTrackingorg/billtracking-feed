@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-02T08:50:01Z",
+  "summary": {
+    "ai": {
+      "fp": "f7f4ceb46355016168d6af6d147be5f5f3a364f1d0685eb42995ea498be49779",
+      "model": "claude-haiku-5-5",
+      "text": "This bill, called Tyler's Law, asks the Substance Abuse and Mental Health Services Administration (SAMHSA) to study whether hospital emergency departments should test patients for fentanyl or related substances when they come in with an overdose. The study would look at how often emergency departments currently run these tests, what resources it would take to add them, and how such testing could affect patients.\n\nAfter the study is finished, SAMHSA must issue guidance within nine months, based on what it found. That guidance would address whether testing for fentanyl or related substances should become a routine step for patients who have overdosed. It would also explain how to make sure doctors and other clinicians know which substances are covered by the routine drug tests they use. In addition, the guidance would cover how this testing might affect a patient's future risk of overdose and other health outcomes, and what federal resources are available to help emergency departments carry out this kind of testing."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Tyler’s Law\nThis bill requires the Substance Abuse and Mental Health Services Administration (SAMHSA) to complete a study and issue guidance on hospital emergency departments testing for fentanyl or fentanyl-related substances when a patient is experiencing an overdose.\nSpecifically, SAMHSA must study topics including how frequently hospital emergency departments test for fentanyl or related substances in patients experiencing an overdose, the resources necessary to implement such testing, and how such testing may impact patients.\nWithin nine months after the study’s completion and based on its results, SAMHSA must issue guidance regarding (1) whether hospital emergency departments should implement testing for fentanyl or related substances as a routine procedure for patients experiencing an overdose, (2) how to ensure clinicians know which substances they are testing for in routine drug tests, (3) how such testing may affect the future risk of overdose and other health outcomes, and (4) available federal resources to assist hospital emergency departments in implementing testing for fentanyl or related substances.",
+    "version": "Passed Senate"
+  },
+  "v": 1
+}
