@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "5235",
- "built_at": "2026-12-02T08:51:45+00:00",
- "source_count": 19,
+ "built_at": "2026-12-03T11:24:55+00:00",
+ "source_count": 21,
  "holds_full_record": true,
  "entries": [
   {
@@ -345,6 +345,26 @@
    "qualified": null,
    "lead": false,
    "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 17,
+   "date": "2026-12-02",
+   "text": "Presented to President.",
+   "core": "Presented to President",
+   "code": "28000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "presented",
+   "label": "Presented to President",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-3ffde6eb54c6ce71",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "📌",
    "vote": null
   }
  ]

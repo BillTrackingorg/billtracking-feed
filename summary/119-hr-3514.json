@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-03T11:24:35Z",
+  "summary": {
+    "ai": {
+      "fp": "240af33d3777acd79fba47c29d3b4e3399759c36419aca29d6f0ef1950e5c40b",
+      "model": "claude-haiku-5-5",
+      "text": "This bill sets rules for how Medicare Advantage plans handle prior authorization, which is the process where a plan must approve a treatment or service before it will cover it. Under the bill, these plans must run an electronic prior authorization system that meets set standards. They must also meet other standards on how good and how fast their decisions are, as set by the Centers for Medicare & Medicaid Services (CMS).\n\nEach year, plans must send certain prior authorization information to CMS, which will make it public. That information includes the percentage of requests that are approved and the average time it takes to get a response.\n\nCMS and the Office of the National Coordinator for Health Information Technology must also publish a report on the company's website. The report will look at the information plans send in, whether real-time decisions on prior authorization requests are workable, and how decisions made using artificial intelligence affect patients' access to care."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Improving Seniors' Timely Access to Care Act of 2025\nThis bill establishes several requirements and standards relating to prior authorization processes under Medicare Advantage (MA) plans.\nSpecifically, MA plans must (1) establish an electronic prior authorization program that meets specified standards; (2) annually submit to the CMS for publication specified prior authorization information, including the percentage of requests approved and the average response time; and (3) meet other standards, as set by the Centers for Medicare & Medicaid Services (CMS), relating to the quality and timeliness of prior authorization determinations.\nThe CMS and the Office of the National Coordinator for Health Information Technology must publish on the CMS' website a report that analyzes the information received from MA plans, the feasibility of implementing real-time decision making with respect to prior authorization requests, and the impact of decisions that are made using artificial intelligence on patient access.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

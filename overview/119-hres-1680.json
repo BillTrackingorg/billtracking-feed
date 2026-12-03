@@ -1,0 +1,15 @@
+{
+  "committees": [],
+  "congress": 119,
+  "lead": "Rep. Nicholas Langworthy (R-NY)",
+  "start": {
+    "kind": "submitted",
+    "on": "2026-12-01"
+  },
+  "status": {
+    "closed": true,
+    "how": "agreed",
+    "on": "2026-12-01"
+  },
+  "v": 1
+}

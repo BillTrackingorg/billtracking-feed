@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsju00",
+      "name": "Judiciary"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. John Rutherford (R-FL)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-06-29"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

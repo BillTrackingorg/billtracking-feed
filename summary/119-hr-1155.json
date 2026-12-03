@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-03T11:24:34Z",
+  "summary": {
+    "ai": {
+      "fp": "87585f5733ddc391d613ce154968ca6da643ebe2ce42dbe265c2ab6a7723fd12",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would require the Department of the Treasury to set up a process that lets an eligible taxpayer choose to have a replacement for a lost or stolen federal tax refund sent by direct deposit. The refund was originally issued as a paper check. Right now, people who are eligible for a replacement of a lost or stolen refund check usually receive another paper check."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Recovery of Stolen Checks Act\nThis bill requires the Department of the Treasury to establish procedures that allow an eligible taxpayer to elect to receive by direct deposit a replacement of a federal tax refund amount that was originally issued as a paper check and was lost or stolen. (Currently, taxpayers eligible to receive a replacement of a lost or stolen federal tax refund check are generally issued another paper check.)",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

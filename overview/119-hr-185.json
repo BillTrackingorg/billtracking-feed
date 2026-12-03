@@ -1,0 +1,119 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hswm00",
+      "name": "Ways and Means"
+    },
+    {
+      "chamber": "House",
+      "code": "hsag00",
+      "name": "Agriculture"
+    },
+    {
+      "chamber": "House",
+      "code": "hsas00",
+      "name": "Armed Services"
+    },
+    {
+      "chamber": "House",
+      "code": "hsvr00",
+      "name": "Veterans' Affairs"
+    },
+    {
+      "chamber": "House",
+      "code": "hsgo00",
+      "name": "Oversight and Government Reform"
+    },
+    {
+      "chamber": "House",
+      "code": "hlig00",
+      "name": "Intelligence (Permanent Select)"
+    },
+    {
+      "chamber": "House",
+      "code": "hsfa00",
+      "name": "Foreign Affairs"
+    },
+    {
+      "chamber": "House",
+      "code": "hsed00",
+      "name": "Education and Workforce"
+    },
+    {
+      "chamber": "House",
+      "code": "hssm00",
+      "name": "Small Business"
+    },
+    {
+      "chamber": "House",
+      "code": "hsju00",
+      "name": "Judiciary"
+    },
+    {
+      "chamber": "House",
+      "code": "hsii00",
+      "name": "Natural Resources"
+    },
+    {
+      "chamber": "House",
+      "code": "hsha00",
+      "name": "House Administration"
+    },
+    {
+      "chamber": "House",
+      "code": "hsif00",
+      "name": "Energy and Commerce"
+    },
+    {
+      "chamber": "House",
+      "code": "hshm00",
+      "name": "Homeland Security"
+    },
+    {
+      "chamber": "House",
+      "code": "hssy00",
+      "name": "Science, Space, and Technology"
+    },
+    {
+      "chamber": "House",
+      "code": "hsap00",
+      "name": "Appropriations"
+    },
+    {
+      "chamber": "House",
+      "code": "hsru00",
+      "name": "Rules"
+    },
+    {
+      "chamber": "House",
+      "code": "hsso00",
+      "name": "Ethics"
+    },
+    {
+      "chamber": "House",
+      "code": "hspw00",
+      "name": "Transportation and Infrastructure"
+    },
+    {
+      "chamber": "House",
+      "code": "hsbu00",
+      "name": "Budget"
+    },
+    {
+      "chamber": "House",
+      "code": "hsba00",
+      "name": "Financial Services"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. James McGovern (D-MA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-01-03"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

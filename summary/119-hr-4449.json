@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-03T11:24:36Z",
+  "summary": {
+    "ai": {
+      "fp": "941a94563efc7e742bbaff8f16fec2a71864a8aff2389fd797cdb2eb7d5a5910",
+      "model": "claude-haiku-5-5",
+      "text": "The Advocating for Small Business Act would require the Securities and Exchange Commission (SEC), the federal agency that oversees securities markets, to create a small business office inside each of three of its divisions: Corporation Finance, Investment Management, and Trading and Markets. These offices would work with the SEC's existing Office of the Advocate for Small Business Capital Formation on rules and policy priorities related to how small businesses raise money."
+    },
+    "label": "Congressional Research Service, Reported to House",
+    "text": "Advocating for Small Business Act\nThe following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as reported.\nThis bill requires the Securities and Exchange Commission (SEC) to establish an Office of Small Business within each of the Division of Corporation Finance, the Division of Investment Management, and the Division of Trading and Markets. These offices must coordinate with the SEC's Office of the Advocate for Small Business Capital Formation on rules and policy priorities related to capital formation.",
+    "version": "Reported to House"
+  },
+  "v": 1
+}

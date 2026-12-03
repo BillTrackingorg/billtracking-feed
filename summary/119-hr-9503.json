@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-03T11:24:37Z",
+  "summary": {
+    "ai": {
+      "fp": "7f054cac0e1430465f4ca984568c53d878e00a4435656260e732264a6101c829",
+      "model": "claude-haiku-5-5",
+      "text": "This bill renames the U.S. Secret Service Uniformed Division as the U.S. Secret Service Police and updates federal laws that refer to the old name so they match."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nOfficer Leslie Coffelt U.S. Secret Service Police Act\nThis bill renames the U.S. Secret Service Uniformed Division as the U.S. Secret Service Police and revises federal statutory references accordingly.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

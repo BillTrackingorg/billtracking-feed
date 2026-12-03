@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsru00",
+      "name": "Rules"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Thomas Massie (R-KY)",
+  "start": {
+    "kind": "submitted",
+    "on": "2026-07-15"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

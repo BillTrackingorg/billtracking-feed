@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-03T11:24:36Z",
+  "summary": {
+    "ai": {
+      "fp": "f50da8f1e567ecea64d3c66c5b776b124e5eca058fc8a7789a028bc04a039c4b",
+      "model": "claude-haiku-5-5",
+      "text": "This bill directs the Department of the Treasury to mint and issue coins commemorating two upcoming Olympic and Paralympic events: the 2028 Summer Games in Los Angeles, California, and the 2034 Winter Games in Salt Lake City, Utah.\n\nThe Treasury must promptly pay the surcharges collected from selling these coins to the Olympic organizations named in the bill. That money is meant to help with preparing for and hosting the games, and to support legacy programs that carry on the games' benefits afterward."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "America’s Olympic and Paralympic Games Commemorative Coins Act\nThis bill requires the Department of the Treasury to mint and issue coins in commemoration of\nthe 2028 Olympic and Paralympic Games to be held in Los Angeles, California; and\nthe 2034 Olympic and Paralympic Winter Games to be held in Salt Lake City, Utah.\nTreasury must promptly pay the surcharges collected from the sale of the coins to the Olympic organizations designated by the bill for purposes related to the hosting of the games and to aid in the execution of legacy programs.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

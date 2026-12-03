@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-02T08:51:01Z",
-  "summary": null,
+  "confirmed": "2026-12-03T11:24:26Z",
+  "summary": {
+    "ai": {
+      "fp": "389f4deffb2cd6dffbe230edc192926747808587f8217a98699ab346b2cd7232",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would increase the punishment for certain federal fraud crimes that target veterans. If someone commits a federal fraud offense using telemarketing or email marketing schemes aimed at veterans, they could face a prison sentence of up to 10 years."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Veterans Protection from Fraud Act of 2026\nThis bill provides an enhanced criminal penalty of up to 10 years in prison for a federal fraud offense involving telemarketing or email marketing fraud that targets veterans.",
+    "version": "Passed Senate"
+  },
   "v": 1
 }

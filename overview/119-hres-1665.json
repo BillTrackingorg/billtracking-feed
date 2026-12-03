@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsru00",
+      "name": "Rules"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Erin Houchin (R-IN)",
+  "start": {
+    "kind": "reported",
+    "on": "2026-11-17"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

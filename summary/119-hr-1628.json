@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-03T11:24:35Z",
+  "summary": {
+    "ai": {
+      "fp": "e2a66aa884798799236a5aded9a84d54bc9faf32351f53888d117780af6be52a",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would award a Congressional Gold Medal to the 761st Tank Battalion. The medal honors the unit's role in helping Allied forces succeed in Europe during World War II, and the example its soldiers set as the first Black soldiers to go to war as part of an American armored unit.\n\nOnce the medal is awarded, it would be given to the National Museum of African American History and Culture, where it would be available for display and research."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "761st Tank Battalion Congressional Gold Medal Act\nThis bill provides for the award of a Congressional Gold Medal to the 761st Tank Battalion in recognition of their role in the success of Allied forces in Europe during World War II and for the example they set as the first Black soldiers to go to war as part of an American armored unit.\nFollowing the award of the gold medal, the gold medal shall be given to the National Museum of African American History and Culture where it shall be available for display and research.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

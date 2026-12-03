@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsba00",
+      "name": "Financial Services"
+    },
+    {
+      "chamber": "House",
+      "code": "hsha00",
+      "name": "House Administration"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Gary Palmer (R-AL)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-02-26"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

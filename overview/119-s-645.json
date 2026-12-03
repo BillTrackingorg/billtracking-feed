@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "ssbk00",
+      "name": "Banking, Housing, and Urban Affairs"
+    }
+  ],
+  "congress": 119,
+  "lead": "Sen. Deb Fischer (R-NE)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-02-20"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}
