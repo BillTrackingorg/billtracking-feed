@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "sscm00",
+      "name": "Commerce, Science, and Transportation"
+    }
+  ],
+  "congress": 119,
+  "lead": "Sen. Dan Sullivan (R-AK)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-07-17"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

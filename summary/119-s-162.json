@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-04T00:42:57Z",
+  "summary": {
+    "ai": {
+      "fp": "da2d12fa9196482be585e99ac41639a2592b6cbcd8d1203cafb395ea65c801b0",
+      "model": "claude-haiku-5-5",
+      "text": "This bill asks states to create a family partnership plan as part of their child welfare services. The goal is to help children in foster care stay in stable placements, place more of them with relatives when possible, and make sure the families who foster or adopt match the needs of the children coming into care.\n\nThe bill also requires the Children's Bureau, part of the Administration for Children and Families, to add more detail to its annual report. That detail includes information from states on how many foster and adoptive families there are, who they are, and what they are like, along with a summary of the difficulties involved in recruiting people to foster or adopt and in being a foster or adoptive parent."
+    },
+    "label": "Congressional Research Service, Introduced in Senate",
+    "text": "Recruiting Families Using Data Act of 2025\nThis bill requires state plans for child welfare services to provide for the development and implementation of a family partnership plan to improve foster care placement stability, increase rates of kinship placements, and align the composition of foster and adoptive families with the needs of children in or entering foster care.\nThe Children's Bureau of the Administration for Children and Families also must include in its annual report information from states about the number, demographics, and characteristics of foster and adoptive families as well as a summary of the challenges related to recruiting and being foster or adoptive parents.",
+    "version": "Introduced in Senate"
+  },
+  "v": 1
+}

@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "ssju00",
+      "name": "Judiciary"
+    }
+  ],
+  "congress": 119,
+  "lead": "Sen. Richard Durbin (D-IL)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-09-14"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

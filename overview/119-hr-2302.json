@@ -18,7 +18,9 @@
     "on": "2025-03-24"
   },
   "status": {
-    "closed": false
+    "closed": true,
+    "how": "law",
+    "on": "2026-12-02"
   },
   "v": 1
 }

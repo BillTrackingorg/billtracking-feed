@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-11-27T08:09:57Z",
-  "summary": null,
+  "confirmed": "2026-12-04T00:43:06Z",
+  "summary": {
+    "ai": {
+      "fp": "edcc4b9d52ef1a7f3e99bef118e8183038b5b15af33f48cd23166e52dd2c1e69",
+      "model": "claude-haiku-5-5",
+      "text": "This bill lets the Department of the Interior give money and loan historical items to the Theodore Roosevelt Presidential Library Foundation so it can set up a presidential library. The library would be in Medora, North Dakota, and would share materials and educational programs with the public about Theodore Roosevelt's life.\n\nInterior may give grants to the foundation for establishing the library, but only after the foundation gets certain matching funds from North Dakota or other sources that are not federal.\n\nThe grants cannot be used to pay for the library's maintenance or day-to-day operations.\n\nInterior may also lend the foundation museum artifacts and other objects from its agencies that relate to Theodore Roosevelt."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Theodore Roosevelt Presidential Library Act\nThis bill authorizes the Department of the Interior to provide grants and loan objects to the Theodore Roosevelt Presidential Library Foundation to establish a presidential library.\nSpecifically, Interior may provide grants to the foundation for establishing the Theodore Roosevelt Presidential Library in Medora, North Dakota, to provide materials and educational services to the public regarding the life of Theodore Roosevelt. The foundation must receive certain matching funds from North Dakota or other nonfederal sources before Interior may provide the grants.\nThe bill prohibits the use of these grants for the maintenance or operations of the presidential library.\nThe bill also authorizes Interior to loan from its agencies to the foundation federal museum artifacts and objects relating to Theodore Roosevelt.",
+    "version": "Passed Senate"
+  },
   "v": 1
 }

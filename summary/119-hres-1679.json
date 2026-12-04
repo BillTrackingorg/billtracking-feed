@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-04T00:42:57Z",
+  "summary": {
+    "ai": {
+      "fp": "8c3f60691cf07325ea52b58a3302628779ceaf26c82d45ab2802e3c72cabdc92",
+      "model": "claude-haiku-5-5",
+      "text": "This resolution sets up floor debate on three separate bills in Congress.\n\nThe first bill (H.R. 11142) would change federal law on stock ownership for members of Congress, their spouses, and their dependents, placing certain restrictions on how they can hold stocks.\n\nThe second bill (H.R. 3495) would amend the Fair Labor Standards Act of 1938 to make clearer when direct sellers and real estate agents count as employees under that law.\n\nThe third bill (H.R. 5267) would work to preserve the franchise business model.\n\nThe resolution also covers other matters not specified in the summary."
+    },
+    "label": "Congressional Research Service, Reported to House",
+    "text": "This resolution provides for the consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
+    "version": "Reported to House"
+  },
+  "v": 1
+}

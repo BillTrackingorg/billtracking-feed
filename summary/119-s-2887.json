@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-11-27T08:10:48Z",
-  "summary": null,
+  "confirmed": "2026-12-04T00:43:43Z",
+  "summary": {
+    "ai": {
+      "fp": "37e31749e0a56200b37d839f7ff0473f8c7ec985f940601056b1884fa295fafc",
+      "model": "claude-haiku-5-5",
+      "text": "This bill names a route of roughly 2,400 miles, running from Chicago, Illinois, to Santa Monica, California, as the Route 66 National Historic Trail. The Department of the Interior would manage the trail in a way that respects and keeps its unusual, one-of-a-kind character.\n\nBefore taking any action that would have a major direct effect on Indian tribes, Interior would have to consult with those tribes. The bill also states that Interior may not use eminent domain or condemnation, meaning it cannot take private land through these legal powers, while carrying out the bill."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Route 66 National Historic Trail Designation Act\nThis bill designates a trail of approximately 2,400 miles extending from Chicago, Illinois, to Santa Monica, California, as the Route 66 National Historic Trail. The trail must be administered by the Department of the Interior in a manner that respects and maintains its idiosyncratic nature. Interior must also consult with affected Indian tribes prior to undertaking an activity that would have substantial direct impacts on the tribes. Interior may not use eminent domain or condemnation in carrying out this bill.",
+    "version": "Passed Senate"
+  },
   "v": 1
 }
