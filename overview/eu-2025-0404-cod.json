@@ -1,0 +1,17 @@
+{
+ "committees": [
+  {
+   "code": "SANT",
+   "name": "Public Health"
+  }
+ ],
+ "lead": "Oliver Schenk (EPP)",
+ "start": {
+  "kind": "proposed",
+  "on": "2025-12-16"
+ },
+ "status": {
+  "closed": false
+ },
+ "v": 1
+}
