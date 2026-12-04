@@ -5,7 +5,7 @@
  "year": "2024",
  "number": "0301",
  "ptype": "COD",
- "built_at": "2026-11-25T22:51:39+00:00",
+ "built_at": "2026-12-04T10:52:56+00:00",
  "source": "oeil-key-events",
  "source_count": 12,
  "holds_full_record": true,
@@ -428,7 +428,7 @@
   {
    "order": 24,
    "date": "2026-11-19",
-   "text": "Act adopted by Council after consultation of Parliament",
+   "text": "Act adopted by Council after Parliament's 1st reading",
    "doc": null,
    "family": "council_adoption",
    "label": "Adopted — Council gave the final green light",
@@ -438,7 +438,7 @@
    "source_note": null,
    "spine": true,
    "subordinate": null,
-   "key": "1-9f539e97356b232c",
+   "key": "1-2f82df6557417c5f",
    "emoji": "✅"
   },
   {
