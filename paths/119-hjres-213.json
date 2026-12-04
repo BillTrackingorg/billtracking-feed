@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hjres",
  "billNumber": "213",
- "built_at": "2026-12-04T12:43:34+00:00",
+ "built_at": "2026-12-04T23:50:51+00:00",
  "source_count": 17,
  "holds_full_record": true,
  "entries": [
@@ -310,7 +310,7 @@
   {
    "order": 15,
    "date": "2026-12-03",
-   "text": "Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291.",
+   "text": "Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291. (consideration: CR S5949)",
    "core": "Passed Senate without amendment by Yea-Nay Vote. 50 - 39",
    "code": null,
    "source": "Senate",
