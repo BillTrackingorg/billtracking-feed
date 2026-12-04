@@ -1,0 +1,17 @@
+{
+ "committees": [
+  {
+   "code": "PECH",
+   "name": "Fisheries"
+  }
+ ],
+ "lead": "Thomas Bajada (S&D)",
+ "start": {
+  "kind": "proposed",
+  "on": "2026-05-20"
+ },
+ "status": {
+  "closed": false
+ },
+ "v": 1
+}
