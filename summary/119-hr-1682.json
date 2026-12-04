@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-04T12:22:58Z",
+  "summary": {
+    "ai": {
+      "fp": "785d9ec45d8a4aa56d919510234866ad8b0da3ce813f0f8f156854561d693240",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would extend eligibility for a free lifetime National Parks and Federal Recreational Lands Pass to certain surviving family members of military members. The pass would be available to any individual who is a survivor of a member of the Armed Forces whose death entitles that survivor to either a death gratuity, such as when the servicemember died while on active duty or during inactive duty training, or dependency and indemnity compensation."
+    },
+    "label": "Congressional Research Service, Passed House",
+    "text": "Benefits that Endure for Lifetimes Of Service Act or BELO’S Act\nThis bill extends eligibility for a free lifetime National Parks and Federal Recreational Lands Pass to any individual who is a survivor to a member of the Armed Forces whose death entitles the survivor to (1) a death gratuity (e.g., the servicemember died while on active duty or during inactive duty training), or (2) dependency and indemnity compensation.",
+    "version": "Passed House"
+  },
+  "v": 1
+}

@@ -4,6 +4,11 @@
       "chamber": "House",
       "code": "hsed00",
       "name": "Education and Workforce"
+    },
+    {
+      "chamber": "Senate",
+      "code": "sshr00",
+      "name": "Health, Education, Labor, and Pensions"
     }
   ],
   "congress": 119,

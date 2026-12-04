@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-04T12:22:59Z",
+  "summary": {
+    "ai": {
+      "fp": "24630b12106a4de25f1ccbed39914e6d53b936dec603fd699befa97091635c8e",
+      "model": "claude-haiku-5-5",
+      "text": "The Sinkhole Mapping Act of 2025 asks the U.S. Geological Survey (USGS) to set up a program that studies what causes sinkholes. The program would look at both sudden and gradual causes, including severe storms, long droughts that change how water is managed, aquifers (underground water supplies) being drained, and other major shifts in water use.\n\nThe program would also create maps, built from three-dimensional elevation data, that show areas at greater risk of sinkholes forming.\n\nThe USGS would have to publish these maps and other useful information on a public website. The aim is to give community planners and emergency managers the information they need."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Sinkhole Mapping Act of 2025\nThis bill directs the U.S. Geological Survey (USGS) to establish a program to\nstudy the short-term and long-term mechanisms that cause sinkholes, including extreme storm events, prolonged droughts causing shifts in water management practices, aquifer depletion, and other major changes in water use; and\ndevelop maps, using three-dimensional elevation data, that depict zones that are at greater risk of forming sinkholes.\nThe USGS must establish a public website that displays such maps and other relevant information critical for use by community planners and emergency managers.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

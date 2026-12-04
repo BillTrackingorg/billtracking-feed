@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-04T12:22:58Z",
+  "summary": {
+    "ai": {
+      "fp": "5ab3f0412bb1d696bfe7fa33532db75eb3fd6499926f4060a0f0d5228f2727ac",
+      "model": "claude-haiku-5-5",
+      "text": "This bill extends a program through fiscal year 2031 and changes the rules for state energy security plans. Under current law, states must send the Department of Energy (DOE) an energy security plan that meets certain requirements before they can receive federal money for state energy conservation programs. Under the bill, DOE does not have to approve these plans.\n\nThe bill also requires DOE to provide information, technical help, and other assistance when a state asks for help writing, carrying out, or updating its energy security plan.\n\nStates will also need to cover more risks in their plans. These include threats and weaknesses related to weather, risks in the supply chain for equipment used to generate, carry, and deliver electricity, and the security of both local distribution systems and the bulk-power system. A local distribution system is energy infrastructure owned and run by an electric utility at a voltage of 100 kilovolts or less.\n\nFinally, the bill directs the Government Accountability Office to report to Congress on how well state energy security plans work."
+    },
+    "label": "Congressional Research Service, Reported to House",
+    "text": "Securing Community Upgrades for a Resilient Grid Act or the SECURE Grid Act\nThis bill extends through FY2031 and modifies requirements for state energy security plans. Under current law, states are required to submit to the Department of Energy (DOE) state energy security plans that meet certain requirements in order to be eligible to receive federal financial assistance for state energy conservation programs.\nThe bill specifies that DOE is not required to approve the plans.\nThe bill requires DOE to provide information, technical assistance, and other assistance in the development, implementation, or revision of a state energy security plan upon the request of a state.\nThe bill also requires states to address additional factors in their energy security plans, such as (1) weather-related threats and vulnerabilities; (2) supply chain risks for equipment for the generation, transmission, and distribution of electricity; and (3) the security of local distribution systems and the bulk-power system. A local distribution system is energy infrastructure owned and operated by an electric utility at a voltage of 100 kilovolts or less.\nIn addition, the bill directs the Government Accountability Office to report to Congress on the efficacy of state energy security plans.",
+    "version": "Reported to House"
+  },
+  "v": 1
+}
