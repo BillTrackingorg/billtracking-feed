@@ -5,12 +5,12 @@
  "year": "2026",
  "number": "0203",
  "ptype": "COD",
- "built_at": "2026-11-28T10:34:08+00:00",
+ "built_at": "2026-12-04T12:40:02+00:00",
  "source": "oeil-key-events",
  "source_count": 2,
  "holds_full_record": true,
  "overrides_applied": null,
- "texture_count": 8,
+ "texture_count": 9,
  "texture_source": "cellar-authority-events",
  "entries": [
   {
@@ -187,6 +187,24 @@
    "spine": false,
    "subordinate": null,
    "key": "1-8d140a6b790d99bf",
+   "emoji": null
+  },
+  {
+   "order": 10,
+   "date": "2026-11-25",
+   "text": "Deliberations in Coreper",
+   "doc": null,
+   "code": "DELIB_COREPER_byCONSIL",
+   "src": "cellar",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-6f292f0d20854ed4",
    "emoji": null
   }
  ]
