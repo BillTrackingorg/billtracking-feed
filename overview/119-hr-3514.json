@@ -9,6 +9,11 @@
       "chamber": "House",
       "code": "hsif00",
       "name": "Energy and Commerce"
+    },
+    {
+      "chamber": "Senate",
+      "code": "ssfi00",
+      "name": "Finance"
     }
   ],
   "congress": 119,
