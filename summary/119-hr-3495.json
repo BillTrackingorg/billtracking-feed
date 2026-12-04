@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-04T10:51:27Z",
+  "summary": {
+    "ai": {
+      "fp": "8fed654abccf15144cedd9bbbba7abac4d9c17d91558bf94780f20d7f791442c",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would state that real estate agents and direct sellers of consumer products are not considered employees under the Fair Labor Standards Act of 1938 (FLSA). Under that law, workers who count as employees must receive at least the minimum wage and are generally entitled to overtime pay for hours beyond 40 in a workweek. Excluding these two groups would mean the minimum wage and overtime protections would not apply to them."
+    },
+    "label": "Congressional Research Service, Reported to House",
+    "text": "Direct Seller and Real Estate Agent Harmonization Act\nThis bill excludes a real estate agent or a direct seller of consumer products from the definition of an employee for the purpose of applying the Fair Labor Standards Act of 1938 (FLSA). Workers who are considered employees under the FLSA must be paid the minimum wage and are generally eligible to receive overtime compensation for hours worked in excess of a 40-hour workweek.",
+    "version": "Reported to House"
+  },
+  "v": 1
+}
