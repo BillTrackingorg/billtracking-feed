@@ -9,6 +9,11 @@
       "chamber": "House",
       "code": "hsha00",
       "name": "House Administration"
+    },
+    {
+      "chamber": "Senate",
+      "code": "ssbk00",
+      "name": "Banking, Housing, and Urban Affairs"
     }
   ],
   "congress": 119,
