@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hres",
  "billNumber": "1679",
- "built_at": "2026-12-03T11:24:58+00:00",
+ "built_at": "2026-12-04T09:46:00+00:00",
  "source_count": 12,
  "holds_full_record": true,
  "entries": [
@@ -130,7 +130,7 @@
   {
    "order": 6,
    "date": "2026-12-02",
-   "text": "Considered as unfinished business.",
+   "text": "Considered as unfinished business. (consideration: CR H6505-6506)",
    "core": "Considered as unfinished business",
    "code": "H30000",
    "source": "House floor actions",

@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "4850",
- "built_at": "2026-12-03T11:24:54+00:00",
+ "built_at": "2026-12-04T09:45:53+00:00",
  "source_count": 17,
  "holds_full_record": true,
  "entries": [
@@ -250,7 +250,7 @@
   {
    "order": 12,
    "date": "2026-12-02",
-   "text": "Considered as unfinished business.",
+   "text": "Considered as unfinished business. (consideration: CR H6511)",
    "core": "Considered as unfinished business",
    "code": "H30000",
    "source": "House floor actions",

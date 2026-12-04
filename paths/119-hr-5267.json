@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "5267",
- "built_at": "2026-12-03T11:24:55+00:00",
+ "built_at": "2026-12-04T09:45:54+00:00",
  "source_count": 20,
  "holds_full_record": true,
  "entries": [
@@ -190,7 +190,7 @@
   {
    "order": 9,
    "date": "2026-12-02",
-   "text": "Considered under the provisions of rule H. Res. 1665.",
+   "text": "Considered under the provisions of rule H. Res. 1665. (consideration: CR H6506-6510)",
    "core": "Considered under the provisions of rule H. Res. 1665",
    "code": "H30000",
    "source": "House floor actions",
@@ -290,7 +290,7 @@
   {
    "order": 14,
    "date": "2026-12-02",
-   "text": "Considered as unfinished business.",
+   "text": "Considered as unfinished business. (consideration: CR H6510)",
    "core": "Considered as unfinished business",
    "code": "H30000",
    "source": "House floor actions",
@@ -310,7 +310,7 @@
   {
    "order": 15,
    "date": "2026-12-02",
-   "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337).",
+   "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337). (text: CR H6506-6507)",
    "core": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 231 - 187",
    "code": "8000",
    "source": "Library of Congress",
@@ -330,7 +330,7 @@
   {
    "order": 16,
    "date": "2026-12-02",
-   "text": "On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337).",
+   "text": "On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337). (text: CR H6506-6507)",
    "core": "On passage Passed by the Yeas and Nays: 231 - 187",
    "code": "H37100",
    "source": "House floor actions",
