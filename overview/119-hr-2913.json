@@ -1,0 +1,59 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsfa00",
+      "name": "Foreign Affairs"
+    },
+    {
+      "chamber": "House",
+      "code": "hspw00",
+      "name": "Transportation and Infrastructure"
+    },
+    {
+      "chamber": "House",
+      "code": "hlig00",
+      "name": "Intelligence (Permanent Select)"
+    },
+    {
+      "chamber": "House",
+      "code": "hswm00",
+      "name": "Ways and Means"
+    },
+    {
+      "chamber": "House",
+      "code": "hsru00",
+      "name": "Rules"
+    },
+    {
+      "chamber": "House",
+      "code": "hsju00",
+      "name": "Judiciary"
+    },
+    {
+      "chamber": "House",
+      "code": "hsba00",
+      "name": "Financial Services"
+    },
+    {
+      "chamber": "House",
+      "code": "hsas00",
+      "name": "Armed Services"
+    },
+    {
+      "chamber": "House",
+      "code": "hsbu00",
+      "name": "Budget"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Gregory Meeks (D-NY)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-04-14"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

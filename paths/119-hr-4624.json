@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "4624",
- "built_at": "2026-12-04T12:23:44+00:00",
- "source_count": 31,
+ "built_at": "2026-12-04T13:32:33+00:00",
+ "source_count": 33,
  "holds_full_record": true,
  "entries": [
   {
@@ -505,6 +505,26 @@
    "qualified": null,
    "lead": true,
    "emoji": "📌",
+   "vote": null
+  },
+  {
+   "order": 25,
+   "date": "2026-12-03",
+   "text": "Signed by President.",
+   "core": "Signed by President",
+   "code": "36000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "signed",
+   "label": "Signed by Pres. Trump",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-528999e0bdeedc12",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "📜✍️",
    "vote": null
   }
  ]

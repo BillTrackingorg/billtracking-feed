@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-04T13:31:56Z",
+  "summary": {
+    "ai": {
+      "fp": "fb099286885c34352cfb19e579b4411da79b661a011cb32f3400f4f132b68b85",
+      "model": "claude-haiku-5-5",
+      "text": "The DeOndra Dixon INCLUDE Project Act of 2025 would give the National Institutes of Health (NIH) formal legal authority to run a program that supports research and training on Down syndrome. The research covers conditions that often occur alongside Down syndrome and aims to improve the quality of life of people who have it. The NIH must carry out the program in consultation with relevant stakeholders and must avoid duplicating Down syndrome research it already conducts.\n\nEvery two years, the NIH would also have to send Congress a report listing the research done under the program. The report must include results that could be used in medical care or clinical research."
+    },
+    "label": "Congressional Research Service, Reported to House",
+    "text": "DeOndra Dixon INCLUDE Project Act of 2025\nThis bill provides statutory authority for a program of the National Institutes of Health (NIH) that carries out research and training relating to Down syndrome, including with respect to co-occurring conditions and improving the quality of life of affected individuals. The NIH must implement the program in consultation with relevant stakeholders and avoid duplicating existing NIH Down syndrome research.\nBiennially, the NIH must submit to Congress a report cataloging the research, including results that may be used in medical care or clinical research.",
+    "version": "Reported to House"
+  },
+  "v": 1
+}

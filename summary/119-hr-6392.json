@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-04T13:31:56Z",
+  "summary": {
+    "ai": {
+      "fp": "04e6fb156481653e417ea543cf894905aaf355b1f6d251c8850b269930e6e8d6",
+      "model": "claude-haiku-5-5",
+      "text": "This bill makes clear that students who finish high school through a home school setting recognized under state law count as high school graduates. As a result, they can qualify for federal student aid."
+    },
+    "label": "Congressional Research Service, Reported to House",
+    "text": "Home School Graduation Recognition Act\nThis bill clarifies that students who complete their secondary education in a home school setting recognized under state law are high school graduates for purposes of eligibility for federal student aid.",
+    "version": "Reported to House"
+  },
+  "v": 1
+}

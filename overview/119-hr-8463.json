@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsgo00",
+      "name": "Oversight and Government Reform"
+    },
+    {
+      "chamber": "House",
+      "code": "hswm00",
+      "name": "Ways and Means"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. James Comer (R-KY)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-04-23"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

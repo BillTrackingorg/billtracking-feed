@@ -1,0 +1,13 @@
+{
+  "committees": [],
+  "congress": 119,
+  "lead": "Sen. Brian Schatz (D-HI)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-12-03"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

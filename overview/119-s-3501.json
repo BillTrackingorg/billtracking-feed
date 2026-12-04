@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "sseg00",
+      "name": "Energy and Natural Resources"
+    }
+  ],
+  "congress": 119,
+  "lead": "Sen. Todd Young (R-IN)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-12-16"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}
