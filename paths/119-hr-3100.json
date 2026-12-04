@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "3100",
- "built_at": "2026-12-01T10:46:51+00:00",
- "source_count": 16,
+ "built_at": "2026-12-04T07:49:09+00:00",
+ "source_count": 17,
  "holds_full_record": true,
  "entries": [
   {
@@ -150,7 +150,7 @@
   {
    "order": 7,
    "date": "2026-11-30",
-   "text": "Considered under suspension of the rules.",
+   "text": "Considered under suspension of the rules. (consideration: CR H6361-6362)",
    "core": "Considered under suspension of the rules",
    "code": "H30000",
    "source": "House floor actions",
@@ -210,7 +210,7 @@
   {
    "order": 10,
    "date": "2026-11-30",
-   "text": "Considered as unfinished business.",
+   "text": "Considered as unfinished business. (consideration: CR H6365-6366)",
    "core": "Considered as unfinished business",
    "code": "H30000",
    "source": "House floor actions",
@@ -230,7 +230,7 @@
   {
    "order": 11,
    "date": "2026-11-30",
-   "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329).",
+   "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329). (text: CR H6361)",
    "core": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1",
    "code": "8000",
    "source": "Library of Congress",
@@ -250,7 +250,7 @@
   {
    "order": 12,
    "date": "2026-11-30",
-   "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329).",
+   "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329). (text: CR H6361)",
    "core": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1",
    "code": "H37300",
    "source": "House floor actions",
@@ -281,6 +281,26 @@
    "spine": false,
    "subordinate": null,
    "key": "1-f6019cdb5664b447",
+   "stands_in": null,
+   "qualified": null,
+   "lead": false,
+   "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 14,
+   "date": "2026-12-01",
+   "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+   "core": "Received in the Senate and Read twice and referred to the Committee on the Judiciary",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-7872f64937825536",
    "stands_in": null,
    "qualified": null,
    "lead": false,

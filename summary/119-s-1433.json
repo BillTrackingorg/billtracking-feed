@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-04T07:47:57Z",
+  "summary": {
+    "ai": {
+      "fp": "c12d79e4d56048a581d8965b5359083a81356adae1fd9fb14dd472840cffa863",
+      "model": "claude-haiku-5-5",
+      "text": "The Northwest Straits Marine Conservation Initiative Reauthorization Act of 2025 would renew and revise the Northwest Straits Marine Conservation Initiative and its Northwest Straits Advisory Commission through fiscal year 2031. Together, the initiative and the commission work to protect and restore the marine waters, habitats, and species of the Northwest Straits region.\n\nThe region runs from Snohomish and Jefferson counties in Washington State north to the Canadian border. It includes the U.S. marine waters of the Strait of Juan de Fuca, the San Juan Islands, and the northern part of Puget Sound.\n\nThe bill sets rules for who serves on the commission, what it aims to achieve, and what it must do. Among its duties, the commission must support local marine resources committees with resources and technical help, develop restoration and protection recommendations based on sound science, and act as a public forum where people can informally discuss policy for the region's marine ecosystem."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "Northwest Straits Marine Conservation Initiative Reauthorization Act of 2025\nThis bill revises and reauthorizes through FY2031 the Northwest Straits Marine Conservation Initiative and its Northwest Straits Advisory Commission. The initiative and the commission work to protect and restore marine waters, habitats, and species of the Northwest Straits region. The region stretches from Snohomish and Jefferson counties in Washington state to the Canadian border and includes the U.S. marine waters of the Strait of Juan de Fuca, the San Juan Islands, and the northern area of the Puget Sound.\nThe bill establishes requirements regarding the commission's membership, goals, and duties. Among other duties, the commission must provide resources and technical support for marine resources committees, develop scientifically sound restoration and protection recommendations, and serve as a public forum for informal policy discussions about the marine ecosystem of the Northwest Straits region.",
+    "version": "Reported to Senate"
+  },
+  "v": 1
+}

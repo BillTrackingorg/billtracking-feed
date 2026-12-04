@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-04T07:48:26Z",
+  "summary": {
+    "ai": {
+      "fp": "8b43cc8f1bdb58c43edaa886a91f82ca911815d543d9e1daaeeb2ee6360a5469",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would give a Congressional Gold Medal to honor the people and communities that gave money and other help to the North Platte Canteen in North Platte, Nebraska, during World War II."
+    },
+    "label": "Congressional Research Service, Introduced in Senate",
+    "text": "North Platte Canteen Congressional Gold Medal Act\nThis bill provides for the award of a Congressional Gold Medal to recognize the individuals and communities that provided financial and other support for the North Platte Canteen in North Platte, Nebraska, during World War II.",
+    "version": "Introduced in Senate"
+  },
+  "v": 1
+}

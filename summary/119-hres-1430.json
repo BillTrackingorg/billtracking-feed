@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-04T07:48:25Z",
+  "summary": {
+    "ai": {
+      "fp": "01d7fff5a2c70ca82a2ef1b313d0e6476fb5d10f0c43184fccc5817a9c725e0b",
+      "model": "claude-haiku-5-5",
+      "text": "This resolution sets up the House's consideration of a bill, H.R. 185, aimed at advancing responsible policies."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "This resolution provides for the consideration of the bill (H.R.185) to advance responsible policies.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-04T07:47:58Z",
+  "summary": {
+    "ai": {
+      "fp": "6bffac31732f3e86473dae12fea2431ecc0996bfad2249f2c2df98d5eea713b5",
+      "model": "claude-haiku-5-5",
+      "text": "The Living Donor Protection Act of 2025 would stop life, disability, and long-term care insurers from turning down or limiting coverage for people because they are living organ donors. Insurers would not be allowed to deny or cancel a policy, change its premiums, or attach special conditions based on someone's status as a living organ donor.\n\nThe bill also states that recovering from an organ donation operation counts as a serious health condition. This means eligible employees who need time off to recover can take job-protected medical leave.\n\nFinally, the bill requires the Department of Health and Human Services to update its educational materials about living organ donation. The updated materials must cover the benefits and risks of donating an organ while alive, and how donating can affect a person's access to insurance, especially in light of the bill's changes."
+    },
+    "label": "Congressional Research Service, Introduced in Senate",
+    "text": "Living Donor Protection Act of 2025\nThis bill prohibits life insurance, disability insurance, and long-term insurance carriers from denying or otherwise restricting coverage for living organ donors.\nSpecifically, carriers may not deny, cancel, vary premiums, or otherwise impose conditions on policies based on an individual's status as a living organ donor.\nThe bill also expressly specifies that recovery from organ-donation surgery constitutes a serious health condition that entitles eligible employees to job-protected medical leave.\nIn addition, the Department of Health and Human Services must update educational materials on living organ donation to include information about the benefits and risks of living organ donation and the impact of donation on insurance access, particularly with respect to the bill's changes.",
+    "version": "Introduced in Senate"
+  },
+  "v": 1
+}

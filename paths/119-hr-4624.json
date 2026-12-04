@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "4624",
- "built_at": "2026-12-01T10:46:51+00:00",
+ "built_at": "2026-12-04T07:49:09+00:00",
  "source_count": 29,
  "holds_full_record": true,
  "entries": [
@@ -390,7 +390,7 @@
   {
    "order": 19,
    "date": "2026-11-30",
-   "text": "Mr. Walberg moved that the House suspend the rules and agree to the Senate amendment.",
+   "text": "Mr. Walberg moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H6353-6359)",
    "core": "Mr. Walberg moved that the House suspend the rules and agree to the Senate amendment",
    "code": "H40140",
    "source": "House floor actions",
@@ -430,7 +430,7 @@
   {
    "order": 21,
    "date": "2026-11-30",
-   "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+   "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H6353-6356)",
    "core": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote",
    "code": "19500",
    "source": "Library of Congress",
@@ -450,7 +450,7 @@
   {
    "order": 22,
    "date": "2026-11-30",
-   "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+   "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H6353-6356)",
    "core": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote",
    "code": "H41610",
    "source": "House floor actions",

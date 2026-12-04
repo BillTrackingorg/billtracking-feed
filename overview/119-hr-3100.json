@@ -4,6 +4,11 @@
       "chamber": "House",
       "code": "hsju00",
       "name": "Judiciary"
+    },
+    {
+      "chamber": "Senate",
+      "code": "ssju00",
+      "name": "Judiciary"
     }
   ],
   "congress": 119,
