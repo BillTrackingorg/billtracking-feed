@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "sjres",
  "billNumber": "209",
- "built_at": "2026-12-04T13:05:12+00:00",
+ "built_at": "2026-12-05T07:32:23+00:00",
  "source_count": 12,
  "holds_full_record": true,
  "entries": [
@@ -190,7 +190,7 @@
   {
    "order": 9,
    "date": "2026-12-03",
-   "text": "Considered by Senate.",
+   "text": "Considered by Senate. (consideration: CR S5936-5939)",
    "core": "Considered by Senate",
    "code": null,
    "source": "Senate",

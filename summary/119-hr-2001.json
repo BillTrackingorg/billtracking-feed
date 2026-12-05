@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-05T07:29:57Z",
+  "summary": {
+    "ai": {
+      "fp": "e3a8bc9bf4d977e097d225c553a3b91d3401c6115c588406f727ba5f97cd5382",
+      "model": "claude-haiku-5-5",
+      "text": "This bill extends, through fiscal year 2031, the federal grants that help states build up their dental workforce and make dental care easier to get in areas that don't have enough dental professionals. The Bureau of Health Workforce, which is part of the Health Resources and Services Administration, runs the program."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Action for Dental Health Act\nThis bill reauthorizes through FY2031 grants to states for developing the dental workforce and increasing access to oral health services in designated dental health professional shortage areas. This program is administered by the Bureau of Health Workforce within the Health Resources and Services Administration.",
+    "version": "Passed Senate"
+  },
+  "v": 1
+}

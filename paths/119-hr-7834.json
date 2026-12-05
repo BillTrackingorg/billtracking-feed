@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "7834",
- "built_at": "2026-12-04T13:05:10+00:00",
- "source_count": 22,
+ "built_at": "2026-12-05T07:32:21+00:00",
+ "source_count": 24,
  "holds_full_record": true,
  "entries": [
   {
@@ -365,6 +365,26 @@
    "qualified": null,
    "lead": true,
    "emoji": "📜✍️",
+   "vote": null
+  },
+  {
+   "order": 18,
+   "date": "2026-12-02",
+   "text": "Became Public Law No: 119-153.",
+   "core": "Became Public Law No: 119-153",
+   "code": "36000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "became_law",
+   "label": "Became Public Law",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-3d0b74471c9fa021",
+   "stands_in": null,
+   "qualified": null,
+   "lead": false,
+   "emoji": null,
    "vote": null
   }
  ]
