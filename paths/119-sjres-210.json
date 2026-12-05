@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "sjres",
  "billNumber": "210",
- "built_at": "2026-12-04T13:32:23+00:00",
+ "built_at": "2026-12-05T17:09:24+00:00",
  "source_count": 11,
  "holds_full_record": true,
  "entries": [
@@ -90,7 +90,7 @@
   {
    "order": 4,
    "date": "2026-12-03",
-   "text": "Motion to proceed to consideration of measure made in Senate.",
+   "text": "Motion to proceed to consideration of measure made in Senate. (CR S5939)",
    "core": "Motion to proceed to consideration of measure made in Senate",
    "code": null,
    "source": "Senate",
@@ -170,7 +170,7 @@
   {
    "order": 8,
    "date": "2026-12-03",
-   "text": "Measure laid before Senate by motion.",
+   "text": "Measure laid before Senate by motion. (consideration: CR S5940)",
    "core": "Measure laid before Senate by motion",
    "code": null,
    "source": "Senate",

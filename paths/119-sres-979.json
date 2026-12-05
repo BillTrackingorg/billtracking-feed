@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "sres",
  "billNumber": "979",
- "built_at": "2026-12-04T13:05:17+00:00",
+ "built_at": "2026-12-05T17:07:46+00:00",
  "source_count": 10,
  "holds_full_record": true,
  "entries": [
@@ -150,7 +150,7 @@
   {
    "order": 7,
    "date": "2026-12-03",
-   "text": "Cloture on the measure invoked in Senate by Yea-Nay Vote. 51 - 36. Record Vote Number: 293.",
+   "text": "Cloture on the measure invoked in Senate by Yea-Nay Vote. 51 - 36. Record Vote Number: 293. (CR S5950)",
    "core": "Cloture on the measure invoked in Senate by Yea-Nay Vote. 51 - 36",
    "code": null,
    "source": "Senate",
@@ -170,7 +170,7 @@
   {
    "order": 8,
    "date": "2026-12-03",
-   "text": "Considered by Senate.",
+   "text": "Considered by Senate. (consideration: CR S5950)",
    "core": "Considered by Senate",
    "code": null,
    "source": "Senate",

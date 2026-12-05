@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "185",
- "built_at": "2026-12-05T07:32:16+00:00",
- "source_count": 38,
+ "built_at": "2026-12-05T17:07:44+00:00",
+ "source_count": 40,
  "holds_full_record": true,
  "entries": [
   {
@@ -345,6 +345,26 @@
    "qualified": null,
    "lead": false,
    "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 17,
+   "date": "2026-12-04",
+   "text": "Presented to President.",
+   "core": "Presented to President",
+   "code": "28000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "presented",
+   "label": "Presented to President",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-fa3c435ebec4869f",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "📌",
    "vote": null
   }
  ]

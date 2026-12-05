@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "3495",
- "built_at": "2026-12-04T13:32:32+00:00",
+ "built_at": "2026-12-05T17:09:28+00:00",
  "source_count": 20,
  "holds_full_record": true,
  "entries": [
@@ -190,7 +190,7 @@
   {
    "order": 9,
    "date": "2026-12-03",
-   "text": "Considered under the provisions of rule H. Res. 1679.",
+   "text": "Considered under the provisions of rule H. Res. 1679. (consideration: CR H6523-6525)",
    "core": "Considered under the provisions of rule H. Res. 1679",
    "code": "H30000",
    "source": "House floor actions",
@@ -270,7 +270,7 @@
   {
    "order": 13,
    "date": "2026-12-03",
-   "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339).",
+   "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339). (text: CR H6523)",
    "core": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 237 - 180",
    "code": "8000",
    "source": "Library of Congress",
@@ -290,7 +290,7 @@
   {
    "order": 14,
    "date": "2026-12-03",
-   "text": "On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339).",
+   "text": "On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339). (text: CR H6523)",
    "core": "On passage Passed by the Yeas and Nays: 237 - 180",
    "code": "H37100",
    "source": "House floor actions",

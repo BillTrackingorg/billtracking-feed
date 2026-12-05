@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "6392",
- "built_at": "2026-12-04T13:32:22+00:00",
+ "built_at": "2026-12-05T17:09:24+00:00",
  "source_count": 19,
  "holds_full_record": true,
  "entries": [
@@ -330,7 +330,7 @@
   {
    "order": 16,
    "date": "2026-12-03",
-   "text": "Passed Senate without amendment by Unanimous Consent.",
+   "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5944)",
    "core": "Passed Senate without amendment by Unanimous Consent",
    "code": null,
    "source": "Senate",

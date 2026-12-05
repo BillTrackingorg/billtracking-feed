@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "2913",
- "built_at": "2026-12-04T13:32:24+00:00",
+ "built_at": "2026-12-05T17:09:24+00:00",
  "source_count": 22,
  "holds_full_record": true,
  "entries": [
@@ -230,7 +230,7 @@
   {
    "order": 11,
    "date": "2026-12-03",
-   "text": "Motion to proceed to consideration of measure made in Senate.",
+   "text": "Motion to proceed to consideration of measure made in Senate. (CR S5932)",
    "core": "Motion to proceed to consideration of measure made in Senate",
    "code": null,
    "source": "Senate",
@@ -250,7 +250,7 @@
   {
    "order": 12,
    "date": "2026-12-03",
-   "text": "Cloture motion on the motion to proceed to the measure presented in Senate.",
+   "text": "Cloture motion on the motion to proceed to the measure presented in Senate. (CR S5932)",
    "core": "Cloture motion on the motion to proceed to the measure presented in Senate",
    "code": null,
    "source": "Senate",
