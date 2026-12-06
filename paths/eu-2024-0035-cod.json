@@ -5,12 +5,12 @@
  "year": "2024",
  "number": "0035",
  "ptype": "COD",
- "built_at": "2026-11-29T17:52:52+00:00",
+ "built_at": "2026-12-06T23:26:30+00:00",
  "source": "oeil-key-events",
  "source_count": 11,
  "holds_full_record": true,
  "overrides_applied": null,
- "texture_count": 29,
+ "texture_count": 30,
  "texture_source": "cellar-authority-events",
  "entries": [
   {
@@ -710,6 +710,24 @@
    "subordinate": null,
    "key": "1-c27ce1719acd7b3b",
    "emoji": "🤝"
+  },
+  {
+   "order": 40,
+   "date": "2026-11-23",
+   "text": "Deliberations in Council working party",
+   "doc": null,
+   "code": "DELIB_WP_byCONSIL",
+   "src": "cellar",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-90fed012e3f90105",
+   "emoji": null
   }
  ]
 }
