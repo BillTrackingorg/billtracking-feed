@@ -1,0 +1,17 @@
+{
+ "committees": [
+  {
+   "code": "LIBE",
+   "name": "Civil Liberties, Justice and Home Affairs"
+  }
+ ],
+ "lead": "Birgit Sippel (S&D)",
+ "start": {
+  "kind": "proposed",
+  "on": "2023-11-28"
+ },
+ "status": {
+  "closed": false
+ },
+ "v": 1
+}

@@ -1,0 +1,17 @@
+{
+ "committees": [
+  {
+   "code": "LIBE",
+   "name": "Civil Liberties, Justice and Home Affairs"
+  }
+ ],
+ "lead": "Evin Incir (S&D)",
+ "start": {
+  "kind": "proposed",
+  "on": "2026-02-26"
+ },
+ "status": {
+  "closed": false
+ },
+ "v": 1
+}
