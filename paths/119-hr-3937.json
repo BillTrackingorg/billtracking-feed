@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "3937",
- "built_at": "2026-12-05T07:31:04+00:00",
+ "built_at": "2026-12-07T04:04:31+00:00",
  "source_count": 22,
  "holds_full_record": true,
  "entries": [
@@ -70,8 +70,8 @@
   {
    "order": 3,
    "date": "2025-06-25",
-   "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
-   "core": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent",
+   "text": "Ordered to be Reported (Amended) by Unanimous Consent.",
+   "core": "Ordered to be Reported (Amended) by Unanimous Consent",
    "code": "H19000",
    "source": "House committee actions",
    "chamber": "House",
@@ -80,7 +80,7 @@
    "tally": null,
    "spine": false,
    "subordinate": null,
-   "key": "1-4560f9305441ea65",
+   "key": "1-c4ceed0e44f06b40",
    "stands_in": null,
    "qualified": null,
    "lead": false,
