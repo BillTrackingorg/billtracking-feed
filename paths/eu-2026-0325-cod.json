@@ -5,12 +5,12 @@
  "year": "2026",
  "number": "0325",
  "ptype": "COD",
- "built_at": "2026-12-06T23:26:03+00:00",
+ "built_at": "2026-12-08T20:35:44+00:00",
  "source": "oeil-key-events",
  "source_count": 7,
  "holds_full_record": true,
  "overrides_applied": null,
- "texture_count": 4,
+ "texture_count": 5,
  "texture_source": "cellar-authority-events",
  "entries": [
   {
@@ -81,6 +81,24 @@
   },
   {
    "order": 4,
+   "date": "2026-10-21",
+   "text": "European Economic and Social Committee opinion",
+   "doc": null,
+   "code": "OPI_byEESC",
+   "src": "cellar",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-9c55822184dd8793",
+   "emoji": null
+  },
+  {
+   "order": 5,
    "date": "2026-10-22",
    "text": "Decision by Parliament, 1st reading",
    "doc": "T10-0360/2026",
@@ -96,7 +114,7 @@
    "emoji": null
   },
   {
-   "order": 5,
+   "order": 6,
    "date": "2026-10-22",
    "text": "Matter referred back to the committee responsible for interinstitutional negotiations",
    "doc": null,
@@ -112,7 +130,7 @@
    "emoji": "↩️"
   },
   {
-   "order": 6,
+   "order": 7,
    "date": "2026-11-06",
    "text": "Adoption of negotiating mandate by Coreper",
    "doc": null,
@@ -130,7 +148,7 @@
    "emoji": null
   },
   {
-   "order": 7,
+   "order": 8,
    "date": "2026-11-20",
    "text": "Endorsement of the provisional agreement by Coreper",
    "doc": null,
@@ -148,7 +166,7 @@
    "emoji": "🤝"
   },
   {
-   "order": 8,
+   "order": 9,
    "date": "2026-11-20",
    "text": "Deliberations in Coreper",
    "doc": null,
@@ -166,7 +184,7 @@
    "emoji": null
   },
   {
-   "order": 9,
+   "order": 10,
    "date": "2026-11-23",
    "text": "Approval in committee of the text agreed at 1st reading interinstitutional negotiations",
    "doc": "PE798.536",
@@ -182,7 +200,7 @@
    "emoji": "🤝"
   },
   {
-   "order": 10,
+   "order": 11,
    "date": "2026-11-26",
    "text": "Decision by Parliament, 1st reading",
    "doc": "T10-0409/2026",

@@ -1,0 +1,17 @@
+{
+ "committees": [
+  {
+   "code": "AGRI",
+   "name": "Agriculture and Rural Development"
+  }
+ ],
+ "lead": "Herbert Dorfmann (EPP)",
+ "start": {
+  "kind": "proposed",
+  "on": "2023-07-05"
+ },
+ "status": {
+  "closed": false
+ },
+ "v": 1
+}
