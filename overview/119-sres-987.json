@@ -1,0 +1,15 @@
+{
+  "committees": [],
+  "congress": 119,
+  "lead": "Sen. Christopher Coons (D-DE)",
+  "start": {
+    "kind": "submitted",
+    "on": "2026-12-07"
+  },
+  "status": {
+    "closed": true,
+    "how": "agreed",
+    "on": "2026-12-07"
+  },
+  "v": 1
+}

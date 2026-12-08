@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "ssga00",
+      "name": "Homeland Security and Governmental Affairs"
+    }
+  ],
+  "congress": 119,
+  "lead": "Sen. Rick Scott (R-FL)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-05-13"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

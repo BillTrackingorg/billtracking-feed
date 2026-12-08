@@ -7,7 +7,9 @@
     "on": "2026-12-01"
   },
   "status": {
-    "closed": false
+    "closed": true,
+    "how": "agreed",
+    "on": "2026-12-07"
   },
   "v": 1
 }
