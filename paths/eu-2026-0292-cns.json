@@ -5,13 +5,13 @@
  "year": "2026",
  "number": "0292",
  "ptype": "CNS",
- "built_at": "2026-12-08T07:54:22+00:00",
+ "built_at": "2026-12-09T05:55:13+00:00",
  "source": "oeil-key-events",
  "source_count": 6,
  "holds_full_record": true,
  "overrides_applied": null,
- "texture_count": null,
- "texture_source": null,
+ "texture_count": 1,
+ "texture_source": "cellar-authority-events",
  "entries": [
   {
    "order": 0,
@@ -31,6 +31,24 @@
   },
   {
    "order": 1,
+   "date": "2026-10-21",
+   "text": "European Economic and Social Committee opinion",
+   "doc": null,
+   "code": "OPI_byEESC",
+   "src": "cellar",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-b6912f999cd9f2fe",
+   "emoji": null
+  },
+  {
+   "order": 2,
    "date": "2026-11-03",
    "text": "Vote in committee",
    "doc": null,
@@ -46,7 +64,7 @@
    "emoji": "🗳️"
   },
   {
-   "order": 2,
+   "order": 3,
    "date": "2026-11-04",
    "text": "Committee report tabled for plenary, 1st reading/single reading",
    "doc": "A10-0282/2026",
@@ -62,7 +80,7 @@
    "emoji": null
   },
   {
-   "order": 3,
+   "order": 4,
    "date": "2026-11-11",
    "text": "Committee referral announced in Parliament",
    "doc": null,
@@ -78,7 +96,7 @@
    "emoji": null
   },
   {
-   "order": 4,
+   "order": 5,
    "date": "2026-11-25",
    "text": "Decision by Parliament",
    "doc": "T10-0399/2026",
@@ -94,7 +112,7 @@
    "emoji": "🗳️"
   },
   {
-   "order": 5,
+   "order": 6,
    "date": "2026-11-25",
    "text": "Results of vote in Parliament",
    "doc": null,
