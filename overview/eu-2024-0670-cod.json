@@ -1,0 +1,17 @@
+{
+ "committees": [
+  {
+   "code": "LIBE",
+   "name": "Civil Liberties, Justice and Home Affairs"
+  }
+ ],
+ "lead": "Juan Fernando López Aguilar (S&D)",
+ "start": {
+  "kind": "proposed",
+  "on": "2024-10-08"
+ },
+ "status": {
+  "closed": false
+ },
+ "v": 1
+}
