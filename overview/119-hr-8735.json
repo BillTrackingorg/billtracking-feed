@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsii00",
+      "name": "Natural Resources"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Jimmy Panetta (D-CA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-05-12"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

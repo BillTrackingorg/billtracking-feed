@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hspw00",
+      "name": "Transportation and Infrastructure"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Scott Perry (R-PA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-09-08"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

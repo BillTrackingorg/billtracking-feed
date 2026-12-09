@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "ssju00",
+      "name": "Judiciary"
+    }
+  ],
+  "congress": 119,
+  "lead": "Sen. Raphael Warnock (D-GA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-06-04"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

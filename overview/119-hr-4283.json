@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsgo00",
+      "name": "Oversight and Government Reform"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Darrell Issa (R-CA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-07-02"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

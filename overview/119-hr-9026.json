@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsgo00",
+      "name": "Oversight and Government Reform"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Laura Gillen (D-NY)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-05-26"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

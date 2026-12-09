@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hswm00",
+      "name": "Ways and Means"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Mike Thompson (D-CA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-06-25"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

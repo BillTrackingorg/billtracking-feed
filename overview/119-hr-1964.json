@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsvr00",
+      "name": "Veterans' Affairs"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Gabe Vasquez (D-NM)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-03-06"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

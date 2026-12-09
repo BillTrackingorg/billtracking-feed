@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-11-30T21:17:28Z",
-  "summary": null,
+  "confirmed": "2026-12-09T16:29:43Z",
+  "summary": {
+    "ai": {
+      "fp": "37185399a17a146e32035f5f4b9bb1126d954e09c51583754de4d185e5eeb63c",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would transfer ownership of the Crystal Reservoir property in Ouray County, Colorado, from the Forest Service to the City of Ouray, at no cost to the public, so the land can be kept open for recreation such as fishing. The property includes the Crystal Reservoir site with its lake and infrastructure, the Full Moon Dam and its related facilities, and an area of about 45 acres of land under and around the reservoir, along with the associated water rights.\n\nThe transfer would give the city full ownership of the land, but it would still be subject to existing valid rights and easements. The city would pay nothing for the transfer, except for any survey costs needed to complete it.\n\nThe land would come with conditions. If the city uses it in a way that breaks the terms of the transfer, the land would return to the United States, at the Forest Service's discretion. The city would also take responsibility for Full Moon Dam and must keep the land open to the public for recreation. It may not carry out unneeded development or commercial operations, and it may not change Crystal Reservoir in a way that would harm wetlands upstream, subject to certain conditions.\n\nOnce the transfer is complete, the Forest Service would be required to recognize a permanent easement for the Red Mountain Ditch, allowing the city to use it for specified activities related to Crystal Reservoir."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Crystal Reservoir Conveyance Act\nThis bill directs the Forest Service to convey specified property and water rights in Ouray County, Colorado, to the City of Ouray, Colorado, for use as open space for recreational activities (such as fishing) at no cost to the public.\nThe property and water rights include the site known as Crystal Reservoir and the associated lake and infrastructure, Full Moon Dam and the associated facilities, and the approximately 45-acre parcel of land underlying and surrounding Crystal Reservoir.\nThe conveyance must (1) convey fee simple title to the land; (2) be subject to existing valid rights and easements; and (3) be completed at no cost to the city, except for costs related to necessary surveys.\nThe conveyance must also be subject to a reversionary interest whereby if the land is used in a manner that violates the conveyance, the land shall revert to the United States, subject to the discretion of the Forest Service.\nIn addition to holding the land open to the public for recreational purposes, the city must assume responsibility for Full Moon Dam and must not conduct unneeded development or commercial operations, nor alter Crystal Reservoir in a manner that would harm wetlands located upstream, subject to certain conditions.\nAfter the completion of this conveyance, the Forest Service must recognize a perpetual easement for the site known as Red Mountain Ditch for use by the city for specified activities related to Crystal Reservoir.",
+    "version": "Passed Senate"
+  },
   "v": 1
 }

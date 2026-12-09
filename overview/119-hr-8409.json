@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hspw00",
+      "name": "Transportation and Infrastructure"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Maxwell Frost (D-FL)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-04-21"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

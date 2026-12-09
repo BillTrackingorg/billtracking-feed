@@ -1,0 +1,13 @@
+{
+  "committees": [],
+  "congress": 119,
+  "lead": "Sen. Richard Blumenthal (D-CT)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-08-02"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

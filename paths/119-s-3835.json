@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "3835",
- "built_at": "2026-12-09T02:33:30+00:00",
- "source_count": 6,
+ "built_at": "2026-12-09T16:32:49+00:00",
+ "source_count": 8,
  "holds_full_record": true,
  "entries": [
   {
@@ -106,6 +106,46 @@
    "lead": false,
    "emoji": null,
    "vote": null
+  },
+  {
+   "order": 5,
+   "date": "2026-12-08",
+   "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+   "core": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent",
+   "code": "17000",
+   "source": "Library of Congress",
+   "chamber": "Senate",
+   "family": "passed_senate",
+   "label": "Passed Senate",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-28d40d0fa0770467",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "✅🏛️",
+   "vote": "(unanimous consent)"
+  },
+  {
+   "order": 6,
+   "date": "2026-12-08",
+   "text": "Passed Senate without amendment by Unanimous Consent.",
+   "core": "Passed Senate without amendment by Unanimous Consent",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": "passed_senate",
+   "label": "Passed Senate",
+   "tally": null,
+   "spine": false,
+   "subordinate": true,
+   "key": "1-30ee975bc024b96c",
+   "stands_in": 5,
+   "qualified": null,
+   "lead": true,
+   "emoji": "✅🏛️",
+   "vote": "(unanimous consent)"
   }
  ]
 }
