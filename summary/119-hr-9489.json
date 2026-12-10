@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-10T06:47:14Z",
+  "summary": {
+    "ai": {
+      "fp": "3727558e1848312f8474fb54194972422d19d249d64d2320c820a4f0f7ac0a40",
+      "model": "claude-haiku-5-5",
+      "text": "This bill gives families more time to put certain military death payments into a tax-advantaged savings account. Right now, a military death gratuity or a Servicemembers' Group Life Insurance (SGLI) payment can be placed into a Roth IRA or a Coverdell education savings account without counting toward the normal yearly contribution limits, but only if the money is deposited within one year of receiving it. The bill extends that window to three years.\n\nThe rule that a payment can be contributed without counting toward contribution limits is often called a qualified rollover. Under the bill, a contribution of a death gratuity or SGLI payment would qualify as a qualified rollover if it is made within three years of the date the payment was received.\n\nThe bill also includes transition rules for amounts received on or after October 7, 2001, and before the bill becomes law."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nGRACE for Military Survivors Act\nThis bill extends the period of time by which a military death gratuity or Servicemembers’ Group Life Insurance (SGLI) payment may be contributed to a Roth individual retirement account (Roth IRA) or Coverdell education savings account from one year to three years.\nAs background, an individual may contribute a military death gratuity or a SGLI payment (up to the sum of the gratuity and payment amount) to a Roth IRA or Coverdell education savings account. Under current law, such contributions will not count toward statutory contribution limits if the contribution is made within one year from the date the payment was received. (This is commonly referred to as a qualified rollover.)\nThe bill treats a contribution of a military death gratuity or SGLI payment to a Roth IRA or Coverdell education savings account as a qualified rollover if the contribution is made within three years of the date the payment was received. Transition rules apply to the rollover of such amounts received on or after October 7, 2001, and before the enactment of the bill.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

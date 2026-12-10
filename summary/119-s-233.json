@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-10T06:47:18Z",
+  "summary": {
+    "ai": {
+      "fp": "4bf2224101522bc234424bcb32f1a23788a3a8cc98ef8a2b4f79d7a4e9329911",
+      "model": "claude-haiku-5-5",
+      "text": "This bill requires the Office of National Drug Control Policy to check every year whether the World Anti-Doping Agency is run in a fair and independent way. The office would make this check in consultation with the United States Anti-Doping Agency, the United States Olympic and Paralympic Committee, and the Athletes' Advisory Council for Team USA.\n\nTo pass, the agency would need to meet three tests. First, it must have a credible and independent governance model that gives the United States fair representation. Second, it must fully carry out governance reforms that ensure independent management, or have already done so. Third, it must have fair ways of choosing independent athletes for decision-making roles on its Executive Committee, its Foundation Board, and its various expert advisory groups, committees, and working groups.\n\nIf the office finds that the agency does not meet these tests, the office must use all of its available tools and efforts to bring the agency into compliance. In that case, the office may also hold back up to the full amount of the United States' membership dues to the agency."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "Restoring Confidence in the World Anti-Doping Agency Act of 2025\nThis bill requires the Office of National Drug Control Policy (ONDCP) to annually evaluate the governance and procedures of the World Anti-Doping Agency (WADA).\nSpecifically, the ONDCP, in consultation with the United States Anti-Doping Agency, the United States Olympic and Paralympic Committee, the Athletes' Advisory Council (Team USA AC), must determine whether WADA\nhas a credible and independent governance model that provides for fair representation of the United States;\nfully implements or has implemented governance reforms to ensure independent governance; and\nhas fair processes and procedures for selecting independent athletes for decision-making roles on the WADA Executive Committee, the WADA Foundation Board, and relevant expert advisory groups, standing committees, permanent special committees, and working groups of WADA.\nIf the ONDCP determines WADA has not met these criteria, the ONDCP must use all available tools and efforts to bring WADA into compliance with them.\nFurther, upon such a determination, the ONDCP may withhold up to the full amount of the United States' membership dues to WADA.",
+    "version": "Reported to Senate"
+  },
+  "v": 1
+}

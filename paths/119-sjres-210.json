@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "sjres",
  "billNumber": "210",
- "built_at": "2026-12-08T04:18:30+00:00",
+ "built_at": "2026-12-10T06:51:31+00:00",
  "source_count": 11,
  "holds_full_record": true,
  "entries": [
@@ -130,8 +130,8 @@
   {
    "order": 6,
    "date": "2026-12-03",
-   "text": "Motion to table point of order by Senator Padilla that the motion to proceed to the measure is not entitled to expedited procedures under section 802 of the Congressional Review Act agreed to in Senate by Yea-Nay Vote. 52 - 45. Record Vote Number: 289.",
-   "core": "Motion to table point of order by Senator Padilla that the motion to proceed to the measure is not entitled to expedited procedures under section 802 of the Congressional Review Act agreed to in Senate by Yea-Nay Vote. 52 - 45",
+   "text": "Motion to table point of order by Senator Padilla that the motion to proceed to the measure is not entitled to expedited procedures under section 802(f) of the Congressional Review Act agreed to in Senate by Yea-Nay Vote. 52 - 45. Record Vote Number: 289.",
+   "core": "Motion to table point of order by Senator Padilla that the motion to proceed to the measure is not entitled to expedited procedures under section 802(f) of the Congressional Review Act agreed to in Senate by Yea-Nay Vote. 52 - 45",
    "code": null,
    "source": "Senate",
    "chamber": "Senate",
@@ -140,7 +140,7 @@
    "tally": "52 - 45",
    "spine": true,
    "subordinate": null,
-   "key": "1-d323145be211ab93",
+   "key": "1-e4cab12db8b5ae3d",
    "stands_in": null,
    "qualified": "Senate",
    "lead": true,
