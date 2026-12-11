@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-11T00:05:29Z",
+  "summary": {
+    "ai": {
+      "fp": "ae7e79d0bfaf35b07856a4553d87db624f8a3e5580c041a94dbd15a230ecafd8",
+      "model": "claude-haiku-5-5",
+      "text": "This bill loosens the rules that let employers holding a special wage certificate pay workers with disabilities less than the minimum wage.\n\nUnder the bill, a worker with a disability who is 24 or younger would no longer have to first receive pre-employment transition services and meet certain vocational rehabilitation criteria before starting subminimum-wage work.\n\nThe bill also changes the career counseling requirements for workers paid subminimum wages. Right now, employers must make sure these workers regularly receive career counseling, information, and referrals to other services from the state agency in charge. Under the bill, an employer meets this requirement if it can document that it reached out to the state agency on the worker's behalf, and the agency then failed to provide those services."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Restoration of Employment Choice for Adults with Disabilities Act\nThis bill relaxes requirements that allow entities with a special wage certificate to pay subminimum wages to individuals with disabilities.\nSpecifically, the bill eliminates a requirement that an individual with a disability who is age 24 or younger receive pre-employment transition services and meet specified vocational rehabilitation criteria before beginning subminimum wage work.\nThe bill also relaxes career counseling and service referral requirements that apply to an individual with a disability who is paid at a subminimum wage. Current law requires an entity to ensure that an individual employed at subminimum wage receives periodic career counseling, information, and referrals to other services from the designated state agency. Under the bill, this requirement is met if the employer makes a documented effort to contact the state agency for those resources on behalf of the employee, and the state agency subsequently fails to provide the counseling, information, and referrals.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

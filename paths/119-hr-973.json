@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "973",
- "built_at": "2026-12-09T11:05:43+00:00",
- "source_count": 22,
+ "built_at": "2026-12-11T00:06:12+00:00",
+ "source_count": 24,
  "holds_full_record": true,
  "entries": [
   {
@@ -385,6 +385,26 @@
    "qualified": null,
    "lead": true,
    "emoji": "📌",
+   "vote": null
+  },
+  {
+   "order": 19,
+   "date": "2026-12-09",
+   "text": "Signed by President.",
+   "core": "Signed by President",
+   "code": "36000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "signed",
+   "label": "Signed by Pres. Trump",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-37dd4c14a608ba86",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "📜✍️",
    "vote": null
   }
  ]

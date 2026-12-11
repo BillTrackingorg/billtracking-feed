@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-11T00:05:43Z",
+  "summary": {
+    "ai": {
+      "fp": "cf2a9293a80e18659643c8beacc09b85d179d138510b7dcc6537ac3cbdde07ef",
+      "model": "claude-haiku-5-5",
+      "text": "The Theodore Roosevelt National Park Wild Horses Protection Act requires the Department of the Interior to keep a genetically diverse herd of horses in the South Unit of Theodore Roosevelt National Park in North Dakota, with at least 150 horses. Interior must create a management plan that protects the horses while making sure the park's natural resources are not harmed.\n\nThe bill also bars Interior from removing horses from the park except in three situations: to keep the herd genetically diverse, in an emergency, or to protect public health and safety.\n\nEach year, Interior must monitor the horses, assess the herd's population, structure, and health, and publish its findings."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Theodore Roosevelt National Park Wild Horses Protection Act\nThis bill directs the Department of the Interior to maintain a genetically diverse herd of horses, with a population of no fewer than 150 horses, in the South Unit of Theodore Roosevelt National Park in North Dakota. Interior must develop a management plan to protect the horses while ensuring that the natural resources within the park are not adversely impacted.\nThe bill also prohibits Interior from removing horses from the park unless the removal is (1) to maintain a genetically diverse herd of horses, (2) in the case of an emergency, or (3) to protect public health and safety.\nInterior must annually monitor, assess, and publish findings regarding the population, structure, and health of the horses in the park.",
+    "version": "Passed Senate"
+  },
+  "v": 1
+}

@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-11T00:05:34Z",
+  "summary": {
+    "ai": {
+      "fp": "62687e84846bb061cd2fdc844a7c61891c57c39bb21fcd01b109526bea49b5dd",
+      "model": "claude-haiku-5-5",
+      "text": "This bill tells the National Park Service (NPS) to check how far along Next Generation 911 (NG911) systems are at the emergency communications centers in national park units, and to estimate what those systems would cost. NG911 is an updated way of receiving 911 calls. It uses digital, secure, internet-based technology that can work across different systems."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nMaking National Parks Safer Act\nThis bill directs the National Park Service (NPS) to assess the implementation status and estimated costs of Next Generation 911 (NG911) systems at existing emergency communications centers in NPS units. NG911 systems are certain interoperable, digital, and secure Internet Protocol-based systems for receiving 9-1-1 calls.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

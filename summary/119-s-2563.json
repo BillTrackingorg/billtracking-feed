@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-11T00:05:43Z",
+  "summary": {
+    "ai": {
+      "fp": "5c9870e7f57e765f17e634df0c279ff98ecab3ec62e38d5c70715f334eaa9c28",
+      "model": "claude-haiku-5-5",
+      "text": "This bill asks the Department of Commerce and the Government Accountability Office to study how well the United States attracts foreign investment from private companies based in trusted countries. The study would also look at the trade barriers that advanced technology companies face abroad.\n\nThe review would cover several areas. It would measure how much foreign investment currently helps the U.S. economy, and it would examine which federal policies make that investment easier. It would also look at the problems that foreign investment can create, especially when companies owned or backed by foreign governments, including countries of concern such as China, try to buy businesses in the United States. Finally, it would judge whether federal efforts to encourage foreign investment are good enough.\n\nAfter the review, Commerce would report its findings to Congress. The report would also include recommendations for how the United States can become more competitive in attracting foreign direct investment."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Global Investment in American Jobs Act of 2025\nThis bill requires the Department of Commerce and the Government Accountability Office to review and report on the global competitiveness of the United States in attracting foreign direct investment from responsible private sector entities based in trusted countries. The review must address foreign trade barriers faced by advanced technology firms.\nAmong other elements, the review must include an assessment of (1) the current economic impact of foreign direct investment in the United States; (2) federal policies that facilitate foreign direct investment; (3) challenges posed by foreign direct investment, particularly acquisitions, in the United States by state-owned or state-backed enterprises, including by companies or entities owned by foreign countries of concern (e.g., China); and (4) the adequacy of federal efforts to encourage and facilitate foreign direct investment in the United States.\nCommerce must report to Congress on the findings of the review and include recommendations for increasing the global competitiveness of the United States in attracting foreign direct investment.",
+    "version": "Passed Senate"
+  },
+  "v": 1
+}

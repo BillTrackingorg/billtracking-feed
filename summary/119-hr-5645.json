@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-11T00:05:33Z",
+  "summary": {
+    "ai": {
+      "fp": "3d9647d6687e1b110b0cb2a571c262099bb1018a315ba31a5b050ef1f1026abd",
+      "model": "claude-haiku-5-5",
+      "text": "The Pray Safe Act of 2025 would set up a central information hub within the Department of Homeland Security to help nonprofit groups, including faith-based organizations and houses of worship, stay safe and secure. The hub would offer guidance such as best practices and information about grants, covering threats like natural or human-caused disasters, terrorist attacks, and other incidents. The Department would update the hub every year and report those updates to Congress from time to time.\n\nThe bill also requires the Government Accountability Office to report to Congress on the status of federal grants and other help aimed at protecting nonprofits and houses of worship.\n\nThese requirements would expire four years after the bill becomes law."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nPray Safe Act of 2025\nThis bill temporarily establishes within the Department of Homeland Security (DHS) a centralized federal clearinghouse to provide information and resources (e.g., best practices and grant information) on safety and security for nonprofit organizations, including faith-based organizations, and houses of worship regarding natural or manmade disasters, terrorist attacks, and other threats or incidents. DHS must annually update the clearinghouse and periodically report these updates to Congress.\nAdditionally, the bill requires the Government Accountability Office to report to Congress on the status of federal grants and other resources devoted to the safety and security of nonprofit organizations, including faith-based organizations, and houses of worship.\nThe bill's requirements sunset four years after the bill's enactment.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

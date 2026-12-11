@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "sres",
  "billNumber": "979",
- "built_at": "2026-12-08T16:36:56+00:00",
+ "built_at": "2026-12-11T00:06:30+00:00",
  "source_count": 13,
  "holds_full_record": true,
  "entries": [
@@ -210,7 +210,7 @@
   {
    "order": 10,
    "date": "2026-12-07",
-   "text": "Considered by Senate.",
+   "text": "Considered by Senate. (consideration: CR S6012)",
    "core": "Considered by Senate",
    "code": null,
    "source": "Senate",

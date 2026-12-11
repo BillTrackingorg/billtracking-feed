@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-11T00:05:37Z",
+  "summary": {
+    "ai": {
+      "fp": "9dc5f00fae0df9fbc1262775c947b879cf640718144d94ca7a1e1f4229725102",
+      "model": "claude-haiku-5-5",
+      "text": "The Pechanga Band of Luiseño Mission Indians, a tribe with a reservation near Temecula, California, reached a water rights settlement with the United States and others in 2016. That agreement resolved the tribe's claims to water in the Santa Margarita River Watershed in Riverside County, and it became enforceable on October 1, 2020.\n\nThis bill makes two changes to that settlement agreement. First, it expands the definition of the tribe's reservation. The new definition covers any neighboring land that the United States held in trust for the tribe on the enforceability date. It also covers neighboring land within the Santa Margarita River Watershed that the United States places into trust for the tribe after that date.\n\nSecond, the bill widens how the Pechanga Water Quality Account can be used. Until now, the money in that account could be used only for groundwater desalination within the Wolf Valley Basin. Under the bill, it can also be used for other activities that address water quality problems in that basin."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nPechanga Band of Indians Water Rights Settlement Technical Amendments Act\nThis bill revises a specified water rights settlement agreement entered into by the Pechanga Band of Luiseño Mission Indians (a Tribe with a reservation located near Temecula, California), the United States, and others.\nThe Pechanga Settlement Agreement, enacted in 2016, resolved the Tribe's claims to water rights in the Santa Margarita River Watershed in Riverside County, California. The settlement agreement became enforceable on October 1, 2020.\nFirst, the bill revises the definition of reservation under the settlement agreement to include (1) any contiguous land held in trust by the United States for the Tribe on the enforceability date, and (2) any contiguous land located within the Santa Margarita River Watershed and placed into trust by the United States for the Tribe after the enforceability date.\nSecond, the bill expands the allowable uses of the Pechanga Water Quality Account to include activities to address water quality issues within the Wolf Valley Basin. Currently, these funds must be used only for groundwater desalination activities within the basin.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "2913",
- "built_at": "2026-12-10T06:51:26+00:00",
- "source_count": 22,
+ "built_at": "2026-12-11T00:06:15+00:00",
+ "source_count": 24,
  "holds_full_record": true,
  "entries": [
   {
@@ -265,6 +265,46 @@
    "qualified": null,
    "lead": true,
    "emoji": "⏱️",
+   "vote": null
+  },
+  {
+   "order": 13,
+   "date": "2026-12-09",
+   "text": "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 45 - 50. Record Vote Number: 300.",
+   "core": "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 45 - 50",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": "cloture_failed_mtp",
+   "label": "Cloture not invoked (on taking up the bill)",
+   "tally": "45 - 50",
+   "spine": true,
+   "subordinate": null,
+   "key": "1-93e8bee0d15efa79",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "⏱️",
+   "vote": "(45-50)"
+  },
+  {
+   "order": 14,
+   "date": "2026-12-09",
+   "text": "Motion by Senator Thune to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 300) entered in Senate.",
+   "core": "Motion by Senator Thune to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked () entered in Senate",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-53c1aabbfe6371ca",
+   "stands_in": null,
+   "qualified": null,
+   "lead": false,
+   "emoji": null,
    "vote": null
   }
  ]

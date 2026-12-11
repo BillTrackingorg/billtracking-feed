@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-11T00:05:27Z",
+  "summary": {
+    "ai": {
+      "fp": "59cb5ca850cfb6ecbdc2d76feacbcc6cd1da83d9ed62798401007eb3156e247c",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would stop private parties from going to U.S. federal or state court to enforce certain court rulings or arbitration awards made by foreign courts. The ban covers two kinds of foreign rulings. The first is a ruling that came from a dispute where a party's efforts to follow U.S. sanctions got in the way of carrying out a contract. The second is a ruling where the foreign court based its authority to hear the case on U.S. sanctions or export controls, or on a foreign law passed in response to them.\n\nThe federal government is exempt from this ban and could still bring these claims.\n\nThe ban applies to claims that are already pending when the bill becomes law, as well as to new claims filed afterward."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Protecting Americans from Russian Litigation Act of 2025\nThis bill generally prohibits private parties from filing civil claims in federal or state court to enforce certain judgments or arbitration awards issued by foreign courts. The prohibition applies if (1) the foreign judgment or arbitration award arose from a claim where actions to comply with U.S. sanctions impeded the performance of a contract, or (2) the foreign court or tribunal asserted jurisdiction based on the imposition of U.S. sanctions or export controls (or a foreign law enacted in response to U.S. sanctions or export controls).\nThe bill provides an exception for the federal government, which may continue to file these claims.\nThe general prohibition established by this bill applies to claims that are pending on or after this bill's date of enactment.",
+    "version": "Passed Senate"
+  },
+  "v": 1
+}

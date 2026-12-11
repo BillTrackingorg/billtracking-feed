@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-11T00:05:43Z",
+  "summary": {
+    "ai": {
+      "fp": "52cf9257b59078182cf5c73488087160076b6083bf0b7a1044e62ff6d0d30b86",
+      "model": "claude-haiku-5-5",
+      "text": "This bill extends the Digital Coast program, run by the National Oceanic and Atmospheric Administration (NOAA), through fiscal year 2030, and makes some changes to how it works. The program provides a digital platform that gives coastal communities data, tools, training, and other information to help them manage their coastlines.\n\nUnder the bill, NOAA must make sure that the data and the combined products built from that data under the program are fully and freely available on the program's website and through other sources. NOAA must also support existing efforts to collect and combine information about underground infrastructure and underground utilities.\n\nFinally, the training that NOAA offers under the program must be limited to technical instruction on how to use the data and tools the program provides."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "This bill reauthorizes through FY2030 the Digital Coast program managed by the National Oceanic and Atmospheric Administration (NOAA) and makes other changes to the program. Through the program, NOAA administers a digital platform with data, tools, training, and other information to support coastal management needs.\nThe bill requires NOAA to ensure that data and resulting integrated products developed under the program are fully and freely available on the program website and via other sources. Further, NOAA must support existing efforts to acquire and integrate data related to underground infrastructure and subsurface utilities.\nFinally, NOAA must limit trainings carried out under the program to technical instruction on the use of data and tools provided by the program.",
+    "version": "Passed Senate"
+  },
+  "v": 1
+}

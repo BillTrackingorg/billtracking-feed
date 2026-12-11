@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-11T00:05:16Z",
+  "summary": {
+    "ai": {
+      "fp": "75c733496b2ec3b8dc56abd0c0a31b092b80bd6bb6b6a3b723724e1edcead7a7",
+      "model": "claude-haiku-5-5",
+      "text": "This bill renames the Department of Veterans Affairs community-based outpatient clinic in Las Cruces, New Mexico, so that it will be called the Las Cruces Bataan Memorial Clinic."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Las Cruces Bataan Memorial Clinic Act\nThis bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Las Cruces, New Mexico, as the Las Cruces Bataan Memorial Clinic.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

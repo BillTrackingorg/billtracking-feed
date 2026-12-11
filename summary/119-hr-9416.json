@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-11T00:05:41Z",
+  "summary": {
+    "ai": {
+      "fp": "df19b7d88f931ddaff7519b4a8a5dcb0c358c3c0ab477701be7bcb62ff8afb9c",
+      "model": "claude-haiku-5-5",
+      "text": "This bill renames the Ocmulgee Mounds National Historical Park in Georgia as the Ocmulgee Mounds National Park. It also requires the federal government to place about 133.88 acres of land owned by the Muscogee (Creek) Nation into trust for the Tribe's benefit, at the Tribe's request.\n\nUnder the bill, the National Park Service must allow fishing in the park's waters. The Park Service may still limit fishing in certain areas or at certain times for reasons of public safety, park management, fish or wildlife management, or emergencies.\n\nThe land placed into trust will be treated as part of the Muscogee Creek Indian Reservation. The Tribe is barred from running gaming operations on that land."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nOcmulgee Mounds National Park Redesignation Act\nThis bill redesignates the Ocmulgee Mounds National Historical Park in Georgia as the Ocmulgee Mounds National Park. Additionally, the bill provides for land to be taken into trust for the benefit of the Muscogee (Creek) Nation.\nThe National Park Service (NPS) must allow fishing on the waters of the national park. However, the NPS may limit fishing in certain zones or periods for reasons of public safety, administration, fish or wildlife management, or emergencies.\nUpon the request of the Muscogee (Creek) Nation, the Department of the Interior must take into trust approximately 133.88 acres of land owned by the Tribe for the benefit of the Tribe. Land taken into trust must be considered part of the Muscogee Creek Indian Reservation. The bill prohibits the Tribe from conducting gaming activities on such land.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

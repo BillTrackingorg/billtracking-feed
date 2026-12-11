@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-11T00:05:42Z",
+  "summary": {
+    "ai": {
+      "fp": "a4ca2d29038175a402e252ca2a8bc353f35b83eb8f2b063b1ce9621966e42f48",
+      "model": "claude-haiku-5-5",
+      "text": "This bill lets the Department of the Interior acquire about 6,100 acres of land, or rights in that land, that are shown as \"Tracts to Include in Boundary\" on a map dated November 2022 titled \"Big Bend National Park, Proposed Boundary Adjustment.\" The land can be obtained either as a gift or through a trade.\n\nOnce the department acquires any of this land or rights in it, it must update the park's boundary so the land is inside the park, and it must manage that land as part of Big Bend National Park.\n\nThe department may not use eminent domain or condemnation to carry out this bill, meaning it cannot take private land against the owner's will."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Big Bend National Park Boundary Adjustment Act\nThis bill authorizes the Department of the Interior to acquire, by donation or exchange, approximately 6,100 acres of land or interests in land generally identified as Tracts to Include in Boundary on the map titled Big Bend National Park, Proposed Boundary Adjustment and dated November 2022.\nUpon the acquisition of any land or interests in land, Interior shall revise the boundary of the park to include the acquired land or interests in land and shall administer them as part of the park.\nInterior, in carrying out this bill, may not use eminent domain or condemnation.",
+    "version": "Passed Senate"
+  },
+  "v": 1
+}

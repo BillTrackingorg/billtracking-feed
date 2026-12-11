@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-11T00:05:37Z",
+  "summary": {
+    "ai": {
+      "fp": "422ca526727d18bb3bc3056d26639cc08954ae4accb76da7bfa1649035efeab8",
+      "model": "claude-haiku-5-5",
+      "text": "The Post-Disaster Protection Act gives people more time to challenge decisions about federal disaster aid. Under the bill, an applicant who wants to appeal a decision about their assistance, such as whether they qualify or how much they will receive, would have 90 days instead of 60 days to do so. The 90 days start on the day the applicant gets notice of the decision.\n\nThis appeal process generally covers public entities, individuals, households, and certain eligible nonprofit groups that apply to the Federal Emergency Management Agency (FEMA) for help after a major disaster or emergency has been declared."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Post-Disaster Protection Act\nThis bill extends from 60 days to 90 days the period during which an applicant for federal disaster assistance may appeal a decision relating to such assistance (e.g., eligibility or funding amounts). The period begins on the day the applicant receives notice of the decision. This administrative appeals process generally applies to public entities, individuals, households, and certain eligible nonprofits that apply for assistance from the Federal Emergency Management Agency (FEMA) pursuant to a major disaster or emergency declaration.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

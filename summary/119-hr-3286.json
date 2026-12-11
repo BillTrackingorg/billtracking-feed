@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-11T00:05:32Z",
+  "summary": {
+    "ai": {
+      "fp": "d8d27904481980ef926be0be07c4a854d222f6eab0120f76773e7905a00ba159",
+      "model": "claude-haiku-5-5",
+      "text": "This bill allows the National Park Service to enlarge Mammoth Cave National Park in Kentucky. It would let the Park Service acquire about 551.14 acres of land and land interests for the park. The Park Service could only obtain this land from a willing seller, through a donation, or through an exchange."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nMammoth Cave National Park Boundary Adjustment Act of 2026\nThis bill authorizes the National Park Service (NPS) to expand the boundary of Mammoth Cave National Park in Kentucky. Specifically, the bill authorizes the NPS to acquire approximately 551.14 acres of land and land interests for the park. The NPS may only obtain such land and interests from a willing seller, donation, or exchange.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

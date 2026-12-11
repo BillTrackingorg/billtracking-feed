@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsru00",
+      "name": "Rules"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Michelle Fischbach (R-MN)",
+  "start": {
+    "kind": "reported",
+    "on": "2026-12-09"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

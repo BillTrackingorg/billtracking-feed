@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-11T00:05:40Z",
+  "summary": {
+    "ai": {
+      "fp": "e357f43eb5b7f58bd8150b5f7b79c45477e46835e70a921b96f264c173ca07d6",
+      "model": "claude-haiku-5-5",
+      "text": "This bill asks the Department of the Interior to study whether the Lower Presidio Historic Park in Monterey, California, should become a unit of the National Park System. Interior would look at how nationally important the park is and consider different ways to preserve it."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nAmerican Sovereignty and Monterey Historic Military Site Study Act\nThis bill directs the Department of the Interior to study the suitability and feasibility of designating the Lower Presidio Historic Park in Monterey, California, as a unit of the National Park System. In conducting the study, Interior must evaluate the national significance of the park and consider alternatives for preservation.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}
