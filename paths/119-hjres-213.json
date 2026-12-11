@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hjres",
  "billNumber": "213",
- "built_at": "2026-12-09T11:05:25+00:00",
- "source_count": 17,
+ "built_at": "2026-12-11T14:58:13+00:00",
+ "source_count": 18,
  "holds_full_record": true,
  "entries": [
   {
@@ -326,6 +326,26 @@
    "lead": true,
    "emoji": "✅🏛️",
    "vote": "(50-39)"
+  },
+  {
+   "order": 16,
+   "date": "2026-12-08",
+   "text": "Message on Senate action sent to the House.",
+   "core": "Message on Senate action sent to the House",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-cc5104fb55f24c0d",
+   "stands_in": null,
+   "qualified": null,
+   "lead": false,
+   "emoji": null,
+   "vote": null
   }
  ]
 }

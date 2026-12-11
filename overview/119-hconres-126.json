@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsfa00",
+      "name": "Foreign Affairs"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Thomas Massie (R-KY)",
+  "start": {
+    "kind": "submitted",
+    "on": "2026-11-10"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

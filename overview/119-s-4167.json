@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "sshr00",
+      "name": "Health, Education, Labor, and Pensions"
+    }
+  ],
+  "congress": 119,
+  "lead": "Sen. Raphael Warnock (D-GA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-03-24"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

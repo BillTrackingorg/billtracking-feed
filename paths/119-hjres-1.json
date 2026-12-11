@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hjres",
  "billNumber": "1",
- "built_at": "2026-12-09T11:06:16+00:00",
+ "built_at": "2026-12-11T14:58:30+00:00",
  "source_count": 15,
  "holds_full_record": true,
  "entries": [
@@ -260,7 +260,7 @@
    "tally": "212 - 206",
    "spine": false,
    "subordinate": true,
-   "key": "1-6486e8fd038f3d58",
+   "key": "1-3f1d7f6dff71032c",
    "stands_in": 11,
    "qualified": null,
    "lead": true,

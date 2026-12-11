@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-04T00:43:01Z",
-  "summary": null,
+  "confirmed": "2026-12-11T14:56:29Z",
+  "summary": {
+    "ai": {
+      "fp": "5d57c8523a6bbebe6437aed5fc3bbf9977f0aafc019b2f87080fff4778a35028",
+      "model": "claude-haiku-5-5",
+      "text": "This bill brings the San Francisco Bay Program Office's powers in line with those of the Environmental Protection Agency's other regional programs that work on water quality and ecosystem restoration. The office oversees projects, activities, and studies aimed at restoring and protecting wetlands, watersheds, and habitats in the San Francisco Bay area.\n\nRight now, the office can provide money through cooperative agreements, grants, or other means, but only to states and certain other specified groups. The bill would also let the office provide funding through interagency agreements and contracts.\n\nThe bill further allows the office to give funding to federal agencies and to certain nonfederal entities."
+    },
+    "label": "Congressional Research Service, Reported to House",
+    "text": "This bill aligns the San Francisco Bay Program Office's authorities with the other regional geographical program offices of the Environmental Protection Agency that support water quality and ecosystem restoration. (The office oversees projects, activities, and studies to restore and protect wetlands, watersheds, and habitats in the San Francisco Bay area.)\nCurrently, the office may provide funding through cooperative agreements, grants, or other means to states and other specified entities. The bill allows the office to also provide funding through interagency agreements and contracts. Additionally, the bill allows the office to provide funding to federal agencies and certain nonfederal entities.",
+    "version": "Reported to House"
+  },
   "v": 1
 }

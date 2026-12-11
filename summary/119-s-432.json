@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-04T00:43:09Z",
-  "summary": null,
+  "confirmed": "2026-12-11T14:56:39Z",
+  "summary": {
+    "ai": {
+      "fp": "88ac5d93b12f94e87ce312eb9c9f3bddcca4177f2d05dd784bd37a8e3d2b33ea",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would create the Fort Ontario Holocaust Refugee Shelter National Historical Park in New York. The park would only be set up once the Department of the Interior has acquired enough land for it. Its purpose is to preserve and explain the stories of World War II refugees who were sheltered at Fort Ontario.\n\nUnder the bill, the Interior Department could buy land inside the park's proposed boundary. It could also make agreements to protect important historic or cultural sites on privately owned or non-federal land in or near the park, but only if those agreements make sure the public can reasonably get access to them.\n\nThe department could also enter into cooperative agreements to provide educational and interpretive materials at the park.\n\nFinally, the Interior Department would be required to finish a general management plan for the park within a set period of time."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.\nFort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act\nThis bill establishes the Fort Ontario Holocaust Refugee Shelter National Historical Park in New York, contingent on the acquisition of sufficient land by the Department of the Interior. The park is established to preserve and interpret the stories of World War II refugees housed at Fort Ontario.\nUnder the bill, Interior may (1) acquire land within the proposed park boundary; and (2) enter into agreements concerning significant historic or cultural resources on nonfederal land in or near the park, provided the agreements ensure reasonable public access.\nInterior may also enter into cooperative agreements for the provision of interpretive and educational resources in the park.\nInterior must complete a general management plan for the park within a specified period.",
+    "version": "Passed Senate"
+  },
   "v": 1
 }
