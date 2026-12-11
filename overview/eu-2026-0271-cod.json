@@ -1,0 +1,17 @@
+{
+ "committees": [
+  {
+   "code": "EMPL",
+   "name": "Employment and Social Affairs"
+  }
+ ],
+ "lead": "Marc Angel (S&D)",
+ "start": {
+  "kind": "proposed",
+  "on": "2026-09-15"
+ },
+ "status": {
+  "closed": false
+ },
+ "v": 1
+}
