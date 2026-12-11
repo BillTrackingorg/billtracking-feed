@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "5349",
- "built_at": "2026-12-08T16:37:23+00:00",
- "source_count": 20,
+ "built_at": "2026-12-11T00:33:23+00:00",
+ "source_count": 21,
  "holds_full_record": true,
  "entries": [
   {
@@ -346,6 +346,26 @@
    "lead": true,
    "emoji": "✅🏛️",
    "vote": "(unanimous consent)"
+  },
+  {
+   "order": 17,
+   "date": "2026-12-09",
+   "text": "Message on Senate action sent to the House.",
+   "core": "Message on Senate action sent to the House",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-03b17d40f27644fd",
+   "stands_in": null,
+   "qualified": null,
+   "lead": false,
+   "emoji": null,
+   "vote": null
   }
  ]
 }
