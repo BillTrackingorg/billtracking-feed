@@ -4,6 +4,11 @@
       "chamber": "House",
       "code": "hswm00",
       "name": "Ways and Means"
+    },
+    {
+      "chamber": "Senate",
+      "code": "ssfi00",
+      "name": "Finance"
     }
   ],
   "congress": 119,

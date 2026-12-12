@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hres",
  "billNumber": "1687",
- "built_at": "2026-12-09T16:32:52+00:00",
+ "built_at": "2026-12-12T07:42:27+00:00",
  "source_count": 5,
  "holds_full_record": true,
  "entries": [
@@ -30,7 +30,7 @@
   {
    "order": 1,
    "date": "2026-12-08",
-   "text": "Considered by unanimous consent.",
+   "text": "Considered by unanimous consent. (consideration: CR H6595)",
    "core": "Considered by unanimous consent",
    "code": "H30000",
    "source": "House floor actions",
@@ -50,7 +50,7 @@
   {
    "order": 2,
    "date": "2026-12-08",
-   "text": "Passed/agreed to in House: On agreeing to the resolution Agreed to without objection.",
+   "text": "Passed/agreed to in House: On agreeing to the resolution Agreed to without objection. (text: CR H6595)",
    "core": "Passed/agreed to in House: On agreeing to the resolution Agreed to without objection",
    "code": "8000",
    "source": "Library of Congress",
@@ -70,7 +70,7 @@
   {
    "order": 3,
    "date": "2026-12-08",
-   "text": "On agreeing to the resolution Agreed to without objection.",
+   "text": "On agreeing to the resolution Agreed to without objection. (text: CR H6595)",
    "core": "On agreeing to the resolution Agreed to without objection",
    "code": "H37100",
    "source": "House floor actions",

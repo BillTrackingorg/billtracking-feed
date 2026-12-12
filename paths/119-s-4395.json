@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "4395",
- "built_at": "2026-12-09T16:32:50+00:00",
+ "built_at": "2026-12-12T07:42:21+00:00",
  "source_count": 19,
  "holds_full_record": true,
  "entries": [
@@ -230,7 +230,7 @@
   {
    "order": 11,
    "date": "2026-12-08",
-   "text": "Considered under suspension of the rules.",
+   "text": "Considered under suspension of the rules. (consideration: CR H6576-6580)",
    "core": "Considered under suspension of the rules",
    "code": "H30000",
    "source": "House floor actions",
@@ -290,7 +290,7 @@
   {
    "order": 14,
    "date": "2026-12-08",
-   "text": "Considered as unfinished business.",
+   "text": "Considered as unfinished business. (consideration: CR H6594-6595)",
    "core": "Considered as unfinished business",
    "code": "H30000",
    "source": "House floor actions",
@@ -310,7 +310,7 @@
   {
    "order": 15,
    "date": "2026-12-08",
-   "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 379 - 23 (Roll no. 341).",
+   "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 379 - 23 (Roll no. 341). (text: CR H6576)",
    "core": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 379 - 23",
    "code": "8000",
    "source": "Library of Congress",
@@ -330,7 +330,7 @@
   {
    "order": 16,
    "date": "2026-12-08",
-   "text": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 379 - 23 (Roll no. 341).",
+   "text": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 379 - 23 (Roll no. 341). (text: CR H6576)",
    "core": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 379 - 23",
    "code": "H37300",
    "source": "House floor actions",
