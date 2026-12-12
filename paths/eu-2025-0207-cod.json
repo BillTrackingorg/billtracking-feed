@@ -5,9 +5,9 @@
  "year": "2025",
  "number": "0207",
  "ptype": "COD",
- "built_at": "2026-12-10T09:45:20+00:00",
+ "built_at": "2026-12-12T11:16:18+00:00",
  "source": "oeil-key-events",
- "source_count": 10,
+ "source_count": 11,
  "holds_full_record": true,
  "overrides_applied": null,
  "texture_count": 9,
@@ -334,6 +334,22 @@
    "subordinate": null,
    "key": "1-c388d42b697f93cd",
    "emoji": null
+  },
+  {
+   "order": 19,
+   "date": "2026-11-30",
+   "text": "Act adopted by Council after Parliament's 1st reading",
+   "doc": null,
+   "family": "council_adoption",
+   "label": "Adopted — Council gave the final green light",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-28d02c05f49930da",
+   "emoji": "✅"
   }
  ]
 }
