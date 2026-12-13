@@ -3,7 +3,9 @@
   "congress": 119,
   "lead": "Rep. Dan Newhouse (R-WA)",
   "status": {
-    "closed": false
+    "closed": true,
+    "how": "agreed",
+    "on": "2026-12-11"
   },
   "v": 1
 }

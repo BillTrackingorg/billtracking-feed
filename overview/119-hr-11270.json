@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsag00",
+      "name": "Agriculture"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Glenn Thompson (R-PA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-12-09"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

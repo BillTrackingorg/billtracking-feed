@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "921",
- "built_at": "2026-12-11T00:07:04+00:00",
- "source_count": 18,
+ "built_at": "2026-12-13T00:05:10+00:00",
+ "source_count": 20,
  "holds_full_record": true,
  "entries": [
   {
@@ -346,6 +346,46 @@
    "lead": false,
    "emoji": null,
    "vote": null
+  },
+  {
+   "order": 17,
+   "date": "2026-12-11",
+   "text": "Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 921 by Unanimous Consent.",
+   "core": "Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 921 by Unanimous Consent",
+   "code": "20500",
+   "source": "Library of Congress",
+   "chamber": "Senate",
+   "family": "concur_clean",
+   "label": "Agreed to other chamber's amendments (Senate)",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-275f4cca495b4f54",
+   "stands_in": null,
+   "qualified": "Senate",
+   "lead": true,
+   "emoji": "✅🏛️",
+   "vote": "(unanimous consent)"
+  },
+  {
+   "order": 18,
+   "date": "2026-12-11",
+   "text": "Senate agreed to the House amendment to S. 921 by Unanimous Consent.",
+   "core": "Senate agreed to the House amendment to S. 921 by Unanimous Consent",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": "concur_clean",
+   "label": "Agreed to other chamber's amendments (Senate)",
+   "tally": null,
+   "spine": false,
+   "subordinate": true,
+   "key": "1-e1c716ba4e51fce4",
+   "stands_in": 17,
+   "qualified": "Senate",
+   "lead": true,
+   "emoji": "✅🏛️",
+   "vote": "(unanimous consent)"
   }
  ]
 }

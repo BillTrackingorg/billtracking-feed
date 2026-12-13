@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "sres",
  "billNumber": "833",
- "built_at": "2026-12-10T06:50:36+00:00",
+ "built_at": "2026-12-13T00:06:10+00:00",
  "source_count": 2,
  "holds_full_record": true,
  "entries": [
@@ -40,7 +40,7 @@
    "tally": null,
    "spine": false,
    "subordinate": true,
-   "key": "1-445608aa904a17a0",
+   "key": "1-e27f5f5a39828a78",
    "stands_in": 0,
    "qualified": null,
    "lead": true,

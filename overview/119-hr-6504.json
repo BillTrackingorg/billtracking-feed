@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hswm00",
+      "name": "Ways and Means"
+    },
+    {
+      "chamber": "Senate",
+      "code": "ssfi00",
+      "name": "Finance"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Gregory Murphy (R-NC)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-12-09"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}
