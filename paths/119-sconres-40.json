@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "sconres",
  "billNumber": "40",
- "built_at": "2026-12-11T00:06:24+00:00",
+ "built_at": "2026-12-13T13:14:43+00:00",
  "source_count": 6,
  "holds_full_record": true,
  "entries": [
@@ -90,7 +90,7 @@
   {
    "order": 4,
    "date": "2026-12-09",
-   "text": "Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 40 - 58. Record Vote Number: 299.",
+   "text": "Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 40 - 58. Record Vote Number: 299. (CR S6071)",
    "core": "Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 40 - 58",
    "code": null,
    "source": "Senate",

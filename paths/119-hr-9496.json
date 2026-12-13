@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "9496",
- "built_at": "2026-12-11T00:06:08+00:00",
- "source_count": 24,
+ "built_at": "2026-12-13T13:14:32+00:00",
+ "source_count": 26,
  "holds_full_record": true,
  "entries": [
   {
@@ -385,6 +385,26 @@
    "qualified": null,
    "lead": true,
    "emoji": "📜✍️",
+   "vote": null
+  },
+  {
+   "order": 19,
+   "date": "2026-12-09",
+   "text": "Became Public Law No: 119-161.",
+   "core": "Became Public Law No: 119-161",
+   "code": "36000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "became_law",
+   "label": "Became Public Law",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-e72c13413410b9e5",
+   "stands_in": null,
+   "qualified": null,
+   "lead": false,
+   "emoji": null,
    "vote": null
   }
  ]

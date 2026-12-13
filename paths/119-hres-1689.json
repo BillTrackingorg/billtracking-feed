@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hres",
  "billNumber": "1689",
- "built_at": "2026-12-11T00:06:20+00:00",
+ "built_at": "2026-12-13T13:14:41+00:00",
  "source_count": 8,
  "holds_full_record": true,
  "entries": [
@@ -30,7 +30,7 @@
   {
    "order": 1,
    "date": "2026-12-09",
-   "text": "Considered under suspension of the rules.",
+   "text": "Considered under suspension of the rules. (consideration: CR H6616-6644)",
    "core": "Considered under suspension of the rules",
    "code": "H30000",
    "source": "House floor actions",
@@ -90,7 +90,7 @@
   {
    "order": 4,
    "date": "2026-12-09",
-   "text": "Considered as unfinished business.",
+   "text": "Considered as unfinished business. (consideration: CR H6645-6646)",
    "core": "Considered as unfinished business",
    "code": "H30000",
    "source": "House floor actions",
@@ -130,7 +130,7 @@
   {
    "order": 6,
    "date": "2026-12-09",
-   "text": "On motion to suspend the rules and agree to the resolution Agreed to by the Yeas and Nays: (2/3 required): 344 - 74 (Roll no. 343).",
+   "text": "On motion to suspend the rules and agree to the resolution Agreed to by the Yeas and Nays: (2/3 required): 344 - 74 (Roll no. 343). (text: CR H6616-6639)",
    "core": "On motion to suspend the rules and agree to the resolution Agreed to by the Yeas and Nays: (2/3 required): 344 - 74",
    "code": "H37300",
    "source": "House floor actions",

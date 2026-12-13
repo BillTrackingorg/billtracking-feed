@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "675",
- "built_at": "2026-12-11T00:06:11+00:00",
+ "built_at": "2026-12-13T13:14:34+00:00",
  "source_count": 27,
  "holds_full_record": true,
  "entries": [
@@ -430,7 +430,7 @@
   {
    "order": 21,
    "date": "2026-12-09",
-   "text": "Considered as unfinished business.",
+   "text": "Considered as unfinished business. (consideration: CR H6644-6645)",
    "core": "Considered as unfinished business",
    "code": "H30000",
    "source": "House floor actions",

@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "1377",
- "built_at": "2026-12-11T00:06:19+00:00",
+ "built_at": "2026-12-13T13:14:40+00:00",
  "source_count": 26,
  "holds_full_record": true,
  "entries": [
@@ -390,7 +390,7 @@
   {
    "order": 19,
    "date": "2026-12-09",
-   "text": "Considered under suspension of the rules.",
+   "text": "Considered under suspension of the rules. (consideration: CR H6715-6716)",
    "core": "Considered under suspension of the rules",
    "code": "H30000",
    "source": "House floor actions",
@@ -450,7 +450,7 @@
   {
    "order": 22,
    "date": "2026-12-09",
-   "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+   "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6716)",
    "core": "On motion to suspend the rules and pass the bill Agreed to by voice vote",
    "code": "H37300",
    "source": "House floor actions",

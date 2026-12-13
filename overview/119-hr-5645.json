@@ -9,6 +9,11 @@
       "chamber": "House",
       "code": "hshm00",
       "name": "Homeland Security"
+    },
+    {
+      "chamber": "Senate",
+      "code": "ssga00",
+      "name": "Homeland Security and Governmental Affairs"
     }
   ],
   "congress": 119,

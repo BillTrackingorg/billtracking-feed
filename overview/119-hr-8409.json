@@ -4,6 +4,11 @@
       "chamber": "House",
       "code": "hspw00",
       "name": "Transportation and Infrastructure"
+    },
+    {
+      "chamber": "Senate",
+      "code": "ssga00",
+      "name": "Homeland Security and Governmental Affairs"
     }
   ],
   "congress": 119,

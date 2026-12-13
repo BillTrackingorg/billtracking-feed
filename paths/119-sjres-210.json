@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "sjres",
  "billNumber": "210",
- "built_at": "2026-12-10T06:51:31+00:00",
+ "built_at": "2026-12-13T13:14:26+00:00",
  "source_count": 11,
  "holds_full_record": true,
  "entries": [
@@ -135,17 +135,17 @@
    "code": null,
    "source": "Senate",
    "chamber": "Senate",
-   "family": "tabled",
-   "label": "Tabled (Senate)",
+   "family": null,
+   "label": null,
    "tally": "52 - 45",
-   "spine": true,
+   "spine": false,
    "subordinate": null,
    "key": "1-e4cab12db8b5ae3d",
    "stands_in": null,
-   "qualified": "Senate",
-   "lead": true,
-   "emoji": "❌",
-   "vote": "(52-45)"
+   "qualified": null,
+   "lead": false,
+   "emoji": null,
+   "vote": null
   },
   {
    "order": 7,

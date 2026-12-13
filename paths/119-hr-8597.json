@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "8597",
- "built_at": "2026-12-11T00:06:17+00:00",
- "source_count": 17,
+ "built_at": "2026-12-13T13:14:39+00:00",
+ "source_count": 18,
  "holds_full_record": true,
  "entries": [
   {
@@ -190,7 +190,7 @@
   {
    "order": 9,
    "date": "2026-12-09",
-   "text": "Considered under suspension of the rules.",
+   "text": "Considered under suspension of the rules. (consideration: CR H6691-6693)",
    "core": "Considered under suspension of the rules",
    "code": "H30000",
    "source": "House floor actions",
@@ -250,7 +250,7 @@
   {
    "order": 12,
    "date": "2026-12-09",
-   "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+   "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6691)",
    "core": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote",
    "code": "H37300",
    "source": "House floor actions",
@@ -303,6 +303,26 @@
    "key": "1-cb6e264ff666f627",
    "stands_in": null,
    "qualified": null,
+   "lead": false,
+   "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 15,
+   "date": "2026-12-10",
+   "text": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 772.",
+   "core": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 772",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": "calendar_placement",
+   "label": "Placed on calendar (Senate)",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-2f03b61efd6a1491",
+   "stands_in": null,
+   "qualified": "Senate",
    "lead": false,
    "emoji": null,
    "vote": null

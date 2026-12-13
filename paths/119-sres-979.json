@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "sres",
  "billNumber": "979",
- "built_at": "2026-12-11T00:06:30+00:00",
+ "built_at": "2026-12-13T13:14:50+00:00",
  "source_count": 13,
  "holds_full_record": true,
  "entries": [
@@ -110,8 +110,8 @@
   {
    "order": 5,
    "date": "2026-12-02",
-   "text": "Cloture motion on the meaure presented in Senate. (CR S5905)",
-   "core": "Cloture motion on the meaure presented in Senate",
+   "text": "Cloture motion on the measure presented in Senate. (CR S5905)",
+   "core": "Cloture motion on the measure presented in Senate",
    "code": null,
    "source": "Senate",
    "chamber": "Senate",
@@ -120,7 +120,7 @@
    "tally": null,
    "spine": true,
    "subordinate": null,
-   "key": "1-7c4a485c64a78fd0",
+   "key": "1-f7109d37ef3f548e",
    "stands_in": null,
    "qualified": null,
    "lead": true,

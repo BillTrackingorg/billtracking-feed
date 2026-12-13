@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "8463",
- "built_at": "2026-12-11T00:06:14+00:00",
+ "built_at": "2026-12-13T13:14:36+00:00",
  "source_count": 27,
  "holds_full_record": true,
  "entries": [
@@ -370,7 +370,7 @@
   {
    "order": 18,
    "date": "2026-12-09",
-   "text": "Mrs. Luna moved that the House suspend the rules and agree to the Senate amendment.",
+   "text": "Mrs. Luna moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H6646-6650)",
    "core": "Mrs. Luna moved that the House suspend the rules and agree to the Senate amendment",
    "code": "H40140",
    "source": "House floor actions",
@@ -430,7 +430,7 @@
   {
    "order": 21,
    "date": "2026-12-09",
-   "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+   "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H6646-6649)",
    "core": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote",
    "code": "H41610",
    "source": "House floor actions",

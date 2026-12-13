@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "2001",
- "built_at": "2026-12-11T00:06:14+00:00",
+ "built_at": "2026-12-13T13:14:35+00:00",
  "source_count": 26,
  "holds_full_record": true,
  "entries": [
@@ -370,7 +370,7 @@
   {
    "order": 18,
    "date": "2026-12-09",
-   "text": "Mr. Bilirakis moved that the House suspend the rules and agree to the Senate amendment.",
+   "text": "Mr. Bilirakis moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H6684-6685)",
    "core": "Mr. Bilirakis moved that the House suspend the rules and agree to the Senate amendment",
    "code": "H40140",
    "source": "House floor actions",

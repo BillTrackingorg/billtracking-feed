@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hres",
  "billNumber": "1690",
- "built_at": "2026-12-11T00:06:20+00:00",
+ "built_at": "2026-12-13T13:14:41+00:00",
  "source_count": 5,
  "holds_full_record": true,
  "entries": [
@@ -30,7 +30,7 @@
   {
    "order": 1,
    "date": "2026-12-09",
-   "text": "Considered as privileged matter.",
+   "text": "Considered as privileged matter. (consideration: CR H6679-6682; text: CR H6679-6682)",
    "core": "Considered as privileged matter",
    "code": "H30000",
    "source": "House floor actions",

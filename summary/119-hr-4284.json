@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-13T13:12:44Z",
+  "summary": {
+    "ai": {
+      "fp": "dc6a30809921065c48f441c496332aff153e38b691d7bc97ae8ae8ce1a479e98",
+      "model": "claude-haiku-5-5",
+      "text": "This bill lets the Forest Service transfer a cemetery to a state government, local government, Indian tribe, or certain community land grant that has a genuine interest in or historic claim to it. The transfer happens without any payment or land exchange. It covers up to 40 acres of land that is used, or was used in the past, as a cemetery, plus up to 1 acre next to the cemetery.\n\nThe land must keep being used as a cemetery. If it stops being used that way, the Forest Service can take the land and any buildings or other improvements back for the United States.\n\nThe Forest Service may also waive certain costs of the transfer if a state government, local government, Indian tribe, or community land grant shows that it needs the waiver."
+    },
+    "label": "Congressional Research Service, Reported to House",
+    "text": "Small Cemetery Conveyance Act\nThis bill authorizes the Forest Service to convey, without a payment or exchange in land, a cemetery to a state government, local government, Indian tribe, or certain community land grant that has a bona fide interest or historic claim to the cemetery. This authorization applies to up to 40 acres of land that was used, or previously used, as a cemetery, including up to 1 acre adjacent to the land used as a cemetery.\nThe conveyed land must continue to be used as a cemetery. If it is not used for that purpose, the Forest Service may revert the land and any improvements back to the United States.\nThe Forest Service may waive certain conveyance costs upon the demonstrated need of a state government, local government, Indian tribe, or community land grant.",
+    "version": "Reported to House"
+  },
+  "v": 1
+}
