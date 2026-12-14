@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "sres",
  "billNumber": "998",
- "built_at": "2026-12-11T14:58:01+00:00",
+ "built_at": "2026-12-14T22:22:03+00:00",
  "source_count": 2,
  "holds_full_record": true,
  "entries": [
@@ -30,7 +30,7 @@
   {
    "order": 1,
    "date": "2026-12-10",
-   "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+   "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S6149; text: CR S6173)",
    "core": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent",
    "code": null,
    "source": "Senate",

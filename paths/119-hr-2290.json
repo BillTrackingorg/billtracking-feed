@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "2290",
- "built_at": "2026-12-11T14:58:01+00:00",
+ "built_at": "2026-12-14T22:22:02+00:00",
  "source_count": 24,
  "holds_full_record": true,
  "entries": [
@@ -350,7 +350,7 @@
   {
    "order": 17,
    "date": "2026-12-10",
-   "text": "Measure laid before Senate by unanimous consent.",
+   "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6117-6118)",
    "core": "Measure laid before Senate by unanimous consent",
    "code": null,
    "source": "Senate",
@@ -390,7 +390,7 @@
   {
    "order": 19,
    "date": "2026-12-10",
-   "text": "Passed Senate with amendments by Unanimous Consent.",
+   "text": "Passed Senate with amendments by Unanimous Consent. (text: CR S6117-6118)",
    "core": "Passed Senate with amendments by Unanimous Consent",
    "code": null,
    "source": "Senate",

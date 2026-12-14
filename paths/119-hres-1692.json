@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hres",
  "billNumber": "1692",
- "built_at": "2026-12-11T14:58:00+00:00",
+ "built_at": "2026-12-14T22:22:02+00:00",
  "source_count": 12,
  "holds_full_record": true,
  "entries": [
@@ -70,7 +70,7 @@
   {
    "order": 3,
    "date": "2026-12-10",
-   "text": "Considered as privileged matter.",
+   "text": "Considered as privileged matter. (consideration: CR H6819-6826; text: CR H6819)",
    "core": "Considered as privileged matter",
    "code": "H30000",
    "source": "House floor actions",
@@ -130,7 +130,7 @@
   {
    "order": 6,
    "date": "2026-12-10",
-   "text": "Considered as unfinished business.",
+   "text": "Considered as unfinished business. (consideration: CR H6838-6839)",
    "core": "Considered as unfinished business",
    "code": "H30000",
    "source": "House floor actions",
@@ -150,7 +150,7 @@
   {
    "order": 7,
    "date": "2026-12-10",
-   "text": "On ordering the previous question Agreed to by the Yeas and Nays: 212 - 211 (Roll no. 348).",
+   "text": "On ordering the previous question Agreed to by the Yeas and Nays: 212 - 211 (Roll no. 348). (consideration: CR H6838-6839)",
    "core": "On ordering the previous question Agreed to by the Yeas and Nays: 212 - 211",
    "code": "H35000",
    "source": "House floor actions",

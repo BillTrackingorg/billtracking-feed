@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "1520",
- "built_at": "2026-12-13T00:05:09+00:00",
- "source_count": 41,
+ "built_at": "2026-12-14T22:21:53+00:00",
+ "source_count": 43,
  "holds_full_record": true,
  "entries": [
   {
@@ -530,7 +530,7 @@
   {
    "order": 26,
    "date": "2026-12-11",
-   "text": "Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303.",
+   "text": "Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303. (CR S6351)",
    "core": "Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14",
    "code": null,
    "source": "Senate",
@@ -550,7 +550,7 @@
   {
    "order": 27,
    "date": "2026-12-11",
-   "text": "Considered by Senate.",
+   "text": "Considered by Senate. (consideration: CR S6351-6352)",
    "core": "Considered by Senate",
    "code": null,
    "source": "Senate",
@@ -630,7 +630,7 @@
   {
    "order": 31,
    "date": "2026-12-11",
-   "text": "Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 304.",
+   "text": "Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 304. (CR S6393)",
    "core": "Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25",
    "code": null,
    "source": "Senate",
@@ -690,7 +690,7 @@
   {
    "order": 34,
    "date": "2026-12-11",
-   "text": "Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.",
+   "text": "Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305. (consideration: CR S6393)",
    "core": "Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14",
    "code": null,
    "source": "Senate",
@@ -745,6 +745,26 @@
    "qualified": null,
    "lead": true,
    "emoji": "📌",
+   "vote": null
+  },
+  {
+   "order": 37,
+   "date": "2026-12-12",
+   "text": "Signed by President.",
+   "core": "Signed by President",
+   "code": "36000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "signed",
+   "label": "Signed by Pres. Trump",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-cbe4d41a52160637",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "📜✍️",
    "vote": null
   }
  ]

@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "7613",
- "built_at": "2026-12-11T14:58:01+00:00",
+ "built_at": "2026-12-14T22:22:03+00:00",
  "source_count": 31,
  "holds_full_record": true,
  "entries": [
@@ -450,7 +450,7 @@
   {
    "order": 22,
    "date": "2026-12-10",
-   "text": "Measure laid before Senate by unanimous consent.",
+   "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6140)",
    "core": "Measure laid before Senate by unanimous consent",
    "code": null,
    "source": "Senate",
@@ -490,7 +490,7 @@
   {
    "order": 24,
    "date": "2026-12-10",
-   "text": "Passed Senate with an amendment by Voice Vote.",
+   "text": "Passed Senate with an amendment by Voice Vote. (text of amendment in the nature of a substitute: CR S6328-6346)",
    "core": "Passed Senate with an amendment by Voice Vote",
    "code": null,
    "source": "Senate",

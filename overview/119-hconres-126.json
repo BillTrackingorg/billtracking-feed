@@ -4,6 +4,11 @@
       "chamber": "House",
       "code": "hsfa00",
       "name": "Foreign Affairs"
+    },
+    {
+      "chamber": "Senate",
+      "code": "ssfr00",
+      "name": "Foreign Relations"
     }
   ],
   "congress": 119,

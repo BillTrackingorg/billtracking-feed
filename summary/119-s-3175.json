@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-13T13:13:41Z",
-  "summary": null,
+  "confirmed": "2026-12-14T22:21:29Z",
+  "summary": {
+    "ai": {
+      "fp": "8c72e64cad6cf3bf212802aa24e359baefdcaa1fabfa867441ebe4a3092b2613",
+      "model": "claude-haiku-5-5",
+      "text": "The CIPZIP Act of 2025 would require the U.S. Postal Service to set up and publicly share a process for handling requests from state, local, and tribal governments that want to change ZIP code areas, either by creating new ZIP codes or by redrawing existing boundaries. It would also create a pilot program that lets these governments help pay for the costs of such changes.\n\nIf the Postal Service turns down one of these requests, it would have to explain the decision in writing. That explanation would have to say whether the Postal Service's own financial costs played a role and, if they did, give an estimate of those costs.\n\nUnder the pilot program, the Postal Service could make agreements with these governments to receive money, property, or services to cover the costs of changing or realigning ZIP code boundaries. If the Postal Service denies a request because of cost, it would have to tell the government how much the change is estimated to cost and let it know about the pilot program. If cost is the only reason for the denial and the government can cover that cost under a pilot program agreement, the Postal Service would have to accept the agreement and approve the requested change."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Community Involvement and Partnership in Zone Improvement Plans Act of 2025 or the CIPZIP Act of 2025\nThis bill requires the U.S. Postal Service (USPS) to establish and make public a process for considering requests from state, local, and tribal (SLT) governments to modify ZIP code coverage areas by establishing new ZIP codes or changing existing ZIP code boundaries. The bill also establishes a pilot program that allows SLT governments to offset the costs of ZIP code boundary changes and realignments.\nUnder the bill, if USPS denies an SLT government request, it must provide a written explanation of the reasons for the denial. The explanation must indicate whether USPS financial costs were a factor in the denial and, if so, provide an estimate of those costs.\nThe bill also establishes a pilot program under which USPS may enter into agreements with SLT governments to receive money, property, or services from them to defray the costs of ZIP code boundary changes or realignments. If USPS denies a request because of cost to USPS, it must notify the requesting government of the estimated costs and of the pilot program. If these costs are the only factor in the denial, and the requesting government is able to defray those costs under a pilot program agreement, then USPS must accept the agreement and approve the requested modification.",
+    "version": "Passed Senate"
+  },
   "v": 1
 }
