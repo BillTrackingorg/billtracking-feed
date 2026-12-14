@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-11T14:57:26Z",
-  "summary": null,
+  "confirmed": "2026-12-14T04:59:15Z",
+  "summary": {
+    "ai": {
+      "fp": "c58b9c838cd9374fa77957c2b9dcbb9da7b4a45e5d5ab6166a140da4d8547f06",
+      "model": "claude-haiku-5-5",
+      "text": "This bill, the BARK Act of 2025, protects people and groups who donate pet food and pet supplies from many legal claims. It covers donations to nonprofit organizations such as animal shelters, and to states and local governments. The protection applies when the donated food or supplies meet all quality and labeling standards and are given in good faith so they can reach pets, service animals, or emotional support animals.\n\nThe bill also limits legal liability for the nonprofits, states, and local governments that receive these donations in good faith and pass them on to animals. Their protection is similar in scope.\n\nThese protections do not cover gross negligence or intentional misconduct that causes injury or death to the animal or person who ultimately uses or receives the item.\n\nThe bill also gives some protection to donors whose pet food or supplies do not fully meet quality and labeling standards. That protection applies only if the receiving nonprofit, state, or local government is told about the damaged or defective condition and agrees to recondition the items."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Bring Animals Relief and Kibble Act of 2025 or the BARK Act of 2025\nThis bill provides civil and criminal liability protections for the donation of pet food and pet supplies to nonprofit organizations (e.g., animal shelters), states, or local governments.\nSpecifically, the bill limits liability for persons (individuals or entities) arising from the nature, age, packaging, or condition of food or pet supplies that meet all quality and labeling standards and are donated in good faith for the ultimate distribution to pets, service animals, or emotional support animals.\nFurther, the bill limits liability for nonprofit organizations, states, or local governments arising from donated items received in good faith for the ultimate distribution to pets, service animals, or emotional support animals.\nThese liability protections for persons, nonprofit organizations, states, and local governments do not apply to acts or omissions that constitute gross negligence or intentional misconduct resulting in injury or death to the ultimate user or recipient.\nIn addition, the bill limits liability for persons who donate, in good faith, pet food or pet supplies that do not meet all quality and labeling standards if the nonprofit organization, state, or local government receiving the items is informed of the distressed or defective condition and agrees to recondition them.",
+    "version": "Passed Senate"
+  },
   "v": 1
 }
