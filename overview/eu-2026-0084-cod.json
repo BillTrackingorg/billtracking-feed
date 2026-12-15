@@ -1,0 +1,17 @@
+{
+ "committees": [
+  {
+   "code": "ITRE",
+   "name": "Industry, Research and Energy"
+  }
+ ],
+ "lead": "Christophe Grudler (Renew)",
+ "start": {
+  "kind": "proposed",
+  "on": "2026-04-07"
+ },
+ "status": {
+  "closed": false
+ },
+ "v": 1
+}

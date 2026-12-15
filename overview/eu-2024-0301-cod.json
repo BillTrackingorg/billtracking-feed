@@ -9,13 +9,16 @@
    "name": "Internal Market and Consumer Protection"
   }
  ],
+ "law": "Regulation 2026/2697",
  "lead": "Johan Danielsson (S&D) and Andreas Schwab (EPP)",
  "start": {
   "kind": "proposed",
   "on": "2024-11-13"
  },
  "status": {
-  "closed": false
+  "closed": true,
+  "how": "law",
+  "on": "2026-12-10"
  },
  "v": 1
 }

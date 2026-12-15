@@ -1,0 +1,17 @@
+{
+ "committees": [
+  {
+   "code": "ITRE",
+   "name": "Industry, Research and Energy"
+  }
+ ],
+ "lead": "Niels Fuglsang (S&D)",
+ "start": {
+  "kind": "proposed",
+  "on": "2025-12-10"
+ },
+ "status": {
+  "closed": false
+ },
+ "v": 1
+}
