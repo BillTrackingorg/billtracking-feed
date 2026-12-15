@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hswm00",
+      "name": "Ways and Means"
+    },
+    {
+      "chamber": "House",
+      "code": "hsed00",
+      "name": "Education and Workforce"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Jason Smith (R-MO)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-12-11"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

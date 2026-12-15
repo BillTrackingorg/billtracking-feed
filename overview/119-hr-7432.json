@@ -1,0 +1,29 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hswm00",
+      "name": "Ways and Means"
+    },
+    {
+      "chamber": "House",
+      "code": "hsba00",
+      "name": "Financial Services"
+    },
+    {
+      "chamber": "Senate",
+      "code": "ssfi00",
+      "name": "Finance"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Darin LaHood (R-IL)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-02-09"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

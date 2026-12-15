@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hssy00",
+      "name": "Science, Space, and Technology"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Thomas Kean (R-NJ)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-09-26"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

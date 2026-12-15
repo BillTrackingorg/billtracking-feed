@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "2290",
- "built_at": "2026-12-14T22:22:02+00:00",
- "source_count": 24,
+ "built_at": "2026-12-15T16:45:22+00:00",
+ "source_count": 25,
  "holds_full_record": true,
  "entries": [
   {
@@ -425,6 +425,26 @@
    "qualified": null,
    "lead": false,
    "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 21,
+   "date": "2026-12-14",
+   "text": "House agreed to Senate amendments with amendments pursuant to H. Res. 1697",
+   "core": "House agreed to Senate amendments with amendments pursuant to H. Res. 1697",
+   "code": "H1B000",
+   "source": "House floor actions",
+   "chamber": "House",
+   "family": "concur_amended",
+   "label": "Agreed to with a further amendment (House)",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-1ba3c5aeaf801eae",
+   "stands_in": null,
+   "qualified": "House",
+   "lead": true,
+   "emoji": "📝",
    "vote": null
   }
  ]

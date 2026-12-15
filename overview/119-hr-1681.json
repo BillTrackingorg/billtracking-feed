@@ -1,0 +1,34 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsif00",
+      "name": "Energy and Commerce"
+    },
+    {
+      "chamber": "House",
+      "code": "hsii00",
+      "name": "Natural Resources"
+    },
+    {
+      "chamber": "House",
+      "code": "hsag00",
+      "name": "Agriculture"
+    },
+    {
+      "chamber": "Senate",
+      "code": "sscm00",
+      "name": "Commerce, Science, and Transportation"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Gabe Evans (R-CO)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-02-27"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

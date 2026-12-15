@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "11270",
- "built_at": "2026-12-13T00:05:12+00:00",
- "source_count": 16,
+ "built_at": "2026-12-15T16:45:22+00:00",
+ "source_count": 18,
  "holds_full_record": true,
  "entries": [
   {
@@ -90,7 +90,7 @@
   {
    "order": 4,
    "date": "2026-12-11",
-   "text": "Considered under the provisions of rule H. Res. 1693.",
+   "text": "Considered under the provisions of rule H. Res. 1693. (consideration: CR H6875-7021)",
    "core": "Considered under the provisions of rule H. Res. 1693",
    "code": "H30000",
    "source": "House floor actions",
@@ -210,7 +210,7 @@
   {
    "order": 10,
    "date": "2026-12-11",
-   "text": "On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355).",
+   "text": "On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355). (text: CR H6875-7012)",
    "core": "On passage Passed by the Yeas and Nays: 376 - 43",
    "code": "H37100",
    "source": "House floor actions",
@@ -270,7 +270,7 @@
   {
    "order": 13,
    "date": "2026-12-11",
-   "text": "Motion to proceed to consideration of measure made in Senate.",
+   "text": "Motion to proceed to consideration of measure made in Senate. (CR S6394)",
    "core": "Motion to proceed to consideration of measure made in Senate",
    "code": null,
    "source": "Senate",
@@ -290,7 +290,7 @@
   {
    "order": 14,
    "date": "2026-12-11",
-   "text": "Cloture motion on the motion to proceed to the measure presented in Senate.",
+   "text": "Cloture motion on the motion to proceed to the measure presented in Senate. (CR S6394)",
    "core": "Cloture motion on the motion to proceed to the measure presented in Senate",
    "code": null,
    "source": "Senate",
@@ -305,6 +305,46 @@
    "qualified": null,
    "lead": true,
    "emoji": "⏱️",
+   "vote": null
+  },
+  {
+   "order": 15,
+   "date": "2026-12-14",
+   "text": "Cloture on the motion to proceed to the measure invoked in Senate by Yea-Nay Vote. 83 - 6. Record Vote Number: 307.",
+   "core": "Cloture on the motion to proceed to the measure invoked in Senate by Yea-Nay Vote. 83 - 6",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": "cloture_invoked_mtp",
+   "label": "Cloture invoked (on taking up the bill)",
+   "tally": "83 - 6",
+   "spine": true,
+   "subordinate": null,
+   "key": "1-41077ca068f92f00",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "⏱️",
+   "vote": "(83-6)"
+  },
+  {
+   "order": 16,
+   "date": "2026-12-14",
+   "text": "Motion to proceed to measure considered in Senate.",
+   "core": "Motion to proceed to measure considered in Senate",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": "mtp_pending",
+   "label": "Motion to proceed filed",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-2f620b4efa0c5cf3",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "🗳️",
    "vote": null
   }
  ]

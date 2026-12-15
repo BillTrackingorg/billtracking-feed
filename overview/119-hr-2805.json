@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsif00",
+      "name": "Energy and Commerce"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Tim Walberg (R-MI)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-04-09"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

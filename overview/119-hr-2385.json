@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hssy00",
+      "name": "Science, Space, and Technology"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Jay Obernolte (R-CA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-03-26"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

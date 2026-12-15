@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsif00",
+      "name": "Energy and Commerce"
+    },
+    {
+      "chamber": "House",
+      "code": "hssy00",
+      "name": "Science, Space, and Technology"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Zoe Lofgren (D-CA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-11-20"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}
