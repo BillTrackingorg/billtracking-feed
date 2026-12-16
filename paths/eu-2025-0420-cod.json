@@ -5,12 +5,12 @@
  "year": "2025",
  "number": "0420",
  "ptype": "COD",
- "built_at": "2026-12-06T23:26:35+00:00",
+ "built_at": "2026-12-16T22:11:44+00:00",
  "source": "oeil-key-events",
- "source_count": 4,
+ "source_count": 6,
  "holds_full_record": true,
  "overrides_applied": null,
- "texture_count": 10,
+ "texture_count": 11,
  "texture_source": "cellar-authority-events",
  "entries": [
   {
@@ -256,6 +256,56 @@
    "subordinate": null,
    "key": "1-856de53b2400a8c3",
    "emoji": null
+  },
+  {
+   "order": 14,
+   "date": "2026-12-09",
+   "text": "Adoption of negotiating mandate by Coreper",
+   "doc": null,
+   "code": "ADP_MAND_NGT_INST_COREPER_byCONSIL",
+   "src": "cellar",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-aef92b0a309997ed",
+   "emoji": null
+  },
+  {
+   "order": 15,
+   "date": "2026-12-15",
+   "text": "Decision by Parliament, 1st reading",
+   "doc": "T10-0421/2026",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-86861cf603219149",
+   "emoji": null
+  },
+  {
+   "order": 16,
+   "date": "2026-12-15",
+   "text": "Matter referred back to the committee responsible for interinstitutional negotiations",
+   "doc": null,
+   "family": "referred_back",
+   "label": "Plenary sent the file back to committee",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-94747ecf81734b5b",
+   "emoji": "↩️"
   }
  ]
 }
