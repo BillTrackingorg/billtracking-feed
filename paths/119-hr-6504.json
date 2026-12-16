@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "6504",
- "built_at": "2026-12-13T00:05:13+00:00",
- "source_count": 22,
+ "built_at": "2026-12-16T08:06:16+00:00",
+ "source_count": 23,
  "holds_full_record": true,
  "entries": [
   {
@@ -330,7 +330,7 @@
   {
    "order": 16,
    "date": "2026-12-11",
-   "text": "Measure laid before Senate by unanimous consent.",
+   "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6400)",
    "core": "Measure laid before Senate by unanimous consent",
    "code": null,
    "source": "Senate",
@@ -370,7 +370,7 @@
   {
    "order": 18,
    "date": "2026-12-11",
-   "text": "Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.",
+   "text": "Passed Senate with an amendment and an amendment to the Title by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6400)",
    "core": "Passed Senate with an amendment and an amendment to the Title by Unanimous Consent",
    "code": null,
    "source": "Senate",
@@ -386,6 +386,26 @@
    "lead": true,
    "emoji": "✅🏛️",
    "vote": "(unanimous consent)"
+  },
+  {
+   "order": 19,
+   "date": "2026-12-14",
+   "text": "Message on Senate action sent to the House.",
+   "core": "Message on Senate action sent to the House",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-2f9a41a9a06e99ca",
+   "stands_in": null,
+   "qualified": null,
+   "lead": false,
+   "emoji": null,
+   "vote": null
   }
  ]
 }

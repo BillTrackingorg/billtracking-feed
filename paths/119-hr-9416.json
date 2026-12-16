@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "9416",
- "built_at": "2026-12-13T00:05:12+00:00",
- "source_count": 20,
+ "built_at": "2026-12-16T08:06:08+00:00",
+ "source_count": 21,
  "holds_full_record": true,
  "entries": [
   {
@@ -350,7 +350,7 @@
   {
    "order": 17,
    "date": "2026-12-11",
-   "text": "Passed Senate without amendment by Unanimous Consent.",
+   "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6399-6400)",
    "core": "Passed Senate without amendment by Unanimous Consent",
    "code": null,
    "source": "Senate",
@@ -366,6 +366,26 @@
    "lead": true,
    "emoji": "✅🏛️",
    "vote": "(unanimous consent)"
+  },
+  {
+   "order": 18,
+   "date": "2026-12-14",
+   "text": "Message on Senate action sent to the House.",
+   "core": "Message on Senate action sent to the House",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-4b3700c8641ddf22",
+   "stands_in": null,
+   "qualified": null,
+   "lead": false,
+   "emoji": null,
+   "vote": null
   }
  ]
 }

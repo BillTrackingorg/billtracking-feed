@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "sres",
  "billNumber": "954",
- "built_at": "2026-12-13T00:05:14+00:00",
+ "built_at": "2026-12-16T08:06:23+00:00",
  "source_count": 7,
  "holds_full_record": true,
  "entries": [
@@ -70,7 +70,7 @@
   {
    "order": 3,
    "date": "2026-12-11",
-   "text": "Measure laid before Senate by unanimous consent.",
+   "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6404-6405)",
    "core": "Measure laid before Senate by unanimous consent",
    "code": null,
    "source": "Senate",
@@ -110,7 +110,7 @@
   {
    "order": 5,
    "date": "2026-12-11",
-   "text": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
+   "text": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent. (text: CR S6405)",
    "core": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent",
    "code": null,
    "source": "Senate",

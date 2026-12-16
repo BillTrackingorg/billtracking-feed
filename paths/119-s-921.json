@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "921",
- "built_at": "2026-12-13T00:05:10+00:00",
+ "built_at": "2026-12-16T08:06:02+00:00",
  "source_count": 20,
  "holds_full_record": true,
  "entries": [
@@ -370,7 +370,7 @@
   {
    "order": 18,
    "date": "2026-12-11",
-   "text": "Senate agreed to the House amendment to S. 921 by Unanimous Consent.",
+   "text": "Senate agreed to the House amendment to S. 921 by Unanimous Consent. (consideration: CR S6402)",
    "core": "Senate agreed to the House amendment to S. 921 by Unanimous Consent",
    "code": null,
    "source": "Senate",
