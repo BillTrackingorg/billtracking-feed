@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsru00",
+      "name": "Rules"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Kat Cammack (R-FL)",
+  "start": {
+    "kind": "submitted",
+    "on": "2026-12-11"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

@@ -13,7 +13,9 @@
     "on": "2026-12-14"
   },
   "status": {
-    "closed": false
+    "closed": true,
+    "how": "agreed",
+    "on": "2026-12-15"
   },
   "v": 1
 }

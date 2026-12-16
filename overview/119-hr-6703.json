@@ -1,0 +1,29 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsif00",
+      "name": "Energy and Commerce"
+    },
+    {
+      "chamber": "House",
+      "code": "hsed00",
+      "name": "Education and Workforce"
+    },
+    {
+      "chamber": "House",
+      "code": "hswm00",
+      "name": "Ways and Means"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Mariannette Miller-Meeks (R-IA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-12-15"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

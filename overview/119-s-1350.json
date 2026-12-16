@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "ssaf00",
+      "name": "Agriculture, Nutrition, and Forestry"
+    }
+  ],
+  "congress": 119,
+  "lead": "Sen. Tommy Tuberville (R-AL)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-04-08"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

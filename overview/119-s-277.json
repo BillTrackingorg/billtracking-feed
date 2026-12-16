@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "ssaf00",
+      "name": "Agriculture, Nutrition, and Forestry"
+    }
+  ],
+  "congress": 119,
+  "lead": "Sen. Marsha Blackburn (R-TN)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-01-28"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

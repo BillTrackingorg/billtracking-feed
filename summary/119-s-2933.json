@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-09T02:31:58Z",
-  "summary": null,
+  "confirmed": "2026-12-16T18:58:58Z",
+  "summary": {
+    "ai": {
+      "fp": "54ddc91c12ffe371237e75b0db96773753aa44f41ff9257bb821710479d0fc78",
+      "model": "claude-haiku-5-5",
+      "text": "This bill renames a playground in the New River Gorge National Park and Preserve in West Virginia. The new name would be the Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "This bill redesignates a playground in the New River Gorge National Park and Preserve in West Virginia as the Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer.",
+    "version": "Passed Senate"
+  },
   "v": 1
 }

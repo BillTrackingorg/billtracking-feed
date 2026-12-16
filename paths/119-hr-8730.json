@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "8730",
- "built_at": "2026-12-13T13:14:40+00:00",
- "source_count": 14,
+ "built_at": "2026-12-16T19:05:24+00:00",
+ "source_count": 15,
  "holds_full_record": true,
  "entries": [
   {
@@ -223,6 +223,26 @@
    "key": "1-3e4d23b75c5d648b",
    "stands_in": null,
    "qualified": null,
+   "lead": false,
+   "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 11,
+   "date": "2026-12-14",
+   "text": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 773.",
+   "core": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 773",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": "calendar_placement",
+   "label": "Placed on calendar (Senate)",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-68f629922e8d0c0c",
+   "stands_in": null,
+   "qualified": "Senate",
    "lead": false,
    "emoji": null,
    "vote": null

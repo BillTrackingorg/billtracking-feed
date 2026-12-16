@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-09T02:32:34Z",
-  "summary": null,
+  "confirmed": "2026-12-16T18:59:31Z",
+  "summary": {
+    "ai": {
+      "fp": "0f015085d6c8d98040a80983e945bcea92ac72c7ed30e4370d8abce6505f09b1",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would require the President to block visas and freeze property of foreign individuals who knowingly and directly take part in, or help with, forced organ harvesting in China. Under the bill, forced organ harvesting means taking one or more organs from a person through coercion, kidnapping, deception, fraud, or abuse of power or of a vulnerable position.\n\nThe bill allows exceptions to these sanctions in certain situations related to national security or the delivery of humanitarian aid.\n\nThe Department of State would also be required to report on China's policies and practices concerning organ transplants.\n\nThe requirement to impose these sanctions would end five years after the bill becomes law."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Falun Gong and Victims of Forced Organ Harvesting Protection Act\nThis bill requires the President to impose visa- and property-blocking sanctions on foreign persons who knowingly and directly engage in or facilitate forced organ harvesting in China. Forced organ harvesting includes removal of one or more organs from an individual by means of coercion, abduction, deception, fraud, or abuse of power or a position of vulnerability.\nThe bill provides for exceptions to the sanctions under specific circumstances related to national security or the provision of humanitarian assistance.\nThe Department of State must report on the organ transplant policies and practices of China.\nThe requirement to impose sanctions under the bill terminates five years after the date of enactment.",
+    "version": "Passed Senate"
+  },
   "v": 1
 }
