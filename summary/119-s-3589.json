@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-09T16:31:22Z",
-  "summary": null,
+  "confirmed": "2026-12-17T00:56:15Z",
+  "summary": {
+    "ai": {
+      "fp": "6074765213e618442ec4172fe177a2dc2094105a51a353bb9f78d040bd70bd57",
+      "model": "claude-haiku-5-5",
+      "text": "The RISE Act requires colleges and universities that take part in federal student aid programs to take steps to support students with disabilities. The main change is that these schools must accept certain existing records as proof of a student's disability when the student asks for accommodations. Those records include paperwork from high school, such as an individualized education program or a Section 504 plan, including plans from private high schools; a record or evaluation from a relevant licensed professional; a disability plan or record from another college or university; and documentation of a disability connected to military service.\n\nThe bill also requires schools to make the process for deciding who qualifies for accommodations clear and open. Schools must share information about this process with students, parents, and faculty in a format they can access, including during student orientation and on a public website.\n\nSchools must also report key data about their undergraduate and graduate students with disabilities. This includes how many students are getting or using reasonable accommodations or modifications.\n\nFinally, the bill provides funding through fiscal year 2031 for the National Center for Information and Technical Support for Postsecondary Students with Disabilities."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Respond, Innovate, Succeed, and Empower Act or the RISE Act\nThis bill requires institutions of higher education (IHEs) participating in federal student aid programs to take certain actions to support students with disabilities, such as adopting policies that allow students to use existing documentation for disability accommodations.\nSpecifically, the bill requires IHEs to accept certain existing records as documentation sufficient to establish a student's disability when seeking accommodations. An existing record includes (1) documentation used by the student in high school, such as an individualized education program, a Section 504 plan, or a plan from a private high school; (2) a record or evaluation from a relevant licensed professional; (3) a plan or record of disability from another IHE; and (4) documentation of a disability due to military service.\nAdditionally, IHEs must (1) make the process for determining eligibility for accommodations transparent; and (2) disseminate information to students, parents, and faculty in an accessible format, including during any student orientation and on a public website.\nIHEs must report key data related to their undergraduate and graduate students with disabilities, including the number of students accessing or receiving reasonable accommodations or modifications.\nThe bill also authorizes funding through FY2031 for the National Center for Information and Technical Support for Postsecondary Students with Disabilities.",
+    "version": "Passed Senate"
+  },
   "v": 1
 }
