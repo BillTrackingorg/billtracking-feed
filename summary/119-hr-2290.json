@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T07:11:26Z",
+  "summary": {
+    "ai": {
+      "fp": "850393fa483eb014b87fc7c6c54cdfe18d9b660b58da2a49db7c3e837c9393fc",
+      "model": "claude-haiku-5-5",
+      "text": "This bill says the memorial honoring women who worked on the home front during World War II must be placed in an area called the Reserve. The Reserve generally stretches from the U.S. Capitol to the Lincoln Memorial and from the White House to the Jefferson Memorial.\n\nBefore any construction permit can be issued, and before any site preparation or building can start, Congress must approve both the final location and the design of the memorial. The Department of the Interior and the General Services Administration are the agencies that would otherwise issue that permit, so they must wait for this approval."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "World War II Women's Memorial Location Act\nThis bill requires the commemorative work for women who worked on the home front during World War II to be located in the Reserve, an area that generally extends from the U. S. Capitol to the Lincoln Memorial and from the White House to the Jefferson Memorial. (The Reserve is shown in red on this map.)\nThe Department of the Interior and the General Services Administration may not issue a construction permit for the commemorative work, and site preparation or construction may not begin, until Congress approves the final site and design.",
+    "version": "Passed Senate"
+  },
+  "v": 1
+}

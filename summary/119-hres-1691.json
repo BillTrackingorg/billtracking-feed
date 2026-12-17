@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-14T04:59:43Z",
-  "summary": null,
+  "confirmed": "2026-12-17T07:11:51Z",
+  "summary": {
+    "ai": {
+      "fp": "1ca2d7abf41be96a5f04ab8b5bcf524974c9054a8fdf8c6dcf2da8926875df7f",
+      "model": "claude-haiku-5-5",
+      "text": "This resolution sets up floor consideration of two bills in Congress. The first, H.R. 11244, would authorize spending for fiscal year 2027 on Department of Defense military activities, on military construction, and on the Department of Energy's defense activities. It would also set the number of military personnel for that year. The second, H.R. 11245, would renew title VII of the Foreign Intelligence Surveillance Act of 1978. The resolution also covers other matters not described in the summary."
+    },
+    "label": "Congressional Research Service, Reported to House",
+    "text": "This resolution provides for the consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+    "version": "Reported to House"
+  },
   "v": 1
 }

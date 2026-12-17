@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "1520",
- "built_at": "2026-12-14T22:21:53+00:00",
- "source_count": 43,
+ "built_at": "2026-12-17T07:15:23+00:00",
+ "source_count": 45,
  "holds_full_record": true,
  "entries": [
   {
@@ -765,6 +765,26 @@
    "qualified": null,
    "lead": true,
    "emoji": "📜✍️",
+   "vote": null
+  },
+  {
+   "order": 38,
+   "date": "2026-12-12",
+   "text": "Became Public Law No: 119-163.",
+   "core": "Became Public Law No: 119-163",
+   "code": "36000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "became_law",
+   "label": "Became Public Law",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-5e253dbd51f2f731",
+   "stands_in": null,
+   "qualified": null,
+   "lead": false,
+   "emoji": null,
    "vote": null
   }
  ]

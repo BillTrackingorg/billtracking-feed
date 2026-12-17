@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-14T04:59:44Z",
-  "summary": null,
+  "confirmed": "2026-12-17T07:11:57Z",
+  "summary": {
+    "ai": {
+      "fp": "0db7dca759674925d19115b35a0b9f5644dbd807fbfea4b96d83ef1e75b953e9",
+      "model": "claude-haiku-5-5",
+      "text": "This resolution sets up the consideration of bill S. 4668. The bill is meant to protect the name, image, and likeness rights of student athletes, give them certain protections, and encourage fair competition in college sports, along with other purposes."
+    },
+    "label": "Congressional Research Service, Reported to House",
+    "text": "This resolution provides for the consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+    "version": "Reported to House"
+  },
   "v": 1
 }
