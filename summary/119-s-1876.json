@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:44:06Z",
+  "summary": {
+    "ai": {
+      "fp": "ad5a858a10b2028d725d338b4ece620843f51aa56b582c92d76deda9162560d6",
+      "model": "claude-haiku-5-5",
+      "text": "This bill allows the Forest Service to move a memorial in North Carolina that honors nine Air Force crew members who died when their airplane crashed during a training mission on August 31, 1982, in the Cherokee and Nantahala National Forests. The move can only happen if the owner of the private land where the memorial now sits agrees.\n\nIf that owner consents, the Forest Service may relocate the memorial to the Stratton Ridge rest area, at mile marker 2 on the Cherohala Skyway in Graham County, North Carolina, within the Nantahala National Forest.\n\nBefore the new site can be used, it must be approved by the North Carolina Department of Transportation. If the site is next to a federal-aid highway, the Federal Highway Administration must also approve it."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "Stratton Ridge Air Force Memorial Act\nThis bill authorizes the Forest Service to relocate a memorial in North Carolina honoring the nine Air Force crew members who lost their lives in an airplane crash in the Cherokee and Nantahala National Forests during a training mission on August 31, 1982, if the owner of the private land where the memorial is currently located consents. The Forest Service may relocate the memorial to an appropriate site at the Stratton Ridge rest area located at mile marker 2 on the Cherohala Skyway in Graham County, North Carolina, in the Nantahala National Forest. The site must be approved by (1) the North Carolina Department of Transportation, and (2) the Federal Highway Administration if the site is located adjacent to a federal-aid highway.",
+    "version": "Reported to Senate"
+  },
+  "v": 1
+}

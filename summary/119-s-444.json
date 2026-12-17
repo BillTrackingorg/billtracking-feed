@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:44:09Z",
+  "summary": {
+    "ai": {
+      "fp": "53f04da2cf31aeaa1d0e04382ac0a4cd955e7ed86923b082797aa04fcc63b8e5",
+      "model": "claude-haiku-5-5",
+      "text": "The Federal Emergency Mobilization Accountability Workforce Planning Act would require the Federal Emergency Management Agency (FEMA) to create a workforce plan and send it to Congress every three years. The plan is meant to shape and improve the staff who work at FEMA.\n\nThe bill lists what the plan must cover. It must include ways to measure how well staffing and training are working, strategies for getting more value for the money spent, and a plan to fill gaps in important and new skills among FEMA employees. It must also explain how the Surge Capacity Force works, which is the group of federal employees who are sent out to respond when a catastrophic disaster happens, including who is in that group and how they are trained.\n\nFEMA would have to submit the first plan within one year after the bill becomes law, and then submit a new plan at least once every three years after that.\n\nThe bill also requires the Government Accountability Office (GAO), which is Congress's watchdog agency, to write a report. That report would examine whether FEMA's plan meets the bill's requirements and would include any recommendations for making sure future plans do."
+    },
+    "label": "Congressional Research Service, Introduced in Senate",
+    "text": "Federal Emergency Mobilization Accountability (FEMA) Workforce Planning Act\nThis bill requires the Federal Emergency Management Agency (FEMA) to develop and submit to Congress every three years a human capital operating plan to shape and improve FEMA’s workforce, and it requires the Government Accountability Office (GAO) to submit a report analyzing the plan.\nSpecifically, the bill lists contents FEMA must include in the plan, such as performance measures to track staffing and training, strategies for increasing cost-efficiency, and a plan of action to address gaps in critical and emerging skills in FEMA’s workforce. The plan must discuss the membership and training of the Surge Capacity Force, through which federal employees deploy in response to a catastrophic disaster. FEMA must submit the first plan within one year after the bill’s enactment and subsequent plans at least once every three years.\nThe bill also requires GAO to submit a report analyzing whether FEMA’s plan meets the requirements of the bill, including any recommendations to ensure subsequent plans meet the requirements.",
+    "version": "Introduced in Senate"
+  },
+  "v": 1
+}

@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:42:23Z",
+  "summary": {
+    "ai": {
+      "fp": "8a5f386ceb9996fcac3131cd2f55dd603528aa003304c7a9cd0e8b59b3cc6a7a",
+      "model": "claude-haiku-5-5",
+      "text": "This bill, the PARTNER Act, lets the President give certain diplomatic immunities and privileges to several international organizations. These are the protections normally provided under the International Organizations Immunities Act, such as protection from some lawsuits and exemption from property taxes.\n\nThe organizations covered are the Association of Southeast Asian Nations (ASEAN), a regional group of 10 members including Brunei, Indonesia, Singapore, and Vietnam; the Pacific Islands Forum, a regional group of 18 members including Australia, Fiji, New Zealand, and Papua New Guinea; the Caribbean Community (CARICOM), a regional group of 15 members and 6 associate members including Barbados, Grenada, Jamaica, and Saint Lucia; and the European Organization for Nuclear Research (CERN), an international research group focused on particle physics.\n\nThe bill also lets the President extend to the African Union's permanent observer mission to the United Nations the same privileges and immunities that permanent missions to the United Nations of member states receive."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Providing Appropriate Recognition and Treatment Needed to Enhance Relations Act or the PARTNER Act\nThis bill authorizes the President to extend diplomatic immunities and privileges provided by the International Organizations Immunities Act, including immunity from certain lawsuits and exemption from property taxes, to specified international regional and research organizations.\nSpecifically, the bill authorizes the President to extend these immunities and privileges to\nthe Association of Southeast Asian Nations (ASEAN), a regional organization with 10 members including Brunei, Indonesia, Singapore, and Vietnam;\nthe Pacific Islands Forum, a regional organization with 18 members including Australia, Fiji, New Zealand, and Papua New Guinea;\nthe Caribbean Community (CARICOM), a regional organization with 15 members and 6 associate members including Barbados, Grenada, Jamaica, and Saint Lucia; and\nthe European Organization for Nuclear Research (CERN), an international research organization focused on particle physics.\nThe bill also authorizes the President to extend to the permanent observer mission of the African Union to the United Nations the privileges and immunities provided to permanent missions to the United Nations of member states.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

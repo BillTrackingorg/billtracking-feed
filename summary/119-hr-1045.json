@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:44:12Z",
+  "summary": {
+    "ai": {
+      "fp": "0e463920e7e1f87fade17745a9f8c2dbc7f2fee96d76e577621615900ce1ec29",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would create a Southwest Ecological Restoration Institute in Utah. Similar institutes already operate in Arizona, New Mexico, and Colorado. Their work focuses on reducing the risk of wildfires and restoring the health of forests and woodlands, using a flexible approach to managing ecosystems that adjusts as conditions change."
+    },
+    "label": "Congressional Research Service, Reported to House",
+    "text": "Utah Wildfire Research Institute Act of 2025\nThis bill requires the establishment of a Southwest Ecological Restoration Institute in Utah. Such institutes currently exist in Arizona, New Mexico, and Colorado and promote the use of adaptive ecosystem management to reduce the risk of wildfires and restore the health of forest and woodland ecosystems.",
+    "version": "Reported to House"
+  },
+  "v": 1
+}

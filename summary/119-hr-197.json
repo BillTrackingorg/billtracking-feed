@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:44:17Z",
+  "summary": {
+    "ai": {
+      "fp": "97a581d216d5f73fc39773c16766b2179e6cd105ad2f63c9b21a2d8b3adb4874",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would require the Forest Service to swap certain federal land along the shore of Lake Winnibigoshish, also called Lake Winnie, in Minnesota's Chippewa National Forest for certain land owned by Big Winnie Land and Timber, LLC (BWLT). The swap happens only if BWLT offers to make it. The land the government receives would become part of the Chippewa National Forest and be managed as such.\n\nThe bill sets several conditions on the exchange. The Forest Service must keep an easement, a legal right to use the land, for road access to certain forest land. Also, BWLT must complete a satisfactory Phase I Environmental Site Assessment, a standard check for possible contamination, before its land is accepted in the swap.\n\nThe two parcels must be of equal value, or any difference must be made up with a cash payment, though the bill includes one exception to this rule. BWLT is also required to pay all closing costs for the exchange."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Lake Winnibigoshish Land Exchange Act of 2025\nThis bill directs the Forest Service to exchange specified land along the shoreline of Lake Winnibigoshish (commonly known as Lake Winnie) in the Chippewa National Forest in Minnesota for specified land owned by Big Winnie Land and Timber, LLC (BWLT), if BWLT offers to make the exchange. The land acquired by the Forest Service must be added to and managed as part of Chippewa National Forest.\nThe bill outlines requirements and conditions for the exchange. For example, the Forest Service must reserve an easement for road access to certain land in the forest. The bill also conditions the exchange on the satisfactory completion of a Phase I Environmental Site Assessment by BWLT before the nonfederal land is accepted in the exchange.\nIn addition, the exchange must be for equal value or the values must be equalized by a cash payment, subject to an exception.\nFinally, the bill directs BWLT to pay all closing costs associated with the exchange.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:44:11Z",
+  "summary": {
+    "ai": {
+      "fp": "8f9a581b7d009aca0f4511165939b50fadd4e55081968007b3ef80f053d40b26",
+      "model": "claude-haiku-5-5",
+      "text": "This proposed constitutional amendment would limit voting to U.S. citizens only. It would apply to primary elections and other elections for President or Vice President, for the electors who choose the President or Vice President, and for U.S. Senator or Representative in Congress."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "This joint resolution proposes a constitutional amendment specifying that only U.S. citizens may vote in any primary or other election for (1) President or Vice President, (2) electors for President or Vice President, or (3) Senator or Representative in Congress.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

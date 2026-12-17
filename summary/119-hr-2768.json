@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:44:20Z",
+  "summary": {
+    "ai": {
+      "fp": "18a215daa48faf9e893c01fdf51d8f78b698e37351e8e63e24a8b38e6913524f",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would require the Department of Agriculture to study whether the Benton MacKaye Trail, which runs through Georgia, Tennessee, and North Carolina, could be designated as a national scenic trail."
+    },
+    "label": "Congressional Research Service, Reported to House",
+    "text": "Benton MacKaye National Scenic Trail Feasibility Study Act of 2026\nThis bill requires the Department of Agriculture to study the feasibility of designating the Benton MacKaye Trail (located in Georgia, Tennessee, and North Carolina) as a national scenic trail.",
+    "version": "Reported to House"
+  },
+  "v": 1
+}

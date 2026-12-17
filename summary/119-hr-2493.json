@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:44:00Z",
+  "summary": {
+    "ai": {
+      "fp": "de7ab11264c4dc21c2df190957290066fd1ec70f0bfe49b9af372f3e10836c38",
+      "model": "claude-haiku-5-5",
+      "text": "This bill extends, through fiscal year 2030, several federal grant programs run by the Health Resources and Services Administration (HRSA) that fund health care providers and related groups in rural areas.\n\nThe grants cover three main goals. The first is expanding health care services in rural areas. The second is building integrated health care networks, which are groups of local health care organizations that work together. The third is improving the quality of care provided by small health care providers in rural areas.\n\nThe bill also requires HRSA to make sure that grant money used to expand services or build networks does two things. It must help meet the health care needs of underserved populations, and it must involve those populations in planning and carrying out the work."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Improving Care in Rural America Reauthorization Act of 2025\nThis bill reauthorizes through FY2030 grant programs administered by the Health Resources and Services Administration (HRSA) that provide funding to health care service providers and related entities in rural areas.\nSpecifically, the bill reauthorizes grants for\nexpanding the delivery of health care services in rural areas,\ndeveloping integrated health care networks (i.e., collaborative groups of local health care organizations) in rural areas, and\nimproving the quality of services provided by small health care providers in rural areas.\nAlso, the bill requires HRSA to ensure that grant funds for expanding services or developing health care networks are used to (1) meet the health care needs of underserved populations, and (2) engage such populations in the planning and implementation of related activities.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

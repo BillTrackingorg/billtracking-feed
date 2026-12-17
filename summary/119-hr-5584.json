@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:44:01Z",
+  "summary": {
+    "ai": {
+      "fp": "f0198617c587cabff9aab73811c8cf55334c0c56264d739be86e89857060d345",
+      "model": "claude-haiku-5-5",
+      "text": "This bill lets the National Science Foundation give grants to colleges and universities, nonprofit groups, and partnerships of these organizations. The goal is to help K-12 students and teachers learn about artificial intelligence (AI). The money can be used to research and create classroom lessons and teaching materials, to train teachers, and to develop ways of measuring how well students understand AI at the K-12 level."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Literacy in Future Technologies Artificial Intelligence Act or the LIFT AI Act\nThis bill authorizes the National Science Foundation to make merit-based grants to institutions of higher education, nonprofit organizations, and consortia of such entities to support artificial intelligence (AI) literacy for K-12 students and educators. Grants may be used for research and development of educational curricula, instructional material, professional development for teachers, and evaluation methods for AI literacy at the K-12 level.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

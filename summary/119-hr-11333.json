@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:43:54Z",
+  "summary": {
+    "ai": {
+      "fp": "697fec08f3f0eec8cb5afacabbf73a2940b704141bfe6f7330b8b471de7b0d2d",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would require the Environmental Protection Agency (EPA) to finish its review of glyphosate, a widely used weed killer, by December 31, 2027.\n\nUnder a federal pesticide law called the Federal Insecticide, Fungicide, and Rodenticide Act, the EPA must review pesticide approvals at the start and then again from time to time. The purpose of these reviews is to make sure each pesticide still does its intended job without causing unreasonable harm to people or the environment.\n\nGlyphosate is a broad-spectrum herbicide, meaning it kills many kinds of plants. It works by blocking an enzyme plants need to grow. It is generally used to control weeds in a range of farm crops."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Registration Review of Glyphosate Act of 2026\nThis bill requires the Environmental Protection Agency (EPA) to complete the pesticide registration review of glyphosate not later than December 31, 2027.\nUnder the Federal Insecticide, Fungicide, and Rodenticide Act (FIFRA), the EPA is required to initially and periodically review the registration of pesticides to ensure the pesticides can carry out the intended functions without creating unreasonable adverse effects to human health and the environment. Glyphosate is a broad-spectrum herbicide that targets a growth enzyme in plants and is generally used to control weeds in a range of agricultural crops.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

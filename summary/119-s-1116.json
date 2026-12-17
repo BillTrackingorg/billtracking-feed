@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:44:33Z",
+  "summary": {
+    "ai": {
+      "fp": "a2c22ce5e295861a7d9e5c5b742f16c8c8309d285651336dc9021be3d28e3666",
+      "model": "claude-haiku-5-5",
+      "text": "This bill says that getting an urn or a commemorative plaque from the Department of Veterans Affairs will not stop a person from also getting a headstone or marker, or other burial benefits such as burial in a national cemetery. Under current law, a person who asks for an urn or plaque gives up the headstone or burial benefit in its place."
+    },
+    "label": "Congressional Research Service, Introduced in Senate",
+    "text": "Ensuring Veterans’ Final Resting Place Act of 2025\nThis bill provides that the provision of an urn or commemorative plaque does not prohibit an individual from receiving a headstone or marker or other burial benefits (i.e., interment at a national cemetery) from the Department of Veterans Affairs. Under current law, individuals who request an urn or plaque do so in lieu of being furnished a headstone or burial benefit.",
+    "version": "Introduced in Senate"
+  },
+  "v": 1
+}

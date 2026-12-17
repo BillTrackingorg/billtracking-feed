@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:44:02Z",
+  "summary": {
+    "ai": {
+      "fp": "fb15311b94f26bffbc17db93264dd005ca40cf8b77fe06a6920e6d3f22ab68f2",
+      "model": "claude-haiku-5-5",
+      "text": "This bill, called the WIPPES Act (Wastewater Infrastructure Pollution Prevention and Environmental Safety Act), requires companies that label or package certain pre-moistened, non-woven wipes, such as baby wipes, cleaning wipes, and personal care wipes, to print the phrase \"Do Not Flush\" along with a matching symbol on those products. The symbol must look as shown in specified industry guidelines.\n\nThe Federal Trade Commission is responsible for enforcing these labeling requirements. It must also issue guidance to help affected companies follow the rules."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Wastewater Infrastructure Pollution Prevention and Environmental Safety Act or the WIPPES Act\nThis bill requires entities responsible for the labeling or retail packaging of certain premoistened, nonwoven wipes (e.g., baby wipes, cleaning wipes, or personal care wipes) to label such products with the phrase Do Not Flush and accompanying symbol as depicted under specified industry guidelines.\nThe Federal Trade Commission must enforce these requirements and must issue guidance to assist applicable entities in complying with the labeling requirements.",
+    "version": "Passed Senate"
+  },
+  "v": 1
+}

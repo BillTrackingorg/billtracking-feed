@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:44:08Z",
+  "summary": {
+    "ai": {
+      "fp": "07e71258987a89ee84cae990257f15c12e10cdec5399a97eca0153a33ac382b7",
+      "model": "claude-haiku-5-5",
+      "text": "The Fire Management Assistance Grants for Tribal Governments Act would let Indian tribal governments apply directly to the Federal Emergency Management Agency (FEMA) for Fire Management Assistance Grant (FMAG) help when a wildfire affects them. Right now, only states can ask FEMA to approve this aid, so tribes hit by a fire have to rely on a state's request to receive it.\n\nUnder the bill, tribes could submit their own requests to FEMA and receive FMAG assistance under their own approvals. Tribes could still choose to receive help under a request made by a state if they prefer that route.\n\nThe bill also requires FEMA to update its FMAG regulations within one year of the law being enacted so that the changes can be carried out."
+    },
+    "label": "Congressional Research Service, Introduced in Senate",
+    "text": "Fire Management Assistance Grants for Tribal Governments Act\nThis bill allows Indian tribal governments to directly participate in the Federal Emergency Management Agency (FEMA) Fire Management Assistance Grant (FMAG) program, as opposed to participating through states.\nCurrently, only states may submit requests to FEMA for declarations authorizing FMAG assistance, and Indian tribal governments affected by a fire must use a state’s authorization to receive FMAG assistance. The bill authorizes Indian tribal governments to submit FMAG declaration requests directly to FEMA and receive FMAG assistance under their own declarations. Indian tribal governments may still choose instead to receive FMAG assistance under an authorization requested by a state.\nAlso, the bill requires FEMA to update its FMAG regulations within one year after enactment to carry out the bill.",
+    "version": "Introduced in Senate"
+  },
+  "v": 1
+}

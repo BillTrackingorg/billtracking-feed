@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:44:26Z",
+  "summary": {
+    "ai": {
+      "fp": "b40a8bb1fc8aafb6175c7f8ec43638cf4bfed5c0f166b5b71ac6c73992fa0c68",
+      "model": "claude-haiku-5-5",
+      "text": "This measure lowers what communities in the Arkansas River Valley have to pay back to the Bureau of Reclamation for building the Arkansas Valley Conduit. The conduit is a pipeline in Colorado that carries water from the Pueblo Reservoir to those communities.\n\nUnder the bill, the communities would no longer have to pay interest on the cost. They would also have 100 years to repay the cost instead of the current schedule."
+    },
+    "label": "Congressional Research Service, Introduced in Senate",
+    "text": "Finish the Arkansas Valley Conduit Act\nThis bill reduces payments that communities within the Arkansas River Valley must pay to the Bureau of Reclamation for the construction of the Arkansas Valley Conduit, a pipeline in Colorado for delivering water from the Pueblo Reservoir to such communities. Specifically, it removes interest payments and extends the repayment period to 100 years.",
+    "version": "Introduced in Senate"
+  },
+  "v": 1
+}

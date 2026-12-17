@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:44:04Z",
+  "summary": {
+    "ai": {
+      "fp": "d719c2c9358c6de447cbf3029e6f083c86e3992a4387b71fd60c5e3c244c9af3",
+      "model": "claude-haiku-5-5",
+      "text": "This bill extends the life of the Civil Rights Cold Case Records Review Board for four more years. The board oversees the review and release of government records about unsolved civil rights cases from 1940 to 1979. Its authority is currently set to expire in January 2027.\n\nThe bill also requires state and local governments to send certain cold case records to the National Archives and Records Administration, where they will become part of the Civil Rights Cold Case Records Collection. To help with this, the review board may pay back state or local governments for certain costs of sending these records, if they ask for it."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Civil Rights Cold Case Records Collection Reauthorization Act\nThis bill extends for four additional years the authority of the Civil Rights Cold Case Records Review Board, which oversees the review and release of government-held records related to unsolved civil rights cases from 1940 to 1979. (The board's authority is currently set to expire in January 2027.)\nFurther, the bill requires state and local governments to transmit to the National Archives and Records Administration certain cold case records for inclusion in the Civil Rights Cold Case Records Collection. The bill also authorizes the review board to reimburse state or local governments, upon request, for certain expenses related to transmitting these records.",
+    "version": "Passed Senate"
+  },
+  "v": 1
+}

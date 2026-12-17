@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:42:17Z",
+  "summary": {
+    "ai": {
+      "fp": "c52c3a6a60680b5a94af6debb0a96ca8b2384a5a7777ea01582cfd8198f68045",
+      "model": "claude-haiku-5-5",
+      "text": "The Sam Graves Water Resources Development Act of 2026 sets rules for certain water projects run by the U.S. Army Corps of Engineers and for a range of water programs run by the Environmental Protection Agency (EPA). It also deals with oversight of public buildings.\n\nFor the Corps of Engineers, the bill authorizes or changes a variety of water resource studies and projects. These include work to maintain harbors, make certain waterways easier to navigate, reduce damage from floods and storms, support water supply and storage, improve dam safety, restore ecosystems and protect fish and wildlife, address harmful algal blooms, and support other water infrastructure.\n\nFor the EPA, the bill extends through fiscal year 2030 several programs that fund drinking water and wastewater systems, including the clean water and drinking water state revolving funds, and it changes some of how those programs work. It also creates programs for recycling infrastructure and related EPA efforts."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Sam Graves Water Resources Development Act of 2026\nThis bill authorizes or modifies certain water resource infrastructure projects and programs of the U.S. Army Corps of Engineers and a variety of programs of the Environmental Protection Agency (EPA). It also addresses oversight of public buildings.\nThe bill authorizes or modifies various water resources feasibility studies and projects of the Corps of Engineers, such as studies or projects to\nmaintain harbors,\nmake certain waterways more navigable,\nreduce flood and storm damage,\nsupport water supply and storage projects,\nsupport dam safety,\nrestore ecosystems and conserve fish and wildlife,\naddress harmful algal blooms, or\nsupport other water resources infrastructure.\nThe bill also reauthorizes through FY2030 and modifies several drinking water and wastewater infrastructure programs of the EPA, including the clean water and drinking water state revolving funds. It also provides for recycling infrastructure programs and related programs of the EPA.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

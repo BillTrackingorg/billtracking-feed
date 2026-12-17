@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:44:18Z",
+  "summary": {
+    "ai": {
+      "fp": "da30da5dccd0b3966360fac49b6d5969bee36b9714e36cdda53d42423030b67e",
+      "model": "claude-haiku-5-5",
+      "text": "The Veterans Employment Readiness Yield Act of 2025, or VERY Act of 2025, changes the wording used in the Veteran Readiness and Employment program. Specifically, it replaces the phrase \"employment handicap\" with \"employment barrier.\""
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Veterans Employment Readiness Yield Act of 2025 or the VERY Act of 2025\nThis bill revises terminology used under the Veteran Readiness and Employment program, specifically by replacing the use of employment handicap with employment barrier.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

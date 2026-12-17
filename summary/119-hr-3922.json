@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:42:21Z",
+  "summary": {
+    "ai": {
+      "fp": "84303c1b0c38672e1a66da072dfc959a58bba5242f41b5b51f686a36a7c94a2f",
+      "model": "claude-haiku-5-5",
+      "text": "This bill asks the Government Accountability Office, a federal watchdog agency, to study how wildfire prevention work is carried out across land that crosses ownership lines. It would then make recommendations for making that work simpler between federal land management agencies and state, local, and tribal governments."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Cross-Boundary Wildfire Solutions Act\nThis bill directs the Government Accountability Office to study wildfire mitigation across land ownership boundaries and make recommendations to simplify cross-boundary wildfire mitigation between federal land management agencies and state, local, and Indian tribal governments.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

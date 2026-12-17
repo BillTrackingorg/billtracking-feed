@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:43:56Z",
+  "summary": {
+    "ai": {
+      "fp": "149cc86408994c9068854bedb6f6c74880c878eaec6102142d1f3343ec9e6495",
+      "model": "claude-haiku-5-5",
+      "text": "This bill creates a team made up of officials from several federal agencies to help speed up decisions on requests to put or change communications equipment, such as broadband facilities, on public lands. Under current rules, companies need a special permit, called a communications use authorization, before they can build or modify these facilities on those lands.\n\nThe team's job is to hold regular check-in calls with its members to make sure each agency gives these requests priority. It must also set goals for how quickly the requests should be reviewed, and it must keep track of whether agencies are meeting those goals and hold them accountable for doing so.\n\nThe team includes the head of the National Telecommunications and Information Administration, the head of each federal land management agency, and other members named by the Department of Agriculture and the Department of the Interior. The team is also required to report to Congress on how well it is working."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Expediting Federal Broadband Deployment Reviews Act\nThis bill establishes an interagency strike force to support federal land management agencies' review of requests for communications use authorizations. (A communications use authorization is required to modify or locate communications facilities on public lands.)\nThe strike force must (1) conduct periodic calls with strike force members to ensure that each agency prioritizes the review of requests for communications use authorizations, (2) establish goals for the review of the requests, and (3) monitor and facilitate agency accountability for meeting the established goals.\nThe bill specifies that the strike force must include the head of the National Telecommunications and Information Administration, the head of each federal land management agency, and other members designated by the Department of Agriculture and the Department of the Interior. The bill also requires the strike force to report to Congress regarding its effectiveness.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

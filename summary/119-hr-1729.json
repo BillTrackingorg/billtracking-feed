@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T19:44:16Z",
+  "summary": {
+    "ai": {
+      "fp": "cceab66da6bcd6ef83385aa951aa525c1d24b9a9a2c29c65830d0cf14bc66290",
+      "model": "claude-haiku-5-5",
+      "text": "This bill lets two more water groups, the Eagle River Water and Sanitation District and the Upper Eagle Regional Water Authority, use the Bolts Ditch and its headgate. The ditch and headgate are located within the Holy Cross Wilderness in Colorado. Under the bill, these groups can use them to divert water, and they can also maintain and repair the ditch and headgate."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Bolts Ditch Act\nThis bill allows additional entities—the Eagle River Water and Sanitation District and the Upper Eagle Regional Water Authority—to access and use the Bolts Ditch and its headgate within the Holy Cross Wilderness in Colorado for the purposes of the diversion of water and use, maintenance, and repair of such ditch and headgate.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}
