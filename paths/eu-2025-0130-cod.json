@@ -5,9 +5,9 @@
  "year": "2025",
  "number": "0130",
  "ptype": "COD",
- "built_at": "2026-12-15T05:26:27+00:00",
+ "built_at": "2026-12-17T10:00:14+00:00",
  "source": "oeil-key-events",
- "source_count": 11,
+ "source_count": 12,
  "holds_full_record": true,
  "overrides_applied": null,
  "texture_count": 25,
@@ -638,6 +638,22 @@
    "subordinate": null,
    "key": "1-3a2925ab78816ba7",
    "emoji": "✅"
+  },
+  {
+   "order": 36,
+   "date": "2026-12-16",
+   "text": "Final act signed",
+   "doc": null,
+   "family": "signed",
+   "label": "Signed by the European Parliament and the Council",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-47c838feb87f7659",
+   "emoji": "✍️"
   }
  ]
 }

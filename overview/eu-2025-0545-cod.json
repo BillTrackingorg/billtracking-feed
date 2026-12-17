@@ -1,0 +1,21 @@
+{
+ "committees": [
+  {
+   "code": "BUDG",
+   "name": "Budgets"
+  },
+  {
+   "code": "CONT",
+   "name": "Budgetary Control"
+  }
+ ],
+ "lead": "Jean-Marc Germain (S&D) and Niclas Herbst (EPP)",
+ "start": {
+  "kind": "proposed",
+  "on": "2025-07-16"
+ },
+ "status": {
+  "closed": false
+ },
+ "v": 1
+}
