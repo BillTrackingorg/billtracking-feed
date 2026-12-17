@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T14:27:38Z",
+  "summary": {
+    "ai": {
+      "fp": "6fb2905d9c65024b86e2e8cc98c9344f1eea4e42ed492af8e8de03472fc78d8c",
+      "model": "claude-haiku-5-5",
+      "text": "The Federal Disaster Assistance Coordination Act directs the Federal Emergency Management Agency (FEMA) to make the process of gathering disaster information simpler and less of a burden. FEMA must study how to cut down on paperwork that is repetitive, slow, or hard for people and groups seeking or receiving disaster aid, and it must create a plan for regularly collecting and reporting on the federal disaster assistance that has been awarded.\n\nThe bill also requires FEMA, no later than two years after the law is enacted, to set up a working group that meets regularly. This group will look for places where the damage assessments done after a disaster declaration overlap or are split up among different agencies. It will consider whether one federal agency should carry out these assessments for all the agencies, and it will look at new technologies, such as drones, that could speed up the assessments.\n\nFEMA must send Congress a full report on its plans for streamlining and combining information collection, along with the working group's findings and recommendations. FEMA must also give Congress a briefing on the report. The report must be available to the public and posted on FEMA's website."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Federal Disaster Assistance Coordination Act\nThis bill requires the Federal Emergency Management Agency (FEMA) to streamline disaster information collection, convene a working group on preliminary damage assessments, and provide a report to Congress.\nFEMA must (1) conduct a study and develop a plan under which the collection of information from disaster assistance applicants and grantees will be made less burdensome, duplicative, and time consuming for applicants and grantees; and (2) develop a plan for the regular collection and reporting of information on federal disaster assistance awarded.\nAdditionally, not later than two years after enactment of the bill, FEMA must convene a working group on a regular basis to (1) identify potential areas of duplication or fragmentation in preliminary damage assessments after disaster declarations; (2) determine the applicability of having one federal agency make the assessments for all agencies; and (3) identify potential emerging technologies, such as unmanned aircraft systems (i.e., drones), to expedite the administration of preliminary damage assessments.\nFEMA must submit a comprehensive report on the plans for streamlining and consolidating information collection and the findings and recommendations of the working group to Congress with a briefing. The report must be made available to the public and posted on FEMA's website.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

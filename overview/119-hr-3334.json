@@ -1,0 +1,29 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsha00",
+      "name": "House Administration"
+    },
+    {
+      "chamber": "House",
+      "code": "hspw00",
+      "name": "Transportation and Infrastructure"
+    },
+    {
+      "chamber": "House",
+      "code": "hsju00",
+      "name": "Judiciary"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Elijah Crane (R-AZ)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-05-13"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

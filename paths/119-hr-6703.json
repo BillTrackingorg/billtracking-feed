@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "6703",
- "built_at": "2026-12-16T19:00:52+00:00",
- "source_count": 23,
+ "built_at": "2026-12-17T14:28:32+00:00",
+ "source_count": 24,
  "holds_full_record": true,
  "entries": [
   {
@@ -250,7 +250,7 @@
   {
    "order": 12,
    "date": "2025-12-17",
-   "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 216 - 211 (Roll no. 349).",
+   "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 216 - 211 (Roll no. 349). (text: CR H5956-5966)",
    "core": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 216 - 211",
    "code": "8000",
    "source": "Library of Congress",
@@ -405,6 +405,26 @@
    "qualified": null,
    "lead": false,
    "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 20,
+   "date": "2026-12-16",
+   "text": "House agreed to Senate amendment with amendments pursuant to H. Res. 1704",
+   "core": "House agreed to Senate amendment with amendments pursuant to H. Res. 1704",
+   "code": "H1B000",
+   "source": "House floor actions",
+   "chamber": "House",
+   "family": "concur_amended",
+   "label": "Agreed to with a further amendment (House)",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-cc011d3d9909e6d8",
+   "stands_in": null,
+   "qualified": "House",
+   "lead": true,
+   "emoji": "📝",
    "vote": null
   }
  ]

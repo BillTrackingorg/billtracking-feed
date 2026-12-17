@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "2317",
- "built_at": "2026-12-16T08:09:00+00:00",
- "source_count": 27,
+ "built_at": "2026-12-17T14:28:23+00:00",
+ "source_count": 28,
  "holds_full_record": true,
  "entries": [
   {
@@ -210,7 +210,7 @@
   {
    "order": 10,
    "date": "2026-09-14",
-   "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+   "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5586-5596)",
    "core": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote",
    "code": "8000",
    "source": "Library of Congress",
@@ -445,6 +445,26 @@
    "qualified": null,
    "lead": false,
    "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 22,
+   "date": "2026-12-16",
+   "text": "House agreed to the Senate amendment with amendment pursuant to H.Res. 1703.",
+   "core": "House agreed to the Senate amendment with amendment pursuant to H.Res. 1703",
+   "code": "H1B000",
+   "source": "House floor actions",
+   "chamber": "House",
+   "family": "concur_amended",
+   "label": "Agreed to with a further amendment (House)",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-da0d48ef4283898e",
+   "stands_in": null,
+   "qualified": "House",
+   "lead": true,
+   "emoji": "📝",
    "vote": null
   }
  ]

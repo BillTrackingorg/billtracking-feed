@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T14:27:39Z",
+  "summary": {
+    "ai": {
+      "fp": "03310641c6645c66f6f9b7cc6af9a9c9d90ab6f65f321638bff056c0e6785390",
+      "model": "claude-haiku-5-5",
+      "text": "This bill adds certain lands to the Flatside Wilderness, which is located in the Ouachita National Forest in Arkansas. It also renames the wilderness the Flatside-Bethune Wilderness."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Flatside Wilderness Additions Act\nThis bill adds specified lands to the Flatside Wilderness in the Ouachita National Forest in Arkansas. The bill also redesignates the wilderness as the Flatside-Bethune Wilderness.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

@@ -1,0 +1,13 @@
+{
+  "committees": [],
+  "congress": 119,
+  "lead": "Sen. Tim Scott (R-SC)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-12-16"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

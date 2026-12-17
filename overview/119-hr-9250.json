@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsii00",
+      "name": "Natural Resources"
+    },
+    {
+      "chamber": "House",
+      "code": "hsag00",
+      "name": "Agriculture"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Bruce Westerman (R-AR)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-06-10"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

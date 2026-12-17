@@ -4,6 +4,11 @@
       "chamber": "House",
       "code": "hssy00",
       "name": "Science, Space, and Technology"
+    },
+    {
+      "chamber": "Senate",
+      "code": "sscm00",
+      "name": "Commerce, Science, and Transportation"
     }
   ],
   "congress": 119,

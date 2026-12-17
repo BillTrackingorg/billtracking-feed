@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "ssva00",
+      "name": "Veterans' Affairs"
+    }
+  ],
+  "congress": 119,
+  "lead": "Sen. Peter Welch (D-VT)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-07-17"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

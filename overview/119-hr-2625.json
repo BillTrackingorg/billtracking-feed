@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsvr00",
+      "name": "Veterans' Affairs"
+    },
+    {
+      "chamber": "Senate",
+      "code": "ssva00",
+      "name": "Veterans' Affairs"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Donald Davis (D-NC)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-04-03"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

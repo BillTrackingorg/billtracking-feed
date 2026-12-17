@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hres",
  "billNumber": "1697",
- "built_at": "2026-12-15T16:45:24+00:00",
+ "built_at": "2026-12-17T14:29:53+00:00",
  "source_count": 9,
  "holds_full_record": true,
  "entries": [
@@ -30,7 +30,7 @@
   {
    "order": 1,
    "date": "2026-12-14",
-   "text": "Considered under suspension of the rules.",
+   "text": "Considered under suspension of the rules. (consideration: CR H7072-7113)",
    "core": "Considered under suspension of the rules",
    "code": "H30000",
    "source": "House floor actions",
@@ -110,7 +110,7 @@
   {
    "order": 5,
    "date": "2026-12-14",
-   "text": "Considered as unfinished business.",
+   "text": "Considered as unfinished business. (consideration: CR H7146)",
    "core": "Considered as unfinished business",
    "code": "H30000",
    "source": "House floor actions",
@@ -130,7 +130,7 @@
   {
    "order": 6,
    "date": "2026-12-14",
-   "text": "Passed/agreed to in House: On motion to suspend the rules and agree to the resolution Agreed to by the Yeas and Nays: (2/3 required): 358 - 6 (Roll no. 356).",
+   "text": "Passed/agreed to in House: On motion to suspend the rules and agree to the resolution Agreed to by the Yeas and Nays: (2/3 required): 358 - 6 (Roll no. 356). (text: CR H7072-7108)",
    "core": "Passed/agreed to in House: On motion to suspend the rules and agree to the resolution Agreed to by the Yeas and Nays: (2/3 required): 358 - 6",
    "code": "8000",
    "source": "Library of Congress",
@@ -150,7 +150,7 @@
   {
    "order": 7,
    "date": "2026-12-14",
-   "text": "On motion to suspend the rules and agree to the resolution Agreed to by the Yeas and Nays: (2/3 required): 358 - 6 (Roll no. 356).",
+   "text": "On motion to suspend the rules and agree to the resolution Agreed to by the Yeas and Nays: (2/3 required): 358 - 6 (Roll no. 356). (text: CR H7072-7108)",
    "core": "On motion to suspend the rules and agree to the resolution Agreed to by the Yeas and Nays: (2/3 required): 358 - 6",
    "code": "H37300",
    "source": "House floor actions",

@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsfa00",
+      "name": "Foreign Affairs"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Bradley Schneider (D-IL)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-05-08"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsas00",
+      "name": "Armed Services"
+    },
+    {
+      "chamber": "House",
+      "code": "hsbu00",
+      "name": "Budget"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Mike Rogers (R-AL)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-12-08"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

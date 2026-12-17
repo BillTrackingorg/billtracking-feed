@@ -4,6 +4,11 @@
       "chamber": "House",
       "code": "hsvr00",
       "name": "Veterans' Affairs"
+    },
+    {
+      "chamber": "Senate",
+      "code": "ssva00",
+      "name": "Veterans' Affairs"
     }
   ],
   "congress": 119,
