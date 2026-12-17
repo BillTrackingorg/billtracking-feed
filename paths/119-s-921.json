@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "921",
- "built_at": "2026-12-16T08:06:02+00:00",
- "source_count": 20,
+ "built_at": "2026-12-17T23:38:33+00:00",
+ "source_count": 21,
  "holds_full_record": true,
  "entries": [
   {
@@ -386,6 +386,26 @@
    "lead": true,
    "emoji": "✅🏛️",
    "vote": "(unanimous consent)"
+  },
+  {
+   "order": 19,
+   "date": "2026-12-16",
+   "text": "Message on Senate action sent to the House.",
+   "core": "Message on Senate action sent to the House",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-e72ea10c2ef261c0",
+   "stands_in": null,
+   "qualified": null,
+   "lead": false,
+   "emoji": null,
+   "vote": null
   }
  ]
 }

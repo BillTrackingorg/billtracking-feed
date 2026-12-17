@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-11T14:57:07Z",
-  "summary": null,
+  "confirmed": "2026-12-17T23:35:16Z",
+  "summary": {
+    "ai": {
+      "fp": "1b5c4519508871c9fedbcc643283f22aac649151eea4a63b1ead457b8bbc57a1",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would require the Forest Service to study whether the Bonneville Shoreline Trail could be made a national scenic trail. The trail runs about 280 miles along the old shoreline of Lake Bonneville, from the Idaho-Utah border to Nephi, Utah."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "This bill requires the Forest Service to study the feasibility of designating the Bonneville Shoreline Trail as a national scenic trail. The trail extends approximately 280 miles along the shoreline of Lake Bonneville from the Idaho-Utah border to Nephi, Utah.",
+    "version": "Passed Senate"
+  },
   "v": 1
 }

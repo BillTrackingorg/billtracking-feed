@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-11T14:56:58Z",
-  "summary": null,
+  "confirmed": "2026-12-17T23:35:15Z",
+  "summary": {
+    "ai": {
+      "fp": "2ac7a03efc24dc0dfb4aa29e8f29ba500818416274d2d00492d6fea7672905e5",
+      "model": "claude-haiku-5-5",
+      "text": "This bill, called the FAIR Leave Act (short for Fair Access for Individuals to Receive Leave), changes how married couples who work for the same employer can use family leave under the Family and Medical Leave Act (FMLA).\n\nRight now, an eligible worker can take up to 12 weeks of FMLA leave per year. However, when spouses work for the same employer, they must share a single 12-week total if the leave is for the birth of a child, for placing a child with them for adoption or foster care, or for caring for a parent with a serious health condition. The bill removes this sharing requirement, so each spouse could take up to 12 weeks of leave per year in these situations.\n\nThe bill also makes a similar change for caring for a military servicemember. Current law lets an eligible spouse, child, parent, or designated next of kin take up to 26 weeks of FMLA leave per year to care for a covered servicemember, such as one receiving medical treatment. Spouses working for the same employer must currently share those 26 weeks. The bill removes that requirement, so each spouse could take up to 26 weeks of leave per year for this purpose."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "FAIR Leave Act or the Fair Access for Individuals to Receive Leave Act\nThis bill eliminates a limitation on the amount of leave that spouses working for the same employer or caring for a servicemember may access under the Family and Medical Leave Act (FMLA).\nUnder current law, an eligible individual may access up to 12 weeks of FMLA leave per year, but spouses with the same employer are required to share a total of 12 weeks of FMLA leave per year if the leave is taken for the birth of a child, the placement of a child with the employee for adoption or foster care, or to care for a parent with a serious health condition. The bill repeals this limitation, making each spouse eligible for up to 12 weeks of leave per year in these situations.\nCurrent law also authorizes an eligible individual who is the spouse, child, parent, or designated next of kin of a covered servicemember (e.g., a servicemember undergoing medical treatment) to access up to 26 weeks of FMLA leave per year to care for the servicemember. The bill eliminates the requirement that spouses accessing leave for this purpose share 26 weeks, making each spouse eligible for up to 26 weeks of leave per year when the leave is used to care for a covered servicemember.",
+    "version": "Passed Senate"
+  },
   "v": 1
 }

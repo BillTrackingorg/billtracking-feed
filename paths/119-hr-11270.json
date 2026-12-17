@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "11270",
- "built_at": "2026-12-16T19:00:50+00:00",
+ "built_at": "2026-12-17T23:39:36+00:00",
  "source_count": 23,
  "holds_full_record": true,
  "entries": [
@@ -350,7 +350,7 @@
   {
    "order": 17,
    "date": "2026-12-15",
-   "text": "Motion to proceed to measure considered in Senate.",
+   "text": "Motion to proceed to measure considered in Senate. (CR S6538)",
    "core": "Motion to proceed to measure considered in Senate",
    "code": null,
    "source": "Senate",
@@ -390,7 +390,7 @@
   {
    "order": 19,
    "date": "2026-12-15",
-   "text": "Measure laid before Senate by motion.",
+   "text": "Measure laid before Senate by motion. (consideration: CR S6538-6539)",
    "core": "Measure laid before Senate by motion",
    "code": null,
    "source": "Senate",
@@ -410,7 +410,7 @@
   {
    "order": 20,
    "date": "2026-12-15",
-   "text": "Motion by Senator Thune to commit to Senate Committee on Agriculture, Nutrition, and Forestry with instructions to report back forthwith with the following amendment (SA 7097) made in Senate.",
+   "text": "Motion by Senator Thune to commit to Senate Committee on Agriculture, Nutrition, and Forestry with instructions to report back forthwith with the following amendment (SA 7097) made in Senate. (text: CR S6539)",
    "core": "Motion by Senator Thune to commit to Senate Committee on Agriculture, Nutrition, and Forestry with instructions to report back forthwith with the following amendment (SA 7097) made in Senate",
    "code": null,
    "source": "Senate",
@@ -430,7 +430,7 @@
   {
    "order": 21,
    "date": "2026-12-15",
-   "text": "Cloture motion on the measure presented in Senate.",
+   "text": "Cloture motion on the measure presented in Senate. (CR S6539)",
    "core": "Cloture motion on the measure presented in Senate",
    "code": null,
    "source": "Senate",

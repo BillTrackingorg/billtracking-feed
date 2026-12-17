@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "4631",
- "built_at": "2026-12-16T19:00:50+00:00",
+ "built_at": "2026-12-17T23:39:37+00:00",
  "source_count": 18,
  "holds_full_record": true,
  "entries": [
@@ -330,7 +330,7 @@
   {
    "order": 16,
    "date": "2026-12-15",
-   "text": "Senate agreed to the House amendment to S. 4631 by Unanimous Consent.",
+   "text": "Senate agreed to the House amendment to S. 4631 by Unanimous Consent. (consideration: CR S6519)",
    "core": "Senate agreed to the House amendment to S. 4631 by Unanimous Consent",
    "code": null,
    "source": "Senate",

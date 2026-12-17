@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hres",
  "billNumber": "1699",
- "built_at": "2026-12-16T19:00:51+00:00",
+ "built_at": "2026-12-17T23:39:37+00:00",
  "source_count": 12,
  "holds_full_record": true,
  "entries": [
@@ -70,7 +70,7 @@
   {
    "order": 3,
    "date": "2026-12-15",
-   "text": "Considered as privileged matter.",
+   "text": "Considered as privileged matter. (consideration: CR H7193-7198; text: CR H7193)",
    "core": "Considered as privileged matter",
    "code": "H30000",
    "source": "House floor actions",
@@ -130,7 +130,7 @@
   {
    "order": 6,
    "date": "2026-12-15",
-   "text": "Considered as unfinished business.",
+   "text": "Considered as unfinished business. (consideration: CR H7201-7202)",
    "core": "Considered as unfinished business",
    "code": "H30000",
    "source": "House floor actions",

@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "4382",
- "built_at": "2026-12-16T19:00:50+00:00",
+ "built_at": "2026-12-17T23:39:36+00:00",
  "source_count": 17,
  "holds_full_record": true,
  "entries": [
@@ -270,7 +270,7 @@
   {
    "order": 13,
    "date": "2026-12-15",
-   "text": "Passed Senate without amendment by Unanimous Consent.",
+   "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6516)",
    "core": "Passed Senate without amendment by Unanimous Consent",
    "code": null,
    "source": "Senate",

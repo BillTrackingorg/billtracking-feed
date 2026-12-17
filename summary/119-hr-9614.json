@@ -1,14 +1,14 @@
 {
-  "confirmed": "2026-12-04T08:59:32Z",
+  "confirmed": "2026-12-17T23:37:52Z",
   "summary": {
     "ai": {
-      "fp": "ad9afe2f4e8004bfdc4d187da070632e8ae62bd8e4c54f8e8d578511d90746fb",
+      "fp": "0b09266c72e1b8382fc252d91062f449d01edb7a641cfa46ca6bab6447ea787b",
       "model": "claude-haiku-5-5",
-      "text": "This bill would let the Nuclear Regulatory Commission (NRC) raise the yearly pay of one of its career employees. The NRC could set that pay up to 10% above the highest standard yearly base pay for a Senior Executive Service job at the agency. This applies no matter when the career employee was hired."
+      "text": "This bill lets the Nuclear Regulatory Commission (NRC) raise the yearly pay of a career appointee. The NRC can set that pay at up to 10% above the highest annual basic pay rate for a Senior Executive Service position at the NRC. This applies no matter when the career appointee was appointed."
     },
-    "label": "Congressional Research Service, Introduced in House",
-    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nNRC Staff Pay Alignment Act\nThis bill allows the Nuclear Regulatory Commission (NRC) to increase the annual compensation of a career appointee. Specifically, NRC may set such compensation at a rate that is up to 10% over the maximum annual rate of basic pay for a Senior Executive Service position within the NRC. This authority applies regardless of when the career appointee was appointed.",
-    "version": "Introduced in House"
+    "label": "Congressional Research Service, Passed House",
+    "text": "NRC Staff Pay Alignment Act\nThis bill allows the Nuclear Regulatory Commission (NRC) to increase the annual compensation of a career appointee. Specifically, NRC may set such compensation at a rate that is up to 10% over the maximum annual rate of basic pay for a Senior Executive Service position within the NRC. This authority applies regardless of when the career appointee was appointed.",
+    "version": "Passed House"
   },
   "v": 1
 }

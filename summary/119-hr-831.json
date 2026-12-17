@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-17T23:33:05Z",
+  "summary": {
+    "ai": {
+      "fp": "f6884b37dc852923f0798ee9ecfe459fe77fd04cfe52e2ea521a4c97ff358804",
+      "model": "claude-haiku-5-5",
+      "text": "The Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025 would create an interest-earning account to hold the money that non-federal partners contribute to the Lower Colorado River Multi-Species Conservation Program. The program is a joint effort between federal and non-federal groups in Arizona, California, and Nevada to help bring back several species protected under the Endangered Species Act.\n\nRight now, money is coming in faster than the work can be carried out. The bill lets the non-federal contributions placed in this account be used for the program in the future without needing a separate round of approval from Congress. Interest the account earns, however, can only be spent if Congress provides funding for it."
+    },
+    "label": "Congressional Research Service, Reported to House",
+    "text": "Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025\nThis bill establishes an interest-bearing account for the nonfederal contributions for the Lower Colorado River Multi-Species Conservation Program, a cooperative effort between federal and nonfederal entities in Arizona, California, and Nevada. The program works to recover multiple species listed under the Endangered Species Act.\nCurrently, the pace of funding exceeds the pace of work. The bill allows the nonfederal contributions deposited in the fund to be made available, without further appropriation, for the program in the future. However, amounts derived from interest earned on amounts in the fund are subject to the availability of appropriations.",
+    "version": "Reported to House"
+  },
+  "v": 1
+}
