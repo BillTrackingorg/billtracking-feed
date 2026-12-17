@@ -5,9 +5,9 @@
  "year": "2023",
  "number": "0210",
  "ptype": "COD",
- "built_at": "2026-12-16T12:41:35+00:00",
+ "built_at": "2026-12-17T02:41:57+00:00",
  "source": "oeil-key-events",
- "source_count": 14,
+ "source_count": 16,
  "holds_full_record": true,
  "overrides_applied": null,
  "texture_count": 13,
@@ -470,6 +470,38 @@
    "subordinate": null,
    "key": "1-fe20d553d7a07677",
    "emoji": null
+  },
+  {
+   "order": 27,
+   "date": "2026-12-15",
+   "text": "Decision by Parliament, 2nd reading",
+   "doc": "T10-0415/2026",
+   "family": "ep_plenary_vote_r2",
+   "label": "Parliament decided at 2nd reading",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-a79e46ec9b103da5",
+   "emoji": "🗳️"
+  },
+  {
+   "order": 28,
+   "date": "2026-12-16",
+   "text": "Final act signed",
+   "doc": null,
+   "family": "signed",
+   "label": "Signed by the European Parliament and the Council",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-796b610585f05455",
+   "emoji": "✍️"
   }
  ]
 }

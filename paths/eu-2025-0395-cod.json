@@ -5,12 +5,12 @@
  "year": "2025",
  "number": "0395",
  "ptype": "COD",
- "built_at": "2026-12-07T22:11:14+00:00",
+ "built_at": "2026-12-17T02:40:34+00:00",
  "source": "oeil-key-events",
- "source_count": 8,
+ "source_count": 10,
  "holds_full_record": true,
  "overrides_applied": null,
- "texture_count": 17,
+ "texture_count": 18,
  "texture_source": "cellar-authority-events",
  "entries": [
   {
@@ -446,6 +446,56 @@
    "subordinate": null,
    "key": "1-3d7680b1122a8f50",
    "emoji": null
+  },
+  {
+   "order": 25,
+   "date": "2026-12-02",
+   "text": "Endorsement of the provisional agreement by Coreper",
+   "doc": null,
+   "code": "ENDORSE_AGRPROV_COREPER_byCONSIL",
+   "src": "cellar",
+   "family": "provisional_agreement",
+   "label": "Endorsement of the provisional agreement by Coreper",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-820aeb3f9d8877d7",
+   "emoji": "🤝"
+  },
+  {
+   "order": 26,
+   "date": "2026-12-07",
+   "text": "Approval in committee of the text agreed at 1st reading interinstitutional negotiations",
+   "doc": "GEDA/A/(2026)007351",
+   "family": "committee_confirms_deal",
+   "label": "Lead committee approved the trilogue deal",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-25c4d59571e27d12",
+   "emoji": "🤝"
+  },
+  {
+   "order": 27,
+   "date": "2026-12-15",
+   "text": "Decision by Parliament, 1st reading",
+   "doc": "T10-0427/2026",
+   "family": "ep_plenary_vote_r1",
+   "label": "Parliament adopted its 1st-reading position",
+   "tally": "(570-8, 68 abstentions)",
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-3d565ddacb636264",
+   "emoji": "🗳️"
   }
  ]
 }
