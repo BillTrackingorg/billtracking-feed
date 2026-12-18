@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-17T14:27:34Z",
-  "summary": null,
+  "confirmed": "2026-12-18T16:51:30Z",
+  "summary": {
+    "ai": {
+      "fp": "949bd609cf2a573924fc6f47b4407015803ce145140f0c7627a859a78d5790d4",
+      "model": "claude-haiku-5-5",
+      "text": "This resolution sets the rules for debating a bill, H.R. 11245, that would renew title VII of the Foreign Intelligence Surveillance Act of 1978. The resolution also covers other matters."
+    },
+    "label": "Congressional Research Service, Reported to House",
+    "text": "This resolution provides for the consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+    "version": "Reported to House"
+  },
   "v": 1
 }
