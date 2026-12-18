@@ -1,0 +1,17 @@
+{
+ "committees": [
+  {
+   "code": "REGI",
+   "name": "Regional Development"
+  }
+ ],
+ "lead": "Pascal Arimont (EPP) and Marcos Ros Sempere (S&D)",
+ "start": {
+  "kind": "proposed",
+  "on": "2025-07-16"
+ },
+ "status": {
+  "closed": false
+ },
+ "v": 1
+}
