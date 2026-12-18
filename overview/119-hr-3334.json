@@ -14,6 +14,11 @@
       "chamber": "House",
       "code": "hsju00",
       "name": "Judiciary"
+    },
+    {
+      "chamber": "Senate",
+      "code": "ssra00",
+      "name": "Rules and Administration"
     }
   ],
   "congress": 119,

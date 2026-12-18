@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "2732",
- "built_at": "2026-12-17T14:28:50+00:00",
- "source_count": 5,
+ "built_at": "2026-12-18T21:10:07+00:00",
+ "source_count": 6,
  "holds_full_record": true,
  "entries": [
   {
@@ -85,6 +85,26 @@
    "qualified": null,
    "lead": true,
    "emoji": "📋",
+   "vote": null
+  },
+  {
+   "order": 4,
+   "date": "2026-12-16",
+   "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 774.",
+   "core": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 774",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": "calendar_placement",
+   "label": "Placed on calendar (Senate)",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-119717787e6dd25a",
+   "stands_in": null,
+   "qualified": "Senate",
+   "lead": false,
+   "emoji": null,
    "vote": null
   }
  ]
