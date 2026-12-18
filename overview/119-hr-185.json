@@ -113,7 +113,9 @@
     "on": "2025-01-03"
   },
   "status": {
-    "closed": false
+    "closed": true,
+    "how": "vetoed",
+    "on": "2026-12-17"
   },
   "v": 1
 }
