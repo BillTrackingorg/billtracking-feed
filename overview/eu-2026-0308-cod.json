@@ -1,4 +1,10 @@
 {
+ "committees": [
+  {
+   "code": "ENVI",
+   "name": "Environment, Climate and Food Safety"
+  }
+ ],
  "start": {
   "kind": "proposed",
   "on": "2026-09-30"
