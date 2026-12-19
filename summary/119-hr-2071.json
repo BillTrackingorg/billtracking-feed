@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-19T20:12:35Z",
+  "summary": {
+    "ai": {
+      "fp": "bbf631491e40ebc11f54576fc3433cfd1362ec591b79ed217fe01722d1c510e3",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would stop U.S. government money from being given to international lending organizations, such as the International Monetary Fund, if that money would help pay for shrimp farming abroad. Under the bill, the Treasury Department must require that any federal funds it provides to these organizations not be used for anything connected to shrimp farming, shrimp processing, or exporting shrimp from any foreign country.\n\nThe bill also deals with a rule already in place. Current law tells U.S. leaders at these organizations to oppose loans for producing or mining a commodity or mineral for export when two things are true: the item is in surplus on world markets, and exporting it would cause serious harm to U.S. producers of the same or a competing product.\n\nTo check whether that rule is being followed, the bill directs the Government Accountability Office to investigate how well U.S. leaders at these organizations have carried out the Treasury Department's instructions. The office must report its findings to Congress every year."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Save Our Shrimpers Act\nThis bill prohibits federal funds from being made available to international financial institutions (e.g., the International Monetary Fund) for financing activities related to foreign shrimp farms. The bill also requires an annual report on compliance by U.S. leadership of international financial institutions with policies to oppose financing for certain commodities or minerals.\nSpecifically, the bill requires the Department of the Treasury to condition any provision of federal funds to an international financial institution on the requirement that the funds not be used to finance any activity related to shrimp farming, shrimp processing, or the export of shrimp in any foreign country.\nUnder current law, Treasury must instruct U.S. leadership of international financial institutions to oppose providing financial assistance for the production or extraction of any commodity or mineral for export if (1) the commodity or mineral is in surplus on world markets, and (2) the export of such commodity or mineral will cause substantial injury to U.S. producers of a competing commodity or mineral (or of the same or a similar commodity or mineral). This bill requires the Government Accountability Office to investigate and annually report to Congress on the extent to which U.S. leadership at these institutions have carried out Treasury's instructions.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

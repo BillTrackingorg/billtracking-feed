@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "6685",
- "built_at": "2026-12-18T16:52:19+00:00",
+ "built_at": "2026-12-19T20:19:38+00:00",
  "source_count": 15,
  "holds_full_record": true,
  "entries": [
@@ -210,8 +210,8 @@
   {
    "order": 10,
    "date": "2026-12-17",
-   "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
-   "core": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent",
+   "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+   "core": "Passed Senate: Passed Senate without amendment by Unanimous Consent",
    "code": "17000",
    "source": "Library of Congress",
    "chamber": "Senate",
@@ -220,7 +220,7 @@
    "tally": null,
    "spine": true,
    "subordinate": null,
-   "key": "1-4bb69fc9eb06f7d0",
+   "key": "1-73fd16723240ffc3",
    "stands_in": null,
    "qualified": null,
    "lead": true,

@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-19T20:12:36Z",
+  "summary": {
+    "ai": {
+      "fp": "ee07c523870476d028453173d546fd4bfb58c95fcd6db462362287c2954073d5",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would create public databases listing federal crimes. The Department of Justice would have to report on and build a public database of all criminal offenses set out in federal statutes. In addition, federal agencies would have to report on and build public databases of the criminal offenses found in the regulations they enforce."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Count the Crimes to Cut Act of 2025\nThis bill establishes public databases of federal criminal offenses.\nSpecifically, the bill requires the Department of Justice to report on and create a public database of all criminal statutory offenses. Additionally, the bill requires federal agencies to report on and create public databases of criminal regulatory offenses that they enforce.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}
