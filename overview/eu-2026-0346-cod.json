@@ -1,4 +1,10 @@
 {
+ "committees": [
+  {
+   "code": "PECH",
+   "name": "Fisheries"
+  }
+ ],
  "start": {
   "kind": "proposed",
   "on": "2026-11-13"

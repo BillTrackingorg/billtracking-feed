@@ -5,12 +5,12 @@
  "year": "2025",
  "number": "0391",
  "ptype": "COD",
- "built_at": "2026-12-04T11:48:38+00:00",
+ "built_at": "2026-12-19T22:09:29+00:00",
  "source": "oeil-key-events",
  "source_count": 8,
  "holds_full_record": true,
  "overrides_applied": null,
- "texture_count": 21,
+ "texture_count": 23,
  "texture_source": "cellar-authority-events",
  "entries": [
   {
@@ -518,6 +518,42 @@
    "subordinate": null,
    "key": "1-67457320bf6df839",
    "emoji": "↩️"
+  },
+  {
+   "order": 29,
+   "date": "2026-12-02",
+   "text": "Deliberations in Council working party",
+   "doc": null,
+   "code": "DELIB_WP_byCONSIL",
+   "src": "cellar",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-ed6915e80813b48d",
+   "emoji": null
+  },
+  {
+   "order": 30,
+   "date": "2026-12-09",
+   "text": "Deliberations in Coreper",
+   "doc": null,
+   "code": "DELIB_COREPER_byCONSIL",
+   "src": "cellar",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-41413f8311049315",
+   "emoji": null
   }
  ]
 }

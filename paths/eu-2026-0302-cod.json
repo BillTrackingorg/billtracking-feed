@@ -5,13 +5,13 @@
  "year": "2026",
  "number": "0302",
  "ptype": "COD",
- "built_at": "2026-12-04T11:47:54+00:00",
+ "built_at": "2026-12-19T22:09:22+00:00",
  "source": "oeil-key-events",
  "source_count": 2,
  "holds_full_record": true,
  "overrides_applied": null,
- "texture_count": null,
- "texture_source": null,
+ "texture_count": 1,
+ "texture_source": "cellar-authority-events",
  "entries": [
   {
    "order": 0,
@@ -43,6 +43,24 @@
    "spine": false,
    "subordinate": null,
    "key": "1-a338f5f5c3d63129",
+   "emoji": null
+  },
+  {
+   "order": 2,
+   "date": "2026-12-09",
+   "text": "Adoption of negotiating mandate by Coreper",
+   "doc": null,
+   "code": "ADP_MAND_NGT_INST_COREPER_byCONSIL",
+   "src": "cellar",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-750145ea561946f2",
    "emoji": null
   }
  ]
