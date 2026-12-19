@@ -5,13 +5,16 @@
    "name": "Fisheries"
   }
  ],
+ "law": "Regulation 2026/2534",
  "lead": "Thomas Bajada (S&D)",
  "start": {
   "kind": "proposed",
   "on": "2025-05-12"
  },
  "status": {
-  "closed": false
+  "closed": true,
+  "how": "law",
+  "on": "2026-11-27"
  },
  "v": 1
 }

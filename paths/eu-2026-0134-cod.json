@@ -5,12 +5,12 @@
  "year": "2026",
  "number": "0134",
  "ptype": "COD",
- "built_at": "2026-12-03T13:41:10+00:00",
+ "built_at": "2026-12-19T14:16:18+00:00",
  "source": "oeil-key-events",
  "source_count": 7,
  "holds_full_record": true,
  "overrides_applied": null,
- "texture_count": 9,
+ "texture_count": 10,
  "texture_source": "cellar-authority-events",
  "entries": [
   {
@@ -285,6 +285,24 @@
    "spine": true,
    "subordinate": null,
    "key": "1-a8b8529971ccbdcc",
+   "emoji": "🧭"
+  },
+  {
+   "order": 16,
+   "date": "2026-12-01",
+   "text": "General approach by the Council",
+   "doc": null,
+   "code": "ADP_APPRGEN_byCONSIL",
+   "src": "cellar",
+   "family": "council_general_approach",
+   "label": "General approach by the Council",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-af3b7a2dfd86deb4",
    "emoji": "🧭"
   }
  ]
