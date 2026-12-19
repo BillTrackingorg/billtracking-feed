@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-19T23:53:03Z",
+  "summary": {
+    "ai": {
+      "fp": "4922f3a0c009e35d5b7d3fe517c58f3e3c21ceb004d132537667a7e68c148e3b",
+      "model": "claude-haiku-5-5",
+      "text": "This bill sets out steps to study and fight Rapid Ohia Death, a disease that kills ohia trees, which are native to Hawaii. The disease is caused by a fungus.\n\nUnder the bill, the Department of the Interior must work with the U.S. Department of Agriculture and the state of Hawaii to control the disease and deal with its effects. Federal scientists at the U.S. Geological Survey and the Forest Service's Institute of Pacific Islands Forestry must keep researching how the disease spreads and what carries it from tree to tree.\n\nThe U.S. Fish and Wildlife Service must also keep working with the Department of Agriculture, Hawaii, and local groups to manage ungulates, which are hoofed animals such as deer, in the areas where the disease is being controlled. This applies to federal, state, and private land, but work on private land requires the landowner's consent.\n\nFinally, the Forest Service must provide money to help stop the fungus from spreading and to restore Hawaii's native forests. It must also provide staff and the facilities needed for the Institute of Pacific Islands Forestry to study the fungus."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Continued Rapid Ohia Death Response Act of 2025\nThis bill establishes requirements to research and control Rapid Ohia Death, which is the disease caused by the fungal pathogen known as Ceratocystis fimbriata that affects the tree of the species Metrosideros polymorpha.\nSpecifically, the Department of the Interior must partner with the Department of Agriculture (USDA) and Hawaii to control and address Rapid Ohia Death.\nIn addition, the U.S. Geological Survey and the Forest Service Institute of Pacific Islands Forestry must continue to research Rapid Ohia Death vectors and transmission.\nThe U.S. Fish and Wildlife Service must continue to partner with USDA, Hawaii, and local stakeholders to manage ungulates (e.g., certain mammals such as deer) in Rapid Ohia Death control areas on federal, state, and private land, with the consent of private landowners.\nFinally, the Forest Service must provide (1) financial assistance to prevent the spread of the fungus and to restore the native forests of Hawaii, and (2) staff and necessary infrastructure funding to the Institute of Pacific Islands Forestry to research the fungus.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

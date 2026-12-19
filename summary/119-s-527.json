@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-19T23:53:07Z",
+  "summary": {
+    "ai": {
+      "fp": "fb32bf3862cdc34fe02f5b330383a52fa31a49948f8f35e9f13db74f5e51f623",
+      "model": "claude-haiku-5-5",
+      "text": "This bill directs the Federal Trade Commission (FTC) to study how the prescription drug supply chain works and whether certain business practices are pushing up what people pay for medicines. The FTC would report on whether pharmacy benefit managers (PBMs), the companies that manage drug coverage for health plans, pay higher prices to pharmacies they own than to other pharmacies. The report would also look at whether PBMs design their drug lists, called formularies, to favor higher-cost drugs or to push lower-cost drugs into the background.\n\nThe FTC would also have to suggest ways to make the supply chain more transparent, stop anti-competitive practices, and make sure consumers actually benefit when companies merge or consolidate and save money or become more efficient.\n\nIn addition, the FTC must report how many complaints it receives alleging anti-competitive conduct by a manufacturer of a sole-source drug, which is a drug made by only one company, along with the nature of those complaints."
+    },
+    "label": "Congressional Research Service, Introduced in Senate",
+    "text": "Prescription Pricing for the People Act of 2025\nThis bill requires the Federal Trade Commission (FTC) to report about anticompetitive practices and other trends within the pharmaceutical supply chain that may impact the cost of prescription drugs.\nThe report must address whether pharmacy benefit managers (PBMs) (1) reimburse pharmacies owned by the PBM at a higher price than other pharmacies, and (2) implement formulary designs to increase the market share of higher-cost prescription drugs or depress the market share of lower-cost prescription drugs.\nThe FTC also must provide recommendations to increase transparency in the supply chain, prevent anticompetitive practices, and ensure that consumers benefit from cost savings or efficiencies that result from mergers and consolidations.\nAdditionally, the FTC must report the number and nature of complaints the FTC receives relating to an allegation of anticompetitive conduct by a manufacturer of a sole-source drug.",
+    "version": "Introduced in Senate"
+  },
+  "v": 1
+}
