@@ -5,13 +5,13 @@
  "year": "2026",
  "number": "0363",
  "ptype": "COD",
- "built_at": "2026-12-04T11:33:37+00:00",
+ "built_at": "2026-12-19T18:29:55+00:00",
  "source": "oeil-key-events",
- "source_count": 1,
+ "source_count": 2,
  "holds_full_record": true,
  "overrides_applied": null,
- "texture_count": null,
- "texture_source": null,
+ "texture_count": 1,
+ "texture_source": "cellar-authority-events",
  "entries": [
   {
    "order": 0,
@@ -28,6 +28,40 @@
    "subordinate": null,
    "key": "1-0e455dc9b1769b9c",
    "emoji": "📋"
+  },
+  {
+   "order": 1,
+   "date": "2026-12-11",
+   "text": "Deliberations in Coreper",
+   "doc": null,
+   "code": "DELIB_COREPER_byCONSIL",
+   "src": "cellar",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-664f715802a54eb7",
+   "emoji": null
+  },
+  {
+   "order": 2,
+   "date": "2026-12-14",
+   "text": "Committee referral announced in Parliament, 1st reading",
+   "doc": null,
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-5fa4373c9b4765d5",
+   "emoji": null
   }
  ]
 }

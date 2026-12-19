@@ -1,4 +1,18 @@
 {
+ "committees": [
+  {
+   "code": "SEDE",
+   "name": "Security and Defence"
+  },
+  {
+   "code": "INTA",
+   "name": "International Trade"
+  },
+  {
+   "code": "BUDG",
+   "name": "Budgets"
+  }
+ ],
  "start": {
   "kind": "proposed",
   "on": "2026-11-18"
