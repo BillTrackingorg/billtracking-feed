@@ -1,0 +1,29 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hssy00",
+      "name": "Science, Space, and Technology"
+    },
+    {
+      "chamber": "House",
+      "code": "hsfa00",
+      "name": "Foreign Affairs"
+    },
+    {
+      "chamber": "House",
+      "code": "hshm00",
+      "name": "Homeland Security"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Debbie Wasserman Schultz (D-FL)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-03-21"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

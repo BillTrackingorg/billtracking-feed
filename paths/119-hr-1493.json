@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "1493",
- "built_at": "2026-12-18T05:12:36+00:00",
- "source_count": 26,
+ "built_at": "2026-12-19T12:05:40+00:00",
+ "source_count": 28,
  "holds_full_record": true,
  "entries": [
   {
@@ -190,8 +190,8 @@
   {
    "order": 9,
    "date": "2026-07-20",
-   "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4646-4647)",
-   "core": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote",
+   "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4646-4647)",
+   "core": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote",
    "code": "8000",
    "source": "Library of Congress",
    "chamber": "House",
@@ -200,7 +200,7 @@
    "tally": null,
    "spine": true,
    "subordinate": null,
-   "key": "1-b9ce60c806c8fbb7",
+   "key": "1-7f1ad2faac6eaa1f",
    "stands_in": null,
    "qualified": null,
    "lead": true,
@@ -219,9 +219,9 @@
    "label": null,
    "tally": null,
    "spine": false,
-   "subordinate": true,
+   "subordinate": null,
    "key": "1-2d06245d9a43c456",
-   "stands_in": 9,
+   "stands_in": null,
    "qualified": null,
    "lead": false,
    "emoji": null,
@@ -410,7 +410,7 @@
   {
    "order": 20,
    "date": "2026-12-09",
-   "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+   "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H6685-6686)",
    "core": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote",
    "code": "19500",
    "source": "Library of Congress",
@@ -465,6 +465,26 @@
    "qualified": null,
    "lead": false,
    "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 23,
+   "date": "2026-12-18",
+   "text": "Presented to President.",
+   "core": "Presented to President",
+   "code": "28000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "presented",
+   "label": "Presented to President",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-995c88df614ec568",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "📌",
    "vote": null
   }
  ]
