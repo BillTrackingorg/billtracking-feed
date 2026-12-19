@@ -1,0 +1,29 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsii00",
+      "name": "Natural Resources"
+    },
+    {
+      "chamber": "House",
+      "code": "hsag00",
+      "name": "Agriculture"
+    },
+    {
+      "chamber": "Senate",
+      "code": "ssaf00",
+      "name": "Agriculture, Nutrition, and Forestry"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Jill Tokuda (D-HI)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-01-13"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

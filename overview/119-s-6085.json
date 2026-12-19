@@ -1,0 +1,13 @@
+{
+  "committees": [],
+  "congress": 119,
+  "lead": "Sen. Chuck Grassley (R-IA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-12-18"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

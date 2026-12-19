@@ -107,6 +107,7 @@
     }
   ],
   "congress": 119,
+  "law": "Public Law 119-164",
   "lead": "Rep. James McGovern (D-MA)",
   "start": {
     "kind": "introduced",
@@ -114,7 +115,7 @@
   },
   "status": {
     "closed": true,
-    "how": "vetoed",
+    "how": "law",
     "on": "2026-12-17"
   },
   "v": 1

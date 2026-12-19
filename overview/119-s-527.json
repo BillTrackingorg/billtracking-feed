@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "ssju00",
+      "name": "Judiciary"
+    }
+  ],
+  "congress": 119,
+  "lead": "Sen. Chuck Grassley (R-IA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-02-11"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}
