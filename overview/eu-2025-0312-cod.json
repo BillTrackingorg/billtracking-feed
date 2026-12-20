@@ -5,13 +5,16 @@
    "name": "Economic and Monetary Affairs"
   }
  ],
+ "law": "Regulation 2026/2669",
  "lead": "Markus Ferber (EPP) and Carla Tavares (S&D)",
  "start": {
   "kind": "proposed",
   "on": "2025-10-02"
  },
  "status": {
-  "closed": false
+  "closed": true,
+  "how": "law",
+  "on": "2026-12-08"
  },
  "v": 1
 }

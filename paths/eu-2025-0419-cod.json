@@ -5,12 +5,12 @@
  "year": "2025",
  "number": "0419",
  "ptype": "COD",
- "built_at": "2026-12-10T09:45:01+00:00",
+ "built_at": "2026-12-20T21:41:42+00:00",
  "source": "oeil-key-events",
- "source_count": 8,
+ "source_count": 9,
  "holds_full_record": true,
  "overrides_applied": null,
- "texture_count": 11,
+ "texture_count": 12,
  "texture_source": "cellar-authority-events",
  "entries": [
   {
@@ -338,6 +338,40 @@
    "subordinate": null,
    "key": "1-8b4fd579da0b64c1",
    "emoji": null
+  },
+  {
+   "order": 19,
+   "date": "2026-12-09",
+   "text": "Endorsement of the provisional agreement by Coreper",
+   "doc": null,
+   "code": "ENDORSE_AGRPROV_COREPER_byCONSIL",
+   "src": "cellar",
+   "family": "provisional_agreement",
+   "label": "Endorsement of the provisional agreement by Coreper",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-5167be8e4d995b75",
+   "emoji": "🤝"
+  },
+  {
+   "order": 20,
+   "date": "2026-12-10",
+   "text": "Approval in committee of the text agreed at 1st reading interinstitutional negotiations",
+   "doc": "PE798.807 GEDA/A/(2026)014933",
+   "family": "committee_confirms_deal",
+   "label": "Lead committee approved the trilogue deal",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-6bb50b90cbaab0ff",
+   "emoji": "🤝"
   }
  ]
 }
