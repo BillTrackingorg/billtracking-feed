@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "185",
- "built_at": "2026-12-19T17:05:26+00:00",
- "source_count": 58,
+ "built_at": "2026-12-20T20:05:29+00:00",
+ "source_count": 57,
  "holds_full_record": true,
  "entries": [
   {
@@ -490,26 +490,6 @@
   {
    "order": 24,
    "date": "2026-12-17",
-   "text": "Failed of passage in House over veto Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).",
-   "core": "Failed of passage in House over veto Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5",
-   "code": "33000",
-   "source": "Library of Congress",
-   "chamber": "House",
-   "family": "override_failed",
-   "label": "Veto override failed (House)",
-   "tally": "415 - 5",
-   "spine": true,
-   "subordinate": null,
-   "key": "1-eb6924059c859369",
-   "stands_in": null,
-   "qualified": "House",
-   "lead": true,
-   "emoji": "❌",
-   "vote": "(415-5)"
-  },
-  {
-   "order": 25,
-   "date": "2026-12-17",
    "text": "Passed House over veto Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).",
    "core": "Passed House over veto Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5",
    "code": "32000",
@@ -528,7 +508,7 @@
    "vote": "(415-5)"
   },
   {
-   "order": 26,
+   "order": 25,
    "date": "2026-12-17",
    "text": "Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).",
    "core": "Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5",
@@ -541,14 +521,14 @@
    "spine": false,
    "subordinate": true,
    "key": "1-b31485789f60cc21",
-   "stands_in": 25,
+   "stands_in": 24,
    "qualified": "House",
    "lead": true,
    "emoji": "✅🏛️",
    "vote": "(415-5)"
   },
   {
-   "order": 27,
+   "order": 26,
    "date": "2026-12-17",
    "text": "The Chair directed the Clerk to notify the Senate of the action of the House.",
    "core": "The Chair directed the Clerk to notify the Senate of the action of the House",
@@ -568,7 +548,7 @@
    "vote": null
   },
   {
-   "order": 28,
+   "order": 27,
    "date": "2026-12-17",
    "text": "Veto message received in Senate. Ordered held at the desk.",
    "core": "Veto message received in Senate. Ordered held at the desk",
@@ -588,7 +568,7 @@
    "vote": null
   },
   {
-   "order": 29,
+   "order": 28,
    "date": "2026-12-17",
    "text": "Veto Message considered in Senate.",
    "core": "Veto Message considered in Senate",
@@ -608,7 +588,7 @@
    "vote": null
   },
   {
-   "order": 30,
+   "order": 29,
    "date": "2026-12-17",
    "text": "Passed Senate over veto: Passed Senate over veto by Yea-Nay Vote. 98 - 1. Record Vote Number: 316.",
    "core": "Passed Senate over veto: Passed Senate over veto by Yea-Nay Vote. 98 - 1",
@@ -628,7 +608,7 @@
    "vote": "(98-1)"
   },
   {
-   "order": 31,
+   "order": 30,
    "date": "2026-12-17",
    "text": "Passed Senate over veto by Yea-Nay Vote. 98 - 1. Record Vote Number: 316.",
    "core": "Passed Senate over veto by Yea-Nay Vote. 98 - 1",
@@ -641,14 +621,14 @@
    "spine": false,
    "subordinate": true,
    "key": "1-183a08cadc9faaa3",
-   "stands_in": 30,
+   "stands_in": 29,
    "qualified": "Senate",
    "lead": true,
    "emoji": "✅🏛️",
    "vote": "(98-1)"
   },
   {
-   "order": 32,
+   "order": 31,
    "date": "2026-12-17",
    "text": "Message on Senate action sent to the House.",
    "core": "Message on Senate action sent to the House",
@@ -668,7 +648,7 @@
    "vote": null
   },
   {
-   "order": 33,
+   "order": 32,
    "date": "2026-12-17",
    "text": "Became Public Law No: 119-164.",
    "core": "Became Public Law No: 119-164",
