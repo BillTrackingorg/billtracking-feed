@@ -5,9 +5,9 @@
  "year": "2026",
  "number": "0211",
  "ptype": "COD",
- "built_at": "2026-12-07T22:11:09+00:00",
+ "built_at": "2026-12-20T17:48:07+00:00",
  "source": "oeil-key-events",
- "source_count": 8,
+ "source_count": 10,
  "holds_full_record": true,
  "overrides_applied": null,
  "texture_count": 6,
@@ -99,6 +99,22 @@
   },
   {
    "order": 5,
+   "date": "2026-09-15",
+   "text": "Decision by Parliament, 1st reading",
+   "doc": "T10-0420/2026",
+   "family": "ep_plenary_vote_r1",
+   "label": "Parliament adopted its 1st-reading position",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-d1eff96976556050",
+   "emoji": "🗳️"
+  },
+  {
+   "order": 6,
    "date": "2026-09-16",
    "text": "Adoption of negotiating mandate by Coreper",
    "doc": null,
@@ -116,7 +132,7 @@
    "emoji": null
   },
   {
-   "order": 6,
+   "order": 7,
    "date": "2026-09-23",
    "text": "European Economic and Social Committee opinion",
    "doc": null,
@@ -134,7 +150,7 @@
    "emoji": null
   },
   {
-   "order": 7,
+   "order": 8,
    "date": "2026-10-19",
    "text": "Vote in committee, 1st reading",
    "doc": null,
@@ -150,7 +166,7 @@
    "emoji": "🗳️"
   },
   {
-   "order": 8,
+   "order": 9,
    "date": "2026-10-19",
    "text": "Committee report tabled for plenary, 1st reading",
    "doc": "A10-0276/2026",
@@ -166,7 +182,7 @@
    "emoji": null
   },
   {
-   "order": 9,
+   "order": 10,
    "date": "2026-10-22",
    "text": "Decision by Parliament, 1st reading",
    "doc": "T10-0363/2026",
@@ -182,7 +198,7 @@
    "emoji": null
   },
   {
-   "order": 10,
+   "order": 11,
    "date": "2026-10-22",
    "text": "Results of vote in Parliament",
    "doc": null,
@@ -198,7 +214,7 @@
    "emoji": null
   },
   {
-   "order": 11,
+   "order": 12,
    "date": "2026-10-22",
    "text": "Matter referred back to the committee responsible for interinstitutional negotiations",
    "doc": null,
@@ -214,7 +230,7 @@
    "emoji": "↩️"
   },
   {
-   "order": 12,
+   "order": 13,
    "date": "2026-11-13",
    "text": "Deliberations in Coreper",
    "doc": null,
@@ -232,7 +248,7 @@
    "emoji": null
   },
   {
-   "order": 13,
+   "order": 14,
    "date": "2026-11-18",
    "text": "Endorsement of the provisional agreement by Coreper",
    "doc": null,
@@ -247,6 +263,22 @@
    "spine": true,
    "subordinate": null,
    "key": "1-706ae8e1e44fcb8c",
+   "emoji": "🤝"
+  },
+  {
+   "order": 15,
+   "date": "2026-12-07",
+   "text": "Approval in committee of the text agreed at 1st reading interinstitutional negotiations",
+   "doc": "PE798.526 GEDA/A/(2026)006868",
+   "family": "committee_confirms_deal",
+   "label": "Lead committee approved the trilogue deal",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-af27cddf64277458",
    "emoji": "🤝"
   }
  ]
