@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-20T23:25:07Z",
+  "summary": {
+    "ai": {
+      "fp": "d0b821471b43c086243b072a87c5239669d9241432780f9d3d9f7246d945f520",
+      "model": "claude-haiku-5-5",
+      "text": "This resolution says the Arctic region matters strategically to the United States. It also stresses the importance of working closely with allies in the Arctic. In addition, it calls for engaging with Indigenous peoples in how the Arctic is governed."
+    },
+    "label": "Congressional Research Service, Introduced in Senate",
+    "text": "This resolution recognizes the strategic importance of the Arctic region to U.S. interests and highlights the importance of cooperation with Arctic allies. The resolution also emphasizes engagement with Indigenous peoples in Arctic governance.",
+    "version": "Introduced in Senate"
+  },
+  "v": 1
+}
