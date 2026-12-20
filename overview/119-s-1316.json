@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "ssju00",
+      "name": "Judiciary"
+    }
+  ],
+  "congress": 119,
+  "lead": "Sen. Gary Peters (D-MI)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-04-07"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

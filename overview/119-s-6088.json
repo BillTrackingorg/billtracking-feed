@@ -1,0 +1,13 @@
+{
+  "committees": [],
+  "congress": 119,
+  "lead": "Sen. Tom Cotton (R-AR)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-12-20"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

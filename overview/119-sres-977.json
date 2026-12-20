@@ -1,0 +1,21 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "ssju00",
+      "name": "Judiciary"
+    }
+  ],
+  "congress": 119,
+  "lead": "Sen. Katie Britt (R-AL)",
+  "start": {
+    "kind": "submitted",
+    "on": "2026-12-01"
+  },
+  "status": {
+    "closed": true,
+    "how": "agreed",
+    "on": "2026-12-20"
+  },
+  "v": 1
+}

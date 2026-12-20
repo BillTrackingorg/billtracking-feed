@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "4784",
- "built_at": "2026-12-19T23:56:17+00:00",
- "source_count": 12,
+ "built_at": "2026-12-20T16:12:33+00:00",
+ "source_count": 14,
  "holds_full_record": true,
  "entries": [
   {
@@ -226,6 +226,46 @@
    "lead": true,
    "emoji": "🗳️",
    "vote": null
+  },
+  {
+   "order": 11,
+   "date": "2026-12-20",
+   "text": "Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voice Vote.",
+   "core": "Motion by Senator Thune to reconsider the vote () by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voice Vote",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-6960f33e7de4b72e",
+   "stands_in": null,
+   "qualified": null,
+   "lead": false,
+   "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 12,
+   "date": "2026-12-20",
+   "text": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.",
+   "core": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": "cloture_failed_mtp",
+   "label": "Cloture not invoked (on taking up the bill)",
+   "tally": "56 - 42",
+   "spine": true,
+   "subordinate": null,
+   "key": "1-4dece45790a91f37",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "⏱️",
+   "vote": "(56-42)"
   }
  ]
 }

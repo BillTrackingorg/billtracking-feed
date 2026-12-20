@@ -1,0 +1,13 @@
+{
+  "committees": [],
+  "congress": 119,
+  "lead": "Sen. Bernie Moreno (R-OH)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-12-20"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}
