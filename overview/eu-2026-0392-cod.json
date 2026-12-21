@@ -1,10 +1,4 @@
 {
- "committees": [
-  {
-   "code": "AGRI",
-   "name": "Agriculture and Rural Development"
-  }
- ],
  "start": {
   "kind": "proposed",
   "on": "2026-12-09"
