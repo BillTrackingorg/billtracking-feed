@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-20T10:47:02Z",
-  "summary": null,
+  "confirmed": "2026-12-21T22:32:18Z",
+  "summary": {
+    "ai": {
+      "fp": "1cfc26eb5d79853948d45ee2646a02c2ed7313f827a96c7c4655c2386437ac11",
+      "model": "claude-haiku-5-5",
+      "text": "This bill extends the Pool Safely Grant Program through fiscal year 2030 and expands it, along with related education and awareness work. The program gives money to states and tribes that have passed certain safety rules for swimming pools and spas, such as requirements for barriers that keep small children from drowning and for safety measures that prevent children from getting trapped by pool or spa drains.\n\nUnder the bill, the Consumer Product Safety Commission must give priority to awarding grants in areas that have a high number of drowning or drain entrapment incidents. The commission must also tell people about the grants so that eligible states and tribes know they are available.\n\nGrant recipients must report back to the commission on how they used the money.\n\nThe bill also lists what the commission's yearly report on the program must include. Examples include how many applicants applied for grants and an assessment of how well the program is working."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act\nThis bill reauthorizes through FY2030 and expands the Pool Safely Grant Program and related education and awareness activities. The grant program assists states and tribes that have enacted certain safety requirements for swimming pools and spas (e.g. barriers to prevent drowning and drain entrapment of small children).\nSpecifically, the bill requires the Consumer Product Safety Commission to (1) prioritize awarding grants in areas with a high number of drowning or entrapment incidents, and (2) conduct outreach about the availability of the grants. Grant recipients must report to the commission specified information about the use of grant funds.\nThe bill also specifies the information that must be included in the commission's annual report on the grant program, such as how many applicants applied for grants and an evaluation of the effectiveness of the program.",
+    "version": "Passed Senate"
+  },
   "v": 1
 }

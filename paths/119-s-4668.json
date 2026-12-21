@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "4668",
- "built_at": "2026-12-20T16:12:33+00:00",
+ "built_at": "2026-12-21T22:39:48+00:00",
  "source_count": 57,
  "holds_full_record": true,
  "entries": [
@@ -910,7 +910,7 @@
   {
    "order": 45,
    "date": "2026-12-17",
-   "text": "Measure laid before Senate by unanimous consent.",
+   "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6629-6630)",
    "core": "Measure laid before Senate by unanimous consent",
    "code": null,
    "source": "Senate",
@@ -930,7 +930,7 @@
   {
    "order": 46,
    "date": "2026-12-17",
-   "text": "Motion by Senator Thune to concur in the House amendments to S. 4668 made in Senate.",
+   "text": "Motion by Senator Thune to concur in the House amendments to S. 4668 made in Senate. (CR S6629)",
    "core": "Motion by Senator Thune to concur in the House amendments to S. 4668 made in Senate",
    "code": null,
    "source": "Senate",
@@ -950,7 +950,7 @@
   {
    "order": 47,
    "date": "2026-12-17",
-   "text": "Cloture motion on the motion to concur in the House amendments to S. 4668 presented in Senate.",
+   "text": "Cloture motion on the motion to concur in the House amendments to S. 4668 presented in Senate. (CR S6629)",
    "core": "Cloture motion on the motion to concur in the House amendments to S. 4668 presented in Senate",
    "code": null,
    "source": "Senate",
@@ -970,7 +970,7 @@
   {
    "order": 48,
    "date": "2026-12-17",
-   "text": "Motion by Senator Thune to concur in the House amendments to S. 4668 with an amendment (SA 7115) made in Senate.",
+   "text": "Motion by Senator Thune to concur in the House amendments to S. 4668 with an amendment (SA 7115) made in Senate. (CR S6629)",
    "core": "Motion by Senator Thune to concur in the House amendments to S. 4668 with an amendment (SA 7115) made in Senate",
    "code": null,
    "source": "Senate",
@@ -990,7 +990,7 @@
   {
    "order": 49,
    "date": "2026-12-17",
-   "text": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate.",
+   "text": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate. (CR S6629-6630)",
    "core": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate",
    "code": null,
    "source": "Senate",

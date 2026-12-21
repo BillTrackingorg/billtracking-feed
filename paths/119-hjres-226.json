@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hjres",
  "billNumber": "226",
- "built_at": "2026-12-20T16:12:35+00:00",
+ "built_at": "2026-12-21T22:39:52+00:00",
  "source_count": 13,
  "holds_full_record": true,
  "entries": [
@@ -50,7 +50,7 @@
   {
    "order": 2,
    "date": "2026-12-16",
-   "text": "Considered by unanimous consent.",
+   "text": "Considered by unanimous consent. (consideration: CR H7515)",
    "core": "Considered by unanimous consent",
    "code": "H30000",
    "source": "House floor actions",
@@ -130,7 +130,7 @@
   {
    "order": 6,
    "date": "2026-12-16",
-   "text": "On passage Passed without objection.",
+   "text": "On passage Passed without objection. (text: CR H7515)",
    "core": "On passage Passed without objection",
    "code": "H37100",
    "source": "House floor actions",

@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "2290",
- "built_at": "2026-12-20T16:12:35+00:00",
+ "built_at": "2026-12-21T22:39:52+00:00",
  "source_count": 37,
  "holds_full_record": true,
  "entries": [
@@ -490,7 +490,7 @@
   {
    "order": 24,
    "date": "2026-12-17",
-   "text": "Measure laid before Senate by unanimous consent.",
+   "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6638-6639)",
    "core": "Measure laid before Senate by unanimous consent",
    "code": null,
    "source": "Senate",
@@ -510,7 +510,7 @@
   {
    "order": 25,
    "date": "2026-12-17",
-   "text": "Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 made in Senate.",
+   "text": "Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 made in Senate. (CR S6638)",
    "core": "Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 made in Senate",
    "code": null,
    "source": "Senate",
@@ -530,7 +530,7 @@
   {
    "order": 26,
    "date": "2026-12-17",
-   "text": "Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 presented in Senate.",
+   "text": "Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 presented in Senate. (CR S6638)",
    "core": "Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 presented in Senate",
    "code": null,
    "source": "Senate",
@@ -550,7 +550,7 @@
   {
    "order": 27,
    "date": "2026-12-17",
-   "text": "Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 with an amendment (SA 7125) made in Senate.",
+   "text": "Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 with an amendment (SA 7125) made in Senate. (CR S6638)",
    "core": "Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 with an amendment (SA 7125) made in Senate",
    "code": null,
    "source": "Senate",
@@ -570,7 +570,7 @@
   {
    "order": 28,
    "date": "2026-12-17",
-   "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate.",
+   "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate. (CR S6639)",
    "core": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate",
    "code": null,
    "source": "Senate",

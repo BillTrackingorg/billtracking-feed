@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "1353",
- "built_at": "2026-12-20T16:12:34+00:00",
+ "built_at": "2026-12-21T22:39:51+00:00",
  "source_count": 29,
  "holds_full_record": true,
  "entries": [
@@ -250,7 +250,7 @@
   {
    "order": 12,
    "date": "2026-12-16",
-   "text": "Considered under suspension of the rules.",
+   "text": "Considered under suspension of the rules. (consideration: CR H7500-7505)",
    "core": "Considered under suspension of the rules",
    "code": "H30000",
    "source": "House floor actions",
@@ -310,7 +310,7 @@
   {
    "order": 15,
    "date": "2026-12-16",
-   "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 333 - 88 (Roll no. 365).",
+   "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 333 - 88 (Roll no. 365). (text: CR H7500-7501)",
    "core": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 333 - 88",
    "code": "H37300",
    "source": "House floor actions",
@@ -370,7 +370,7 @@
   {
    "order": 18,
    "date": "2026-12-17",
-   "text": "Measure laid before Senate by unanimous consent.",
+   "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6635)",
    "core": "Measure laid before Senate by unanimous consent",
    "code": null,
    "source": "Senate",
@@ -390,7 +390,7 @@
   {
    "order": 19,
    "date": "2026-12-17",
-   "text": "Motion by Senator Thune to concur in the House amendment to S. 1353 made in Senate.",
+   "text": "Motion by Senator Thune to concur in the House amendment to S. 1353 made in Senate. (CR S6635)",
    "core": "Motion by Senator Thune to concur in the House amendment to S. 1353 made in Senate",
    "code": null,
    "source": "Senate",
@@ -410,7 +410,7 @@
   {
    "order": 20,
    "date": "2026-12-17",
-   "text": "Cloture motion on the motion to concur in the House amendment to S. 1353 presented in Senate.",
+   "text": "Cloture motion on the motion to concur in the House amendment to S. 1353 presented in Senate. (CR S6635)",
    "core": "Cloture motion on the motion to concur in the House amendment to S. 1353 presented in Senate",
    "code": null,
    "source": "Senate",
@@ -430,7 +430,7 @@
   {
    "order": 21,
    "date": "2026-12-17",
-   "text": "Motion by Senator Thune to concur in the House amendment to S. 1353 with an amendment (SA 7120) made in Senate.",
+   "text": "Motion by Senator Thune to concur in the House amendment to S. 1353 with an amendment (SA 7120) made in Senate. (CR S6635)",
    "core": "Motion by Senator Thune to concur in the House amendment to S. 1353 with an amendment (SA 7120) made in Senate",
    "code": null,
    "source": "Senate",
@@ -450,7 +450,7 @@
   {
    "order": 22,
    "date": "2026-12-17",
-   "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) made in Senate.",
+   "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) made in Senate. (CR S6635)",
    "core": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) made in Senate",
    "code": null,
    "source": "Senate",
