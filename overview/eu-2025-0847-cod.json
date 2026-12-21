@@ -1,0 +1,21 @@
+{
+ "committees": [
+  {
+   "code": "SEDE",
+   "name": "Security and Defence"
+  },
+  {
+   "code": "TRAN",
+   "name": "Transport and Tourism"
+  }
+ ],
+ "lead": "Michał Szczerba (EPP) and Roberts Zīle (ECR)",
+ "start": {
+  "kind": "proposed",
+  "on": "2025-11-19"
+ },
+ "status": {
+  "closed": false
+ },
+ "v": 1
+}

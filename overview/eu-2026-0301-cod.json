@@ -1,4 +1,11 @@
 {
+ "committees": [
+  {
+   "code": "LIBE",
+   "name": "Civil Liberties, Justice and Home Affairs"
+  }
+ ],
+ "lead": "Assita Kanko (ECR)",
  "start": {
   "kind": "proposed",
   "on": "2026-09-30"

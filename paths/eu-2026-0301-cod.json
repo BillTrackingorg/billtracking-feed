@@ -5,9 +5,9 @@
  "year": "2026",
  "number": "0301",
  "ptype": "COD",
- "built_at": "2026-12-13T17:48:20+00:00",
+ "built_at": "2026-12-21T17:00:03+00:00",
  "source": "oeil-key-events",
- "source_count": 1,
+ "source_count": 2,
  "holds_full_record": true,
  "overrides_applied": null,
  "texture_count": null,
@@ -31,6 +31,22 @@
    "linked_posts": [
     "2026-10-01T13:28"
    ]
+  },
+  {
+   "order": 1,
+   "date": "2026-12-14",
+   "text": "Committee referral announced in Parliament, 1st reading",
+   "doc": null,
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-a5f4e470bc8a2450",
+   "emoji": null
   }
  ]
 }
