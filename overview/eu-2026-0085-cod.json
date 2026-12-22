@@ -5,13 +5,16 @@
    "name": "Environment, Climate and Food Safety"
   }
  ],
+ "law": "Decision 2026/2645",
  "lead": "Pierfrancesco Maran (S&D)",
  "start": {
   "kind": "proposed",
   "on": "2026-04-01"
  },
  "status": {
-  "closed": false
+  "closed": true,
+  "how": "law",
+  "on": "2026-12-21"
  },
  "v": 1
 }
