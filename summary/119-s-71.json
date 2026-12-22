@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-22T19:11:50Z",
+  "summary": {
+    "ai": {
+      "fp": "a66b097b39db5dce1297a6ca211fd2a4c1a312aa78165148ebb3308961fdcdea",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would require that Amtrak passenger trains have a baby changing table in at least one restroom in each car. That table would have to be placed in at least one restroom in each car, including a restroom that meets the Americans with Disabilities Act of 1990 accessibility standards. The requirement would cover only passenger trains that Amtrak owns and runs, and only those that Amtrak seeks to buy after the bill becomes law."
+    },
+    "label": "Congressional Research Service, Introduced in Senate",
+    "text": "Baby Changing on Board Act\nThis bill requires Amtrak passenger rail trains to have a baby changing table in at least one restroom in each car, including in an Americans with Disabilities Act of 1990-compliant restroom. The bill applies to passenger rail trains that are (1) owned and operated by Amtrak, and (2) solicited for purchase after the bill's enactment for use by Amtrak.",
+    "version": "Introduced in Senate"
+  },
+  "v": 1
+}
