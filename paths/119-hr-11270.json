@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "11270",
- "built_at": "2026-12-20T16:12:49+00:00",
+ "built_at": "2026-12-22T03:57:16+00:00",
  "source_count": 32,
  "holds_full_record": true,
  "entries": [
@@ -450,7 +450,7 @@
   {
    "order": 22,
    "date": "2026-12-17",
-   "text": "Considered by Senate (Message from the House considered).",
+   "text": "Considered by Senate (Message from the House considered). (consideration: CR S6637)",
    "core": "Considered by Senate (Message from the House considered)",
    "code": null,
    "source": "Senate",
@@ -470,7 +470,7 @@
   {
    "order": 23,
    "date": "2026-12-17",
-   "text": "Cloture invoked in Senate by Yea-Nay Vote. 92 - 7. Record Vote Number: 315.",
+   "text": "Cloture invoked in Senate by Yea-Nay Vote. 92 - 7. Record Vote Number: 315. (CR S6641)",
    "core": "Cloture invoked in Senate by Yea-Nay Vote. 92 - 7",
    "code": null,
    "source": "Senate",
