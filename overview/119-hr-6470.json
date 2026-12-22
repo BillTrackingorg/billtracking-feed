@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsbu00",
+      "name": "Budget"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Blake Moore (R-UT)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-12-04"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

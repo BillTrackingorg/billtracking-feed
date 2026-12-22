@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "185",
- "built_at": "2026-12-20T20:05:29+00:00",
+ "built_at": "2026-12-22T11:34:47+00:00",
  "source_count": 57,
  "holds_full_record": true,
  "entries": [
@@ -450,7 +450,7 @@
   {
    "order": 22,
    "date": "2026-12-17",
-   "text": "DEBATE - Pursuant to a previous order of the House of December 16, 2026, the unfinished business is the further consideration of the veto message of the President on H.R. 185. The House proceeded with one hour of debate on the objections of the President to the contrary notwithstanding.",
+   "text": "DEBATE - Pursuant to a previous order of the House of December 16, 2026, the unfinished business is the further consideration of the veto message of the President on H.R. 185. The House proceeded with one hour of debate on the objections of the President to the contrary notwithstanding. (consideration: CR H8032-8040)",
    "core": "DEBATE - Pursuant to a previous order of the House of December 16, 2026, the unfinished business is the further consideration of the veto message of the President on H.R. 185. The House proceeded with one hour of debate on the objections of the President to the contrary notwithstanding",
    "code": "H8D000",
    "source": "House floor actions",

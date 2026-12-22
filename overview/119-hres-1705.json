@@ -1,0 +1,21 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsgo00",
+      "name": "Oversight and Government Reform"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Raja Krishnamoorthi (D-IL)",
+  "start": {
+    "kind": "submitted",
+    "on": "2026-12-16"
+  },
+  "status": {
+    "closed": true,
+    "how": "agreed",
+    "on": "2026-12-21"
+  },
+  "v": 1
+}

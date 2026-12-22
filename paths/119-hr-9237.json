@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "9237",
- "built_at": "2026-12-21T05:25:00+00:00",
- "source_count": 32,
+ "built_at": "2026-12-22T11:32:37+00:00",
+ "source_count": 34,
  "holds_full_record": true,
  "entries": [
   {
@@ -330,8 +330,8 @@
   {
    "order": 16,
    "date": "2026-11-11",
-   "text": "Passed/agreed to in House: On passage Passed by voice vote.",
-   "core": "Passed/agreed to in House: On passage Passed by voice vote",
+   "text": "Passed House: On passage Passed by voice vote.",
+   "core": "Passed House: On passage Passed by voice vote",
    "code": "8000",
    "source": "Library of Congress",
    "chamber": "House",
@@ -340,7 +340,7 @@
    "tally": null,
    "spine": true,
    "subordinate": null,
-   "key": "1-7f598a3129294347",
+   "key": "1-dc1be086307bd450",
    "stands_in": null,
    "qualified": null,
    "lead": true,
@@ -359,9 +359,9 @@
    "label": null,
    "tally": null,
    "spine": false,
-   "subordinate": true,
+   "subordinate": null,
    "key": "1-0ba02cb3a0ad4708",
-   "stands_in": 16,
+   "stands_in": null,
    "qualified": null,
    "lead": false,
    "emoji": null,
@@ -490,7 +490,7 @@
   {
    "order": 24,
    "date": "2026-12-16",
-   "text": "Mr. Bost moved that the House suspend the rules and agree to the Senate amendment.",
+   "text": "Mr. Bost moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H7438-7494, H7513-7514)",
    "core": "Mr. Bost moved that the House suspend the rules and agree to the Senate amendment",
    "code": "H40140",
    "source": "House floor actions",
@@ -550,7 +550,7 @@
   {
    "order": 27,
    "date": "2026-12-16",
-   "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378).",
+   "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378). (text: CR H7438-7490)",
    "core": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51",
    "code": "19500",
    "source": "Library of Congress",
@@ -570,7 +570,7 @@
   {
    "order": 28,
    "date": "2026-12-16",
-   "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378).",
+   "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378). (text: CR H7438-7490)",
    "core": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51",
    "code": "H41610",
    "source": "House floor actions",
@@ -605,6 +605,26 @@
    "qualified": null,
    "lead": false,
    "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 30,
+   "date": "2026-12-21",
+   "text": "Presented to President.",
+   "core": "Presented to President",
+   "code": "28000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "presented",
+   "label": "Presented to President",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-123be4b94c174e5c",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "📌",
    "vote": null
   }
  ]

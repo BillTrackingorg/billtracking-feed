@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "6084",
- "built_at": "2026-12-20T20:03:43+00:00",
- "source_count": 3,
+ "built_at": "2026-12-22T11:32:54+00:00",
+ "source_count": 5,
  "holds_full_record": true,
  "entries": [
   {
@@ -66,6 +66,46 @@
    "lead": true,
    "emoji": "✅🏛️",
    "vote": "(unanimous consent)"
+  },
+  {
+   "order": 3,
+   "date": "2026-12-21",
+   "text": "Received in the House.",
+   "core": "Received in the House",
+   "code": "H14000",
+   "source": "House floor actions",
+   "chamber": "House",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-08f9826283531b5c",
+   "stands_in": null,
+   "qualified": null,
+   "lead": false,
+   "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 4,
+   "date": "2026-12-21",
+   "text": "Held at the desk.",
+   "core": "Held at the desk",
+   "code": "H15000",
+   "source": "House floor actions",
+   "chamber": "House",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-8c97f28ef0b18408",
+   "stands_in": null,
+   "qualified": null,
+   "lead": false,
+   "emoji": null,
+   "vote": null
   }
  ]
 }
