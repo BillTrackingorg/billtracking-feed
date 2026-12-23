@@ -5,9 +5,9 @@
  "year": "2025",
  "number": "0531",
  "ptype": "COD",
- "built_at": "2026-12-19T14:16:47+00:00",
+ "built_at": "2026-12-23T22:02:50+00:00",
  "source": "oeil-key-events",
- "source_count": 13,
+ "source_count": 14,
  "holds_full_record": true,
  "overrides_applied": null,
  "texture_count": 17,
@@ -397,6 +397,22 @@
   },
   {
    "order": 22,
+   "date": "2026-06-16",
+   "text": "Interinstitutional negotiation to reach an agreement (trilogue)",
+   "doc": null,
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-798e38c737aa441a",
+   "emoji": null
+  },
+  {
+   "order": 23,
    "date": "2026-06-24",
    "text": "Deliberations in Coreper",
    "doc": null,
@@ -414,7 +430,7 @@
    "emoji": null
   },
   {
-   "order": 23,
+   "order": 24,
    "date": "2026-06-26",
    "text": "Endorsement of the provisional agreement by Coreper",
    "doc": null,
@@ -432,7 +448,7 @@
    "emoji": "🤝"
   },
   {
-   "order": 24,
+   "order": 25,
    "date": "2026-07-14",
    "text": "Approval in committee of the text agreed at 1st reading interinstitutional negotiations",
    "doc": "GEDA/A/(2026)004193 PE790.911",
@@ -448,7 +464,7 @@
    "emoji": "🤝"
   },
   {
-   "order": 25,
+   "order": 26,
    "date": "2026-10-22",
    "text": "Decision by Parliament, 1st reading",
    "doc": "T10-0362/2026",
@@ -464,7 +480,7 @@
    "emoji": "🗳️"
   },
   {
-   "order": 26,
+   "order": 27,
    "date": "2026-10-22",
    "text": "Results of vote in Parliament",
    "doc": null,
@@ -480,7 +496,7 @@
    "emoji": null
   },
   {
-   "order": 27,
+   "order": 28,
    "date": "2026-10-22",
    "text": "Debate in Parliament",
    "doc": null,
@@ -496,7 +512,7 @@
    "emoji": null
   },
   {
-   "order": 28,
+   "order": 29,
    "date": "2026-11-19",
    "text": "Act adopted by Council after Parliament's 1st reading",
    "doc": null,
@@ -512,7 +528,7 @@
    "emoji": "✅"
   },
   {
-   "order": 29,
+   "order": 30,
    "date": "2026-11-25",
    "text": "Final act signed",
    "doc": null,

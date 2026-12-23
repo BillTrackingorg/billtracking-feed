@@ -5,9 +5,9 @@
  "year": "2025",
  "number": "0349",
  "ptype": "COD",
- "built_at": "2026-12-20T06:24:14+00:00",
+ "built_at": "2026-12-23T22:03:10+00:00",
  "source": "oeil-key-events",
- "source_count": 13,
+ "source_count": 14,
  "holds_full_record": true,
  "overrides_applied": null,
  "texture_count": 6,
@@ -199,6 +199,22 @@
   },
   {
    "order": 11,
+   "date": "2026-06-29",
+   "text": "Interinstitutional negotiation to reach an agreement (trilogue)",
+   "doc": null,
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-b1bd592d7d6ad4e6",
+   "emoji": null
+  },
+  {
+   "order": 12,
    "date": "2026-06-30",
    "text": "Deliberations in Coreper",
    "doc": null,
@@ -216,7 +232,7 @@
    "emoji": null
   },
   {
-   "order": 12,
+   "order": 13,
    "date": "2026-07-15",
    "text": "Endorsement of the provisional agreement by Coreper",
    "doc": null,
@@ -234,7 +250,7 @@
    "emoji": "🤝"
   },
   {
-   "order": 13,
+   "order": 14,
    "date": "2026-09-10",
    "text": "Approval in committee of the text agreed at 1st reading interinstitutional negotiations",
    "doc": "PE791.046 GEDA/A/(2026)004659",
@@ -250,7 +266,7 @@
    "emoji": "🤝"
   },
   {
-   "order": 14,
+   "order": 15,
    "date": "2026-10-07",
    "text": "Decision by Parliament, 1st reading",
    "doc": "T10-0329/2026",
@@ -259,14 +275,14 @@
    "tally": "(658-2, 4 abstentions)",
    "method_note": null,
    "review_note": null,
-   "source_note": null,
+   "source_note": "Verified by one of two sources",
    "spine": true,
    "subordinate": null,
    "key": "1-ad1ceac50f00c2a9",
    "emoji": "🗳️"
   },
   {
-   "order": 15,
+   "order": 16,
    "date": "2026-10-07",
    "text": "Results of vote in Parliament",
    "doc": null,
@@ -282,7 +298,7 @@
    "emoji": null
   },
   {
-   "order": 16,
+   "order": 17,
    "date": "2026-10-26",
    "text": "Act adopted by Council after Parliament's 1st reading",
    "doc": null,
@@ -298,7 +314,7 @@
    "emoji": "✅"
   },
   {
-   "order": 17,
+   "order": 18,
    "date": "2026-11-25",
    "text": "Final act signed",
    "doc": null,
@@ -314,7 +330,7 @@
    "emoji": "✍️"
   },
   {
-   "order": 18,
+   "order": 19,
    "date": "2026-12-01",
    "text": "Final act published in Official Journal",
    "doc": null,
