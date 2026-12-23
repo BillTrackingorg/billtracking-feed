@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "8770",
- "built_at": "2026-12-22T11:32:38+00:00",
- "source_count": 28,
+ "built_at": "2026-12-23T15:02:35+00:00",
+ "source_count": 30,
  "holds_full_record": true,
  "entries": [
   {
@@ -410,7 +410,7 @@
   {
    "order": 20,
    "date": "2026-12-21",
-   "text": "Mr. Strong moved that the House suspend the rules and agree to the Senate amendment.",
+   "text": "Mr. Strong moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H8071-8072)",
    "core": "Mr. Strong moved that the House suspend the rules and agree to the Senate amendment",
    "code": "H40140",
    "source": "House floor actions",
@@ -450,7 +450,7 @@
   {
    "order": 22,
    "date": "2026-12-21",
-   "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+   "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H8071)",
    "core": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote",
    "code": "19500",
    "source": "Library of Congress",
@@ -470,7 +470,7 @@
   {
    "order": 23,
    "date": "2026-12-21",
-   "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+   "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H8071)",
    "core": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote",
    "code": "H41610",
    "source": "House floor actions",
@@ -505,6 +505,26 @@
    "qualified": null,
    "lead": false,
    "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 25,
+   "date": "2026-12-22",
+   "text": "Presented to President.",
+   "core": "Presented to President",
+   "code": "28000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "presented",
+   "label": "Presented to President",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-41f4964ebd6c68af",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "📌",
    "vote": null
   }
  ]

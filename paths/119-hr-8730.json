@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "8730",
- "built_at": "2026-12-22T11:34:57+00:00",
- "source_count": 25,
+ "built_at": "2026-12-23T15:02:16+00:00",
+ "source_count": 27,
  "holds_full_record": true,
  "entries": [
   {
@@ -390,7 +390,7 @@
   {
    "order": 19,
    "date": "2026-12-17",
-   "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendments Agreed to by the Yeas and Nays: (2/3 required): 405 - 7, 1 Present (Roll no. 380).",
+   "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendments Agreed to by the Yeas and Nays: (2/3 required): 405 - 7, 1 Present (Roll no. 380). (consideration: CR H8040-8041)",
    "core": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendments Agreed to by the Yeas and Nays: (2/3 required): 405 - 7, 1 Present",
    "code": "19500",
    "source": "Library of Congress",
@@ -445,6 +445,26 @@
    "qualified": null,
    "lead": false,
    "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 22,
+   "date": "2026-12-22",
+   "text": "Presented to President.",
+   "core": "Presented to President",
+   "code": "28000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "presented",
+   "label": "Presented to President",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-89a55e6acb907cde",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "📌",
    "vote": null
   }
  ]

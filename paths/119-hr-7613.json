@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "7613",
- "built_at": "2026-12-23T00:28:49+00:00",
- "source_count": 37,
+ "built_at": "2026-12-23T15:02:16+00:00",
+ "source_count": 39,
  "holds_full_record": true,
  "entries": [
   {
@@ -330,8 +330,8 @@
   {
    "order": 16,
    "date": "2026-04-14",
-   "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 396 - 10 (Roll no. 110). (text: CR H2856-2870)",
-   "core": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 396 - 10",
+   "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 396 - 10 (Roll no. 110). (text: CR H2856-2870)",
+   "core": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 396 - 10",
    "code": "8000",
    "source": "Library of Congress",
    "chamber": "House",
@@ -340,7 +340,7 @@
    "tally": "396 - 10",
    "spine": true,
    "subordinate": null,
-   "key": "1-51c14486bbda2929",
+   "key": "1-5a982bc17c1b4182",
    "stands_in": null,
    "qualified": null,
    "lead": true,
@@ -359,9 +359,9 @@
    "label": null,
    "tally": "396 - 10",
    "spine": false,
-   "subordinate": true,
+   "subordinate": null,
    "key": "1-fabf8b32a5408c7a",
-   "stands_in": 16,
+   "stands_in": null,
    "qualified": null,
    "lead": false,
    "emoji": null,
@@ -590,7 +590,7 @@
   {
    "order": 29,
    "date": "2026-12-16",
-   "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367).",
+   "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367). (text: CR H7308-7324)",
    "core": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9",
    "code": "19500",
    "source": "Library of Congress",
@@ -645,6 +645,26 @@
    "qualified": null,
    "lead": false,
    "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 32,
+   "date": "2026-12-22",
+   "text": "Presented to President.",
+   "core": "Presented to President",
+   "code": "28000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "presented",
+   "label": "Presented to President",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-659536768201febe",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "📌",
    "vote": null
   }
  ]
