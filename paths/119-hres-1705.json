@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hres",
  "billNumber": "1705",
- "built_at": "2026-12-22T11:32:49+00:00",
+ "built_at": "2026-12-23T20:42:21+00:00",
  "source_count": 9,
  "holds_full_record": true,
  "entries": [
@@ -70,7 +70,7 @@
   {
    "order": 3,
    "date": "2026-12-21",
-   "text": "Considered under suspension of the rules.",
+   "text": "Considered under suspension of the rules. (consideration: CR H8118-8119)",
    "core": "Considered under suspension of the rules",
    "code": "H30000",
    "source": "House floor actions",
@@ -110,7 +110,7 @@
   {
    "order": 5,
    "date": "2026-12-21",
-   "text": "Agreed to in House: On motion to suspend the rules and agree to the resolution, as amended Agreed to by voice vote.",
+   "text": "Agreed to in House: On motion to suspend the rules and agree to the resolution, as amended Agreed to by voice vote. (text: CR H8118)",
    "core": "Agreed to in House: On motion to suspend the rules and agree to the resolution, as amended Agreed to by voice vote",
    "code": "8000",
    "source": "Library of Congress",
@@ -130,7 +130,7 @@
   {
    "order": 6,
    "date": "2026-12-21",
-   "text": "On motion to suspend the rules and agree to the resolution, as amended Agreed to by voice vote.",
+   "text": "On motion to suspend the rules and agree to the resolution, as amended Agreed to by voice vote. (text: CR H8118)",
    "core": "On motion to suspend the rules and agree to the resolution, as amended Agreed to by voice vote",
    "code": "H37300",
    "source": "House floor actions",

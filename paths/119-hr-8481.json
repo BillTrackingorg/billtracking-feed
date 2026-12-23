@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "8481",
- "built_at": "2026-12-22T11:32:36+00:00",
- "source_count": 21,
+ "built_at": "2026-12-23T20:42:17+00:00",
+ "source_count": 22,
  "holds_full_record": true,
  "entries": [
   {
@@ -329,6 +329,26 @@
   },
   {
    "order": 16,
+   "date": "2026-12-21",
+   "text": "Message on Senate action sent to the House.",
+   "core": "Message on Senate action sent to the House",
+   "code": null,
+   "source": "Senate",
+   "chamber": "Senate",
+   "family": null,
+   "label": null,
+   "tally": null,
+   "spine": false,
+   "subordinate": null,
+   "key": "1-344f5de402a6d588",
+   "stands_in": null,
+   "qualified": null,
+   "lead": false,
+   "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 17,
    "date": "2026-12-21",
    "text": "Presented to President.",
    "core": "Presented to President",
