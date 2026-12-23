@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-23T00:26:18Z",
+  "summary": {
+    "ai": {
+      "fp": "07d39963f65bba0c972ae801d9cabacdc5907ee2d47fc9886717fb8dd2f01b25",
+      "model": "claude-haiku-5-5",
+      "text": "This law tells the Department of the Interior to lift all deed restrictions on about 3.62 acres at 2956 Park Avenue in Paducah, Kentucky, which is part of the Paducah Memorial Army Reserve Center. The restrictions include the easements, exceptions, reservations, terms, conditions, and promises written into a quitclaim deed signed on April 27, 2012, when Interior transferred the land to the City of Paducah.\n\nThe restrictions will only be lifted if three things happen. First, the city must transfer the land to the Oscar Cross Boys & Girls Club of Paducah. Second, if the club ever decides to sell the land, it must first offer the sale to Interior. Third, any new use or development on the land must be compatible with public use or recreation."
+    },
+    "label": "Congressional Research Service, Public Law",
+    "text": "This act directs the Department of the Interior to remove all deed restrictions from approximately 3.62 acres located at 2956 Park Avenue, on the Paducah Memorial Army Reserve Center in Paducah, Kentucky. The restrictions include easements, exceptions, reservations, terms, conditions, and covenants described in the quitclaim deed that was executed on April 27, 2012. The deed conveyed land from Interior to the City of Paducah, Kentucky.\nThe act conditions the removal of the restrictions upon (1) the city transferring the acres to the Oscar Cross Boys & Girls Club of Paducah, (2) the club offering the right of first refusal to Interior if it decides to sell the acres, and (3) any new use or development on the acres being compatible with public use or recreation purposes.",
+    "version": "Public Law"
+  },
+  "v": 1
+}

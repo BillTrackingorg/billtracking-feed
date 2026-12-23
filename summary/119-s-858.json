@@ -1,14 +1,14 @@
 {
-  "confirmed": "2026-12-16T18:55:37Z",
+  "confirmed": "2026-12-23T00:25:55Z",
   "summary": {
     "ai": {
-      "fp": "35697515d5da3a0beaee557870d37d84979ee7f2744bbf3bf5283b4048a49a9c",
+      "fp": "52a2616e053dd97a1e7e800fbdf2ec657dc711a2910481e532a10e75e1a00a47",
       "model": "claude-haiku-5-5",
-      "text": "This bill would require the authorized monument honoring Medal of Honor recipients to be placed within \"the Reserve,\" the central open area of the National Mall. The Reserve is the great cross-shaped axis that generally runs from the Capitol to the Lincoln Memorial and from the White House to the Jefferson Memorial."
+      "text": "This act requires the authorized monument honoring Medal of Honor recipients to be placed within the Reserve. The Reserve is the central open area of the National Mall, roughly the large cross shape formed by the main lines running from the Capitol to the Lincoln Memorial and from the White House to the Jefferson Memorial."
     },
-    "label": "Congressional Research Service, Introduced in Senate",
-    "text": "Hershel \"Woody\" Williams National Medal of Honor Monument Location Act\nThis bill requires the authorized monument honoring Medal of Honor recipients to be located within the Reserve (the great cross-axis of the National Mall, which generally extends from the Capitol to the Lincoln Memorial and from the White House to the Jefferson Memorial).",
-    "version": "Introduced in Senate"
+    "label": "Congressional Research Service, Public Law",
+    "text": "Hershel \"Woody\" Williams National Medal of Honor Monument Location Act\nThis act requires the authorized monument honoring Medal of Honor recipients to be located within the Reserve (the great cross-axis of the National Mall, which generally extends from the Capitol to the Lincoln Memorial and from the White House to the Jefferson Memorial).",
+    "version": "Public Law"
   },
   "v": 1
 }

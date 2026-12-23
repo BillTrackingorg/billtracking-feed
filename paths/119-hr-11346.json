@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "11346",
- "built_at": "2026-12-21T05:25:11+00:00",
+ "built_at": "2026-12-23T00:28:51+00:00",
  "source_count": 10,
  "holds_full_record": true,
  "entries": [
@@ -70,7 +70,7 @@
   {
    "order": 3,
    "date": "2026-12-16",
-   "text": "Considered under suspension of the rules.",
+   "text": "Considered under suspension of the rules. (consideration: CR H7398-7400; text: CR H7398)",
    "core": "Considered under suspension of the rules",
    "code": "H30000",
    "source": "House floor actions",
@@ -130,7 +130,7 @@
   {
    "order": 6,
    "date": "2026-12-16",
-   "text": "Considered as unfinished business.",
+   "text": "Considered as unfinished business. (consideration: CR H7511)",
    "core": "Considered as unfinished business",
    "code": "H30000",
    "source": "House floor actions",

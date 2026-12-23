@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "sjres",
  "billNumber": "222",
- "built_at": "2026-12-21T05:25:47+00:00",
+ "built_at": "2026-12-23T00:29:08+00:00",
  "source_count": 6,
  "holds_full_record": true,
  "entries": [
@@ -50,7 +50,7 @@
   {
    "order": 2,
    "date": "2026-12-16",
-   "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+   "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S6602-6603; text: CR S6603)",
    "core": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent",
    "code": null,
    "source": "Senate",

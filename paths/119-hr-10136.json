@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "10136",
- "built_at": "2026-12-21T05:24:49+00:00",
+ "built_at": "2026-12-23T00:28:42+00:00",
  "source_count": 23,
  "holds_full_record": true,
  "entries": [
@@ -370,7 +370,7 @@
   {
    "order": 18,
    "date": "2026-12-17",
-   "text": "Passed Senate without amendment by Unanimous Consent.",
+   "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6631-6632)",
    "core": "Passed Senate without amendment by Unanimous Consent",
    "code": null,
    "source": "Senate",

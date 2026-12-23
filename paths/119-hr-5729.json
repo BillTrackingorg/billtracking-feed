@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "5729",
- "built_at": "2026-12-21T05:24:59+00:00",
+ "built_at": "2026-12-23T00:28:46+00:00",
  "source_count": 26,
  "holds_full_record": true,
  "entries": [
@@ -430,7 +430,7 @@
   {
    "order": 21,
    "date": "2026-12-16",
-   "text": "Passed Senate without amendment by Voice Vote.",
+   "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
    "core": "Passed Senate without amendment by Voice Vote",
    "code": null,
    "source": "Senate",

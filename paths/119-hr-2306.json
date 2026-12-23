@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "2306",
- "built_at": "2026-12-21T05:24:53+00:00",
+ "built_at": "2026-12-23T00:28:44+00:00",
  "source_count": 32,
  "holds_full_record": true,
  "entries": [
@@ -490,7 +490,7 @@
   {
    "order": 24,
    "date": "2026-12-16",
-   "text": "Mr. Westerman moved that the House suspend the rules and agree to the Senate amendment.",
+   "text": "Mr. Westerman moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H7302-7304)",
    "core": "Mr. Westerman moved that the House suspend the rules and agree to the Senate amendment",
    "code": "H40140",
    "source": "House floor actions",
@@ -550,7 +550,7 @@
   {
    "order": 27,
    "date": "2026-12-16",
-   "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.",
+   "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H7302-7303)",
    "core": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote",
    "code": "H41610",
    "source": "House floor actions",
