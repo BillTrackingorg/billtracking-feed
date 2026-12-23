@@ -5,13 +5,16 @@
    "name": "Legal Affairs"
   }
  ],
+ "law": "Regulation 2026/2699",
  "lead": "Jana Toom (Renew)",
  "start": {
   "kind": "proposed",
   "on": "2023-05-31"
  },
  "status": {
-  "closed": false
+  "closed": true,
+  "how": "law",
+  "on": "2026-12-21"
  },
  "v": 1
 }
