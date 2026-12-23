@@ -5,9 +5,9 @@
  "year": "2025",
  "number": "0177",
  "ptype": "COD",
- "built_at": "2026-12-19T22:10:22+00:00",
+ "built_at": "2026-12-23T08:51:43+00:00",
  "source": "oeil-key-events",
- "source_count": 14,
+ "source_count": 18,
  "holds_full_record": true,
  "overrides_applied": null,
  "texture_count": 30,
@@ -451,6 +451,22 @@
   },
   {
    "order": 25,
+   "date": "2026-01-26",
+   "text": "Interinstitutional negotiation to reach an agreement (trilogue)",
+   "doc": null,
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-ac81f539228e8333",
+   "emoji": null
+  },
+  {
+   "order": 26,
    "date": "2026-02-06",
    "text": "Deliberations in Council working party",
    "doc": null,
@@ -468,7 +484,7 @@
    "emoji": null
   },
   {
-   "order": 26,
+   "order": 27,
    "date": "2026-03-09",
    "text": "Deliberations in Council working party",
    "doc": null,
@@ -486,7 +502,7 @@
    "emoji": null
   },
   {
-   "order": 27,
+   "order": 28,
    "date": "2026-03-16",
    "text": "Deliberations in Council working party",
    "doc": null,
@@ -504,7 +520,23 @@
    "emoji": null
   },
   {
-   "order": 28,
+   "order": 29,
+   "date": "2026-03-24",
+   "text": "Interinstitutional negotiation to reach an agreement (trilogue)",
+   "doc": null,
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-e82e2613f1992e1d",
+   "emoji": null
+  },
+  {
+   "order": 30,
    "date": "2026-04-14",
    "text": "Deliberations in Council working party",
    "doc": null,
@@ -522,7 +554,7 @@
    "emoji": null
   },
   {
-   "order": 29,
+   "order": 31,
    "date": "2026-05-13",
    "text": "Deliberations in Coreper",
    "doc": null,
@@ -540,7 +572,23 @@
    "emoji": null
   },
   {
-   "order": 30,
+   "order": 32,
+   "date": "2026-05-18",
+   "text": "Interinstitutional negotiation to reach an agreement (trilogue)",
+   "doc": null,
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-3a297e7f06d25ed7",
+   "emoji": null
+  },
+  {
+   "order": 33,
    "date": "2026-05-22",
    "text": "Deliberations in Coreper",
    "doc": null,
@@ -558,7 +606,7 @@
    "emoji": null
   },
   {
-   "order": 31,
+   "order": 34,
    "date": "2026-06-03",
    "text": "Deliberations in Coreper",
    "doc": null,
@@ -576,7 +624,7 @@
    "emoji": null
   },
   {
-   "order": 32,
+   "order": 35,
    "date": "2026-06-05",
    "text": "Deliberations in Coreper",
    "doc": null,
@@ -594,7 +642,23 @@
    "emoji": null
   },
   {
-   "order": 33,
+   "order": 36,
+   "date": "2026-06-10",
+   "text": "Interinstitutional negotiation to reach an agreement (trilogue)",
+   "doc": null,
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-85579b51663e8b0d",
+   "emoji": null
+  },
+  {
+   "order": 37,
    "date": "2026-06-10",
    "text": "Deliberations in Coreper",
    "doc": null,
@@ -612,7 +676,7 @@
    "emoji": null
   },
   {
-   "order": 34,
+   "order": 38,
    "date": "2026-06-12",
    "text": "Deliberations in Coreper",
    "doc": null,
@@ -630,7 +694,7 @@
    "emoji": null
   },
   {
-   "order": 35,
+   "order": 39,
    "date": "2026-06-17",
    "text": "Endorsement of the provisional agreement by Coreper",
    "doc": null,
@@ -648,7 +712,7 @@
    "emoji": "🤝"
   },
   {
-   "order": 36,
+   "order": 40,
    "date": "2026-06-24",
    "text": "Approval in committee of the text agreed at 1st reading interinstitutional negotiations",
    "doc": "PE790.115 GEDA/A/(2026)003930",
@@ -664,7 +728,7 @@
    "emoji": "🤝"
   },
   {
-   "order": 37,
+   "order": 41,
    "date": "2026-09-15",
    "text": "Debate in Parliament",
    "doc": null,
@@ -680,7 +744,7 @@
    "emoji": null
   },
   {
-   "order": 38,
+   "order": 42,
    "date": "2026-09-16",
    "text": "Decision by Parliament, 1st reading",
    "doc": "T10-0292/2026",
@@ -696,7 +760,7 @@
    "emoji": "🗳️"
   },
   {
-   "order": 39,
+   "order": 43,
    "date": "2026-09-16",
    "text": "Results of vote in Parliament",
    "doc": null,
@@ -712,7 +776,7 @@
    "emoji": null
   },
   {
-   "order": 40,
+   "order": 44,
    "date": "2026-09-30",
    "text": "Deliberations in Coreper",
    "doc": null,
@@ -730,7 +794,7 @@
    "emoji": null
   },
   {
-   "order": 41,
+   "order": 45,
    "date": "2026-10-09",
    "text": "Act adopted by Council after Parliament's 1st reading",
    "doc": null,
@@ -746,7 +810,7 @@
    "emoji": "✅"
   },
   {
-   "order": 42,
+   "order": 46,
    "date": "2026-10-21",
    "text": "Final act signed",
    "doc": null,
@@ -762,7 +826,7 @@
    "emoji": "✍️"
   },
   {
-   "order": 43,
+   "order": 47,
    "date": "2026-11-03",
    "text": "Final act published in Official Journal",
    "doc": null,
