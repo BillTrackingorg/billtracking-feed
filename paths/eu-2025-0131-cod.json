@@ -5,9 +5,9 @@
  "year": "2025",
  "number": "0131",
  "ptype": "COD",
- "built_at": "2026-12-22T06:49:44+00:00",
+ "built_at": "2026-12-23T01:30:50+00:00",
  "source": "oeil-key-events",
- "source_count": 14,
+ "source_count": 15,
  "holds_full_record": true,
  "overrides_applied": null,
  "texture_count": 25,
@@ -686,6 +686,22 @@
    "subordinate": null,
    "key": "1-0d6b1bf433da88d6",
    "emoji": "✍️"
+  },
+  {
+   "order": 39,
+   "date": "2026-12-22",
+   "text": "Final act published in Official Journal",
+   "doc": null,
+   "family": "oj_published",
+   "label": "Published in the Official Journal",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-6decf925aa0a430a",
+   "emoji": "📜"
   }
  ]
 }
