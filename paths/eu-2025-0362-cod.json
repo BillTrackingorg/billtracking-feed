@@ -5,9 +5,9 @@
  "year": "2025",
  "number": "0362",
  "ptype": "COD",
- "built_at": "2026-12-19T18:30:09+00:00",
+ "built_at": "2026-12-24T22:59:04+00:00",
  "source": "oeil-key-events",
- "source_count": 7,
+ "source_count": 8,
  "holds_full_record": true,
  "overrides_applied": null,
  "texture_count": 7,
@@ -250,6 +250,22 @@
    "subordinate": null,
    "key": "1-bb42c89089ccb018",
    "emoji": "🧭"
+  },
+  {
+   "order": 14,
+   "date": "2026-12-08",
+   "text": "Interinstitutional negotiation to reach an agreement (trilogue)",
+   "doc": null,
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-47c5ca761f31d96c",
+   "emoji": null
   }
  ]
 }
