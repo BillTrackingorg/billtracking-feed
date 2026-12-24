@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "3857",
- "built_at": "2026-12-24T12:47:16+00:00",
+ "built_at": "2026-12-24T22:08:34+00:00",
  "source_count": 26,
  "holds_full_record": true,
  "entries": [
@@ -420,7 +420,7 @@
    "tally": null,
    "spine": true,
    "subordinate": null,
-   "key": "1-718dde244e69339f",
+   "key": "1-5254a7d794af6967",
    "stands_in": null,
    "qualified": null,
    "lead": true,
