@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-16T18:58:31Z",
-  "summary": null,
+  "confirmed": "2026-12-24T01:22:03Z",
+  "summary": {
+    "ai": {
+      "fp": "b06f486ca7fa837cd1f75c66f426ad4341161c5743049b663404227ef54292d3",
+      "model": "claude-haiku-5-5",
+      "text": "This bill asks the Bureau of Reclamation to study whether a plan called the Western South Dakota Water Supply Project is practical. The plan would bring water from the Missouri River to the Western Dakota Regional Water System, supplying towns, rural areas, and businesses in western South Dakota."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "Western South Dakota Water Supply Project Feasibility Study Act\nThis bill directs the Bureau of Reclamation to study the feasibility of the Western South Dakota Water Supply Project, which proposes to supply municipal, rural, and industrial water from the Missouri River to the Western Dakota Regional Water System.",
+    "version": "Reported to Senate"
+  },
   "v": 1
 }

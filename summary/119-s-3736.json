@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-16T18:58:37Z",
-  "summary": null,
+  "confirmed": "2026-12-24T01:22:16Z",
+  "summary": {
+    "ai": {
+      "fp": "e7fd33c8b1cc972c4502c21d34683eaa91e3e526d83264e09385ef49148a4834",
+      "model": "claude-haiku-5-5",
+      "text": "This bill asks the Bureau of Reclamation to study whether it would be practical to build the Dakota Mainstem Water Supply Project. The project would bring water from the Missouri River to supply towns, rural areas, and industry in the Dakota Mainstem Regional Water System service area, which covers parts of South Dakota, Iowa, Nebraska, and Minnesota."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "Dakota Mainstem Water Supply Project Feasibility Study Act\nThis bill directs the Bureau of Reclamation to study the feasibility of constructing the Dakota Mainstem Water Supply Project, which proposes to supply municipal, rural, and industrial water from the Missouri River to the Dakota Mainstem Regional Water System service area in South Dakota, Iowa, Nebraska, and Minnesota.",
+    "version": "Reported to Senate"
+  },
   "v": 1
 }

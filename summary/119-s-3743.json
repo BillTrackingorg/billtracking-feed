@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-16T18:58:40Z",
-  "summary": null,
+  "confirmed": "2026-12-24T01:22:28Z",
+  "summary": {
+    "ai": {
+      "fp": "8f8df8d55b677e9a9ae58c2b13671dc136c3b4a97ac14e8fa9aa2b055c047801",
+      "model": "claude-haiku-5-5",
+      "text": "This bill tells the Bureau of Reclamation to study ways to deal with invasive species that spread downstream from Glen Canyon Dam, which sits on the Colorado River in Page, Arizona. The study would look at two possible options. One is a thermal curtain, which would control the temperature of the water released downstream. The other is a selective water withdrawal system, which would let the dam release cold water in a way that improves hydropower generation while also protecting the river from invasive species.\n\nIf the study finds an option that is both recommended and feasible, Reclamation may begin designing and building it, along with related work."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "This bill directs the Bureau of Reclamation to carry out a feasibility study that analyzes alternatives to address downstream invasive species at Glen Canyon Dam located on the Colorado River in Page, Arizona. The alternatives analyzed may include (1) a thermal curtain to control the temperature of the water released downstream, or (2) a selective water withdrawal system to optimize hydropower generation when releasing cold water from the dam while also protecting the Colorado River from invasive species. Reclamation may initiate the design, construction, and associated activities of the alternative that is recommended and feasible.",
+    "version": "Reported to Senate"
+  },
   "v": 1
 }

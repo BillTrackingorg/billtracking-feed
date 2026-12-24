@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-16T18:58:33Z",
-  "summary": null,
+  "confirmed": "2026-12-24T01:22:04Z",
+  "summary": {
+    "ai": {
+      "fp": "80365fd8a271312405a1b5d46f3d1b56db2301bc31d130346f8ecde907d10986",
+      "model": "claude-haiku-5-5",
+      "text": "This bill asks the Bureau of Reclamation to study whether it makes sense to build a project that would expand the Lewis and Clark Regional Water System. The system supplies water to towns, rural areas, and businesses, and the study would look at increasing how much water it can deliver and how far it reaches. The area covered is in Iowa, Minnesota, and South Dakota."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "Lewis and Clark Regional Water System Expansion Feasibility Study Act\nThis bill directs the Bureau of Reclamation to determine the feasibility of constructing a project to supply municipal, rural, and industrial water to expand the capacity and reach of the Lewis and Clark Regional Water System in Iowa, Minnesota, and South Dakota.",
+    "version": "Reported to Senate"
+  },
   "v": 1
 }
