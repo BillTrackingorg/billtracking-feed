@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-17T00:56:27Z",
-  "summary": null,
+  "confirmed": "2026-12-24T08:45:54Z",
+  "summary": {
+    "ai": {
+      "fp": "cccde66b44f66a2e13a2ce67789383061bc3f99a90fbd4d5b7d0e4cecdc8e596",
+      "model": "claude-haiku-5-5",
+      "text": "This bill asks the Department of the Interior to study whether the Bay Area Ridge Trail in California should become a national scenic trail.\n\nThe trail runs about 550 miles through the San Francisco Bay Area and links more than 75 parks and open spaces."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "Bay Area Ridge National Scenic Trail Feasibility Study Act\nThis bill directs the Department of the Interior to study the feasibility of designating the Bay Area Ridge Trail in California as a national scenic trail. The trail extends approximately 550 miles in the San Francisco Bay Area and connects over 75 parks and open spaces.",
+    "version": "Reported to Senate"
+  },
   "v": 1
 }
