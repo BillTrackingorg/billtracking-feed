@@ -201,6 +201,7 @@ jobs:
           SITE_MAP: |
             us us
             eu eu
+            ca ca
             2026-07.jsonl billtrackingorg.github.io
             overrides.jsonl billtrackingorg.github.io
         run: |
