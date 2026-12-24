@@ -1,0 +1,17 @@
+{
+ "committees": [
+  {
+   "code": "ECON",
+   "name": "Economic and Monetary Affairs"
+  }
+ ],
+ "lead": "Ralf Seekatz (EPP)",
+ "start": {
+  "kind": "proposed",
+  "on": "2025-06-17"
+ },
+ "status": {
+  "closed": false
+ },
+ "v": 1
+}
