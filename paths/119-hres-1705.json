@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hres",
  "billNumber": "1705",
- "built_at": "2026-12-23T20:42:21+00:00",
+ "built_at": "2026-12-24T16:38:31+00:00",
  "source_count": 9,
  "holds_full_record": true,
  "entries": [
@@ -155,16 +155,16 @@
    "code": "H38800",
    "source": "House floor actions",
    "chamber": "House",
-   "family": "res_adopted",
-   "label": "Agreed to",
+   "family": null,
+   "label": null,
    "tally": null,
    "spine": false,
-   "subordinate": true,
+   "subordinate": null,
    "key": "1-a49a1a599b834b0d",
-   "stands_in": 5,
+   "stands_in": null,
    "qualified": null,
-   "lead": true,
-   "emoji": "✅🏛️",
+   "lead": false,
+   "emoji": null,
    "vote": null
   }
  ]

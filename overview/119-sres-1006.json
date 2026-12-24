@@ -2,6 +2,10 @@
   "committees": [],
   "congress": 119,
   "lead": "Sen. John Hickenlooper (D-CO)",
+  "start": {
+    "kind": "submitted",
+    "on": "2026-12-18"
+  },
   "status": {
     "closed": true,
     "how": "agreed",
