@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "2001",
- "built_at": "2026-12-23T16:35:03+00:00",
- "source_count": 26,
+ "built_at": "2026-12-24T16:29:40+00:00",
+ "source_count": 28,
  "holds_full_record": true,
  "entries": [
   {
@@ -190,8 +190,8 @@
   {
    "order": 9,
    "date": "2026-07-20",
-   "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4645)",
-   "core": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote",
+   "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4645)",
+   "core": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote",
    "code": "8000",
    "source": "Library of Congress",
    "chamber": "House",
@@ -200,7 +200,7 @@
    "tally": null,
    "spine": true,
    "subordinate": null,
-   "key": "1-2393bdeaf292c2e4",
+   "key": "1-dce5fd6aff46d20c",
    "stands_in": null,
    "qualified": null,
    "lead": true,
@@ -465,6 +465,26 @@
    "qualified": null,
    "lead": false,
    "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 23,
+   "date": "2026-12-23",
+   "text": "Presented to President.",
+   "core": "Presented to President",
+   "code": "28000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "presented",
+   "label": "Presented to President",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-540bcd849f30e11b",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "📌",
    "vote": null
   }
  ]

@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "282",
- "built_at": "2026-12-23T15:03:02+00:00",
- "source_count": 28,
+ "built_at": "2026-12-24T16:30:08+00:00",
+ "source_count": 30,
  "holds_full_record": true,
  "entries": [
   {
@@ -439,9 +439,9 @@
    "label": null,
    "tally": null,
    "spine": false,
-   "subordinate": null,
+   "subordinate": true,
    "key": "1-8e4f1796f54eb82f",
-   "stands_in": null,
+   "stands_in": 20,
    "qualified": null,
    "lead": false,
    "emoji": null,
@@ -546,6 +546,26 @@
    "lead": true,
    "emoji": "✅🏛️",
    "vote": "(unanimous consent)"
+  },
+  {
+   "order": 27,
+   "date": "2026-12-22",
+   "text": "Presented to President.",
+   "core": "Presented to President",
+   "code": "28000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "presented",
+   "label": "Presented to President",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-499fbdb8a06105d4",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "📌",
+   "vote": null
   }
  ]
 }

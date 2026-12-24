@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "1514",
- "built_at": "2026-12-23T20:42:17+00:00",
- "source_count": 18,
+ "built_at": "2026-12-24T16:29:37+00:00",
+ "source_count": 20,
  "holds_full_record": true,
  "entries": [
   {
@@ -319,9 +319,9 @@
    "label": null,
    "tally": null,
    "spine": false,
-   "subordinate": null,
+   "subordinate": true,
    "key": "1-6f30a89d6e5b9fc6",
-   "stands_in": null,
+   "stands_in": 14,
    "qualified": null,
    "lead": false,
    "emoji": null,
@@ -345,6 +345,26 @@
    "qualified": null,
    "lead": false,
    "emoji": null,
+   "vote": null
+  },
+  {
+   "order": 17,
+   "date": "2026-12-22",
+   "text": "Presented to President.",
+   "core": "Presented to President",
+   "code": "28000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "presented",
+   "label": "Presented to President",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-c2f4e691c739b114",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "📌",
    "vote": null
   }
  ]

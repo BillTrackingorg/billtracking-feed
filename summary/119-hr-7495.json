@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-24T16:28:49Z",
+  "summary": {
+    "ai": {
+      "fp": "9c5bfd2a027f2a59444fd94a04bd9f62685bbbec086e7a7f8c1d402b06c47ee0",
+      "model": "claude-haiku-5-5",
+      "text": "This bill lets the Department of the Interior approve two memorials honoring Wisconsin infantry soldiers who fought in the Civil War battles of Antietam and Second Bull Run in 1862. One memorial could be set up inside Antietam National Battlefield in Maryland, honoring officers and enlisted men of the Second, Third, Fifth, Sixth, and Seventh Wisconsin Infantry Regiments who fought at Antietam. The other could be set up inside Manassas National Battlefield Park in Virginia, honoring officers and enlisted men of the Second, Sixth, and Seventh Wisconsin Infantry Regiments who fought at Second Bull Run. The bill also states that no federal funds may be used to pay any cost of establishing either memorial."
+    },
+    "label": "Congressional Research Service, Passed House",
+    "text": "This bill directs the Department of the Interior to authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run in 1862 during the Civil War.\nSpecifically, Interior may establish\na memorial within the boundaries of Antietam National Battlefield in Maryland to honor the officers and enlisted men of the Second, Third, Fifth, Sixth, and Seventh Wisconsin Infantry Regiments who fought in the Battle of Antietam; and\na memorial within the boundaries of Manassas National Battlefield Park in Virginia to honor the officers and enlisted men of the Second, Sixth, and Seventh Wisconsin Infantry Regiments who fought in the Second Battle of Bull Run.\nThe bill prohibits federal funds from being used to pay any expense to establish the memorials.",
+    "version": "Passed House"
+  },
+  "v": 1
+}

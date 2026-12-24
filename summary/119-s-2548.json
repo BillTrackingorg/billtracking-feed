@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-21T05:22:46Z",
-  "summary": null,
+  "confirmed": "2026-12-24T16:26:16Z",
+  "summary": {
+    "ai": {
+      "fp": "e3432abdf9a6ead9a2653df77626ee94d036877ea244df2d2f4cb69097a6f6ad",
+      "model": "claude-haiku-5-5",
+      "text": "This bill sets aside land in the Shawnee National Forest in Illinois for protection. It creates one wilderness area, the Camp Hutchins Wilderness, covering about 750 acres. It also creates three special management areas: the Camp Hutchins Special Management Area of about 2,953 acres, the Ripple Hollow Special Management Area of about 3,445 acres, and the Burke Branch Special Management Area of about 6,310 acres.\n\nThe Forest Service must manage the special management areas to conserve, protect, and improve the land. It must also write a management plan that guides how these areas are protected and cared for over the long term.\n\nThe bill also bars new mineral leasing, sales of mineral materials, and geothermal leasing on the wilderness area and the special management areas."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "Shawnee National Forest Conservation Act of 2025\nThis bill establishes a wilderness area and several special management areas within the Shawnee National Forest in Illinois.\nSpecifically, the bill designates approximately 750 acres in the forest as the Camp Hutchins Wilderness.\nThe bill also designates approximately (1) 2,953 acres as the Camp Hutchins Special Management Area, (2) 3,445 acres as the Ripple Hollow Special Management Area, and (3) 6,310 acres as the Burke Branch Special Management Area. The bill directs the Forest Service to (1) manage the special management areas to conserve, protect, and enhance the land; and (2) develop a management plan for the long-term protection and management of those areas.\nThe bill prohibits the wilderness area and the special management areas from being available for new mineral leasing, sale of mineral materials, and geothermal leasing.",
+    "version": "Reported to Senate"
+  },
   "v": 1
 }

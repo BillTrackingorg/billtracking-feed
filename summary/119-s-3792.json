@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-21T05:24:01Z",
-  "summary": null,
+  "confirmed": "2026-12-24T16:26:41Z",
+  "summary": {
+    "ai": {
+      "fp": "6a36be488f246f8a18037a9d7b59646f0a6faea29372932039ca74a508e5842e",
+      "model": "claude-haiku-5-5",
+      "text": "The Water Project Navigators Act asks the Bureau of Reclamation to set up a program that helps build and carry out water projects that serve several purposes at once. These projects are meant for certain western states, U.S. territories, Alaska, Hawaii, and Puerto Rico. To qualify, a project must make a community or region better able to handle climate-related changes affecting its water supply, and it must also benefit ecosystems and watersheds.\n\nUnder the program, Reclamation may give grants or cooperative agreements to states, local governments, Indian tribes, nonprofit conservation groups, and certain other organizations. The money can be used to create or keep going \"project navigator\" jobs. These navigators help plan, develop, and carry out the water projects.\n\nWhen choosing which applications to fund, Reclamation must give priority to those that would serve certain communities with limited resources, such as rural communities.\n\nReclamation may not fund any activity that is only meant to satisfy environmental mitigation or compliance requirements that already exist under federal or state law."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "Water Project Navigators Act\nThis bill directs the Bureau of Reclamation to establish a program that supports the development and implementation of multi-benefit water projects within certain western states, territories, Alaska, Hawaii, and Puerto Rico. The projects must (1) enhance the resilience of a community or region to climate-related impacts on water supplies, and (2) provide benefits to ecosystems and watersheds.\nIn carrying out the program, Reclamation may award grants or cooperative agreements to states, local governments, Indian tribes, nonprofit conservation organizations, and certain other entities to support the creation or continuation of project navigator positions. Project navigators must assist in planning, developing, and implementing multi-benefit water projects. In awarding grants or cooperative agreements under the program, Reclamation must prioritize applications that propose to serve certain communities with limited resources, such as rural communities.\nReclamation may not award a grant or cooperative agreement under the program that would fund activities to meet existing environmental mitigation or compliance obligations under federal or state law.",
+    "version": "Reported to Senate"
+  },
   "v": 1
 }

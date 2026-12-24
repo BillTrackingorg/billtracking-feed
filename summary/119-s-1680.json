@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-21T05:22:15Z",
-  "summary": null,
+  "confirmed": "2026-12-24T16:26:05Z",
+  "summary": {
+    "ai": {
+      "fp": "0a3f9f13622f248076898cdda57b8e3d19fb939c9295b8bacc25d63807b3f1c8",
+      "model": "claude-haiku-5-5",
+      "text": "This bill adds about 1,000 acres of land in the George Washington and Jefferson National Forest to the Rough Mountain Wilderness. It also sets aside about 4,600 acres in the same forest as a potential wilderness area, which will later be folded into the Rich Hole Wilderness. All of this land is in Bath County, Virginia.\n\nUntil the potential wilderness area becomes part of the Rich Hole Wilderness, the Forest Service may use motorized equipment and mechanized transport there. The purpose is to improve the natural ecosystem by carrying out work that improves water quality and helps fish and other aquatic life move through streams.\n\nWhen doing this water quality and aquatic passage work, the Forest Service must use the minimum tool or management practice that causes the least harm to the area's wilderness character and resources."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "Virginia Wilderness Additions Act of 2025\nThis bill adds approximately 1,000 acres in the George Washington and Jefferson National Forest to the Rough Mountain Wilderness and designates approximately 4,600 acres in the forest as a potential wilderness area for incorporation into the Rich Hole Wilderness. The added acres and the designated acres are located in Bath County, Virginia.\nThe Forest Service may use motorized equipment and mechanized transport in the potential wilderness area until it is incorporated into the Rich Hole Wilderness in order to enhance natural ecosystems by implementing certain activities to improve water quality and aquatic passage. In carrying out such water quality and aquatic passage improvement activities, the Forest Service must use the minimum tool or administrative practice that has the least amount of adverse impact on wilderness character and resources.",
+    "version": "Reported to Senate"
+  },
   "v": 1
 }

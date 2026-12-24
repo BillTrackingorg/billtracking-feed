@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-24T16:29:00Z",
+  "summary": {
+    "ai": {
+      "fp": "4d72e71118259d1350c760616ad21ab090d117a525fac446458d4028cad13e5f",
+      "model": "claude-haiku-5-5",
+      "text": "This bill lets the Bureau of Land Management lease mineral deposits on federal land inside the city of Carlsbad, New Mexico, but only if the city gives its written consent. Any lease issued under this law must include a condition that bars drilling or other mining activity on the surface of the land.\n\nBefore a company that holds one of these leases can begin any work, it must first put certain financial guarantees in place."
+    },
+    "label": "Congressional Research Service, Passed House",
+    "text": "This bill authorizes the Bureau of Land Management (BLM) to lease deposits of minerals located on federal land within the city of Carlsbad, New Mexico, if the city provides written consent. When issuing a lease, the BLM must include a no surface occupancy stipulation in it. A lessee or operator of such lease must provide certain financial assurances before commencing operations under the lease.",
+    "version": "Passed House"
+  },
+  "v": 1
+}
