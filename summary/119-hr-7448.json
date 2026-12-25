@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-25T22:48:47Z",
+  "summary": {
+    "ai": {
+      "fp": "25e27ce43f397264d613b371a144d65303a9bd1e8f1ae9e6cf79328b6bacd211",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would require the Department of Homeland Security to send Congress a plan for modernizing the National Terrorism Advisory System, which is the system that shares information about terrorist threats with the American public through advisories.\n\nThe bill also directs the Government Accountability Office, a government watchdog agency, to report on how the plan is carried out."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Modernizing and Improving the National Terrorism Advisory System Act of 2026\nThis bill requires the Department of Homeland Security to submit to Congress a strategy to modernize the National Terrorism Advisory System (NTAS). The NTAS communicates information about terrorist threats by providing advisories to the American public.\nThe bill also directs the Government Accountability Office to report on implementation of the strategy.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

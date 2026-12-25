@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-25T22:48:44Z",
+  "summary": {
+    "ai": {
+      "fp": "d588c236322b1088f0f2737859389a5d4f3a7b6799c9464cbb8b4afeacd6adb4",
+      "model": "claude-haiku-5-5",
+      "text": "The Increasing Baseline Updates Act would require the Congressional Budget Office (CBO) to give Congress at least two updates to its yearly baseline, which is a projection of federal spending and tax revenue for the year under current law. The congressional budget committee chairs can direct CBO to do something different. At least one of these updates would have to include the economic data CBO used to make the update.\n\nRight now, CBO must publish its baseline by February 15 each year, but no law sets a required schedule for updates. CBO usually provides an update along with its review of the President's annual budget request, and in some years it has also released updates during the summer, depending on when the President's request arrives.\n\nThe bill would also require the President to send Congress technical budget data by February 1 each year, as long as that is practical. At present, federal agencies supply this data to Congress as part of the President's budget request."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Increasing Baseline Updates Act\nThis bill requires the Congressional Budget Office (CBO) to submit to Congress at least two updates to its annual baseline unless CBO is otherwise directed by the chairs of the congressional budget committees. At least one of the updates must include the economic data used by CBO to calculate the update.\n(A baseline is a projection of federal spending and receipts during a fiscal year under current law. Under current law, CBO is required to publish the baseline by February 15 of each year. While there is no statutory requirement for specific updates, CBO generally provides an update with its analysis of the President's annual budget request. It has also provided some updates during the summer, depending on the timing of the President's budget request.)\nThe bill also requires the President to submit technical budget data to Congress on or before February 1 of each year to the extent this is practicable. Currently, federal agencies provide the data to Congress as part of the President's budget request.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

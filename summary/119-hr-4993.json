@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-25T22:48:59Z",
+  "summary": {
+    "ai": {
+      "fp": "58b0230de3f2ff4518b56fc9be3447277834adaacc720bc326f71fc25bef1143",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would make Medicare cover certain home infusion drugs, which are medicines delivered into the body through a vein or other route. Coverage would apply to external infusion pumps and the drugs that go with them, but only when three conditions are met. First, the prescription must require that a health care professional give the drug or oversee its giving. Second, a qualified home infusion therapy supplier must give the drug, or oversee it being given, at the beneficiary's home. Third, the prescription must call for the drug to be infused at least 12 times a year using an external infusion pump."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Joe Fiandra Access to Home Infusion Act of 2025\nThis bill provides for Medicare coverage of certain home infusion drugs that are administered by health care professionals at a beneficiary’s home.\nSpecifically, the bill provides for coverage of external infusion pumps and associated home infusion drugs for which (1) the prescription requires that the drug be administered by or under the supervision of a health care professional, (2) a qualified home infusion therapy supplier administers or supervises the administration of the drug at the beneficiary's home, and (3) the prescription requires that the drug be infused at least 12 times per year in a manner that requires the use of an external infusion pump.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

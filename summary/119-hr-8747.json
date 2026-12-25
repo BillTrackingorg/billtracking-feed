@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-25T22:48:50Z",
+  "summary": {
+    "ai": {
+      "fp": "eb8cbb1ee6f1d5e1c4b6c49a398509564dad42699ce274d4c6bdf0c1308835b3",
+      "model": "claude-haiku-5-5",
+      "text": "The K-12 AI Literacy and Readiness Act of 2026 would let states and local school districts use Student Support and Academic Enrichment Grants to pay for programs and activities that teach artificial intelligence (AI). For example, districts could use the money to help teachers, school librarians, administrators, and others learn how to use AI safely, effectively, and responsibly, and to teach students how to use it too. This support could include professional development."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "K-12 AI Literacy and Readiness Act of 2026\nThis bill authorizes states and local educational agencies (LEAs) to use Student Support and Academic Enrichment Grants for programs and activities that support instruction on the use of artificial intelligence (AI). For example, LEAs may use these grants to provide teachers, school librarians, administrators, and others with the knowledge and skills to use (and teach the use of) AI safely, effectively, and responsibly, including through professional development.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

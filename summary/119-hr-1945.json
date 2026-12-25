@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-25T22:49:33Z",
+  "summary": {
+    "ai": {
+      "fp": "ff26cc612ec200989edaabe22109020edfc954445dafc45cf7538968d5697282",
+      "model": "claude-haiku-5-5",
+      "text": "This act names the America's National Churchill Museum, including the Winston Churchill Memorial at Westminster College in Fulton, Missouri, as the America's National Churchill Museum National Historic Landmark. The college is the place where former British Prime Minister Winston Churchill gave his 1946 speech \"The Sinews of Peace,\" also widely known as the Iron Curtain Speech.\n\nThe act allows the Department of the Interior to enter into cooperative agreements with public and private groups. These agreements aim to protect the historic resources at the landmark and to provide educational and interpretive facilities for the public. Interior may also give technical and financial help to its partner groups.\n\nThe act further directs Interior to carry out a special resource study. This study will judge how nationally significant the landmark is and decide whether it would be suitable and feasible to make it a unit of the National Park System. The study must look at other options besides that designation for preserving, protecting, and explaining the landmark. It must also include cost estimates for the options it identifies."
+    },
+    "label": "Congressional Research Service, Public Law",
+    "text": "America's National Churchill Museum National Historic Landmark Act\nThis act designates the America’s National Churchill Museum, including the Winston Churchill Memorial, located at Westminster College in Fulton, Missouri, as the America’s National Churchill Museum National Historic Landmark. (Former British Prime Minister Winston Churchill gave a speech titled The Sinews of Peace, also widely known as the Iron Curtain Speech, at the college in 1946.)\nThe act permits the Department of the Interior to enter into cooperative agreements with public and private entities for the purposes of protecting historic resources at the landmark and providing educational and interpretive facilities for the public. Interior may provide technical and financial assistance to partner entities.\nThe act also directs Interior to conduct a special resource study to evaluate the national significance of the landmark and to determine the suitability and feasibility of designating it as a unit of the National Park System. The study must consider alternatives to that designation for the preservation, protection, and interpretation of the landmark. The study must also include cost estimates associated with identified alternatives.",
+    "version": "Public Law"
+  },
+  "v": 1
+}

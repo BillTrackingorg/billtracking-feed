@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-25T22:48:57Z",
+  "summary": {
+    "ai": {
+      "fp": "86c6718916e2611aa654c890fb47418edf619811f52a0e53bfbf953b23f395cd",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would make permanent a Medicare benefit that lets pharmacists provide certain testing and treatment services. The services cover COVID-19, influenza, respiratory syncytial virus (RSV), and strep throat. They would also cover other public health needs tied to a declared public health emergency. Similar powers were granted temporarily during the COVID-19 emergency, and this bill would keep them in place on a lasting basis. Pharmacists would have to provide these services in line with the rules their state sets for what pharmacists are allowed to do."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Ensuring Community Access to Pharmacist Services Act\nThis bill provides for permanent coverage under Medicare of certain pharmacist services.\nSpecifically, the bill provides for permanent coverage of testing and treatment services provided by pharmacists relating to (1) COVID-19, influenza, respiratory syncytial virus (RSV), and streptococcal pharyngitis (strep throat); and (2) other public health needs in relation to a declared public health emergency. (Similar authorities were temporarily granted during the COVID-19 public health emergency.) Such services must be provided in accordance with the applicable state laws governing pharmacists' scope of practice.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}
