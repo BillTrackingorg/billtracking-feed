@@ -5,9 +5,9 @@
  "year": "2026",
  "number": "0211",
  "ptype": "COD",
- "built_at": "2026-12-20T17:48:07+00:00",
+ "built_at": "2026-12-25T23:06:15+00:00",
  "source": "oeil-key-events",
- "source_count": 10,
+ "source_count": 11,
  "holds_full_record": true,
  "overrides_applied": null,
  "texture_count": 6,
@@ -107,7 +107,7 @@
    "tally": null,
    "method_note": null,
    "review_note": null,
-   "source_note": null,
+   "source_note": "Verified by one of two sources",
    "spine": true,
    "subordinate": null,
    "key": "1-d1eff96976556050",
@@ -231,6 +231,22 @@
   },
   {
    "order": 13,
+   "date": "2026-11-12",
+   "text": "Interinstitutional negotiation to reach an agreement (trilogue)",
+   "doc": null,
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-ac01ec5690b8098f",
+   "emoji": null
+  },
+  {
+   "order": 14,
    "date": "2026-11-13",
    "text": "Deliberations in Coreper",
    "doc": null,
@@ -248,7 +264,7 @@
    "emoji": null
   },
   {
-   "order": 14,
+   "order": 15,
    "date": "2026-11-18",
    "text": "Endorsement of the provisional agreement by Coreper",
    "doc": null,
@@ -266,7 +282,7 @@
    "emoji": "🤝"
   },
   {
-   "order": 15,
+   "order": 16,
    "date": "2026-12-07",
    "text": "Approval in committee of the text agreed at 1st reading interinstitutional negotiations",
    "doc": "PE798.526 GEDA/A/(2026)006868",
