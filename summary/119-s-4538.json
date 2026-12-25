@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-18T05:07:59Z",
-  "summary": null,
+  "confirmed": "2026-12-25T02:29:07Z",
+  "summary": {
+    "ai": {
+      "fp": "af92e810b037a9758f067fa3353df731d1fcfb0cd8273f8e81fdff95d639035f",
+      "model": "claude-haiku-5-5",
+      "text": "This bill asks the Department of the Interior to study whether Washington's Trail—1753 should be made a national historic trail. The trail runs through Pennsylvania, Maryland, West Virginia, and Virginia. It stretches about 500 miles, from Williamsburg, Virginia, to Waterford, Pennsylvania. It follows the route George Washington traveled in 1753 and 1754 on a diplomatic mission to meet with French representatives."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "Washington's Trail—1753 National Historic Trail Feasibility Study Act of 2026\nThis bill requires the Department of the Interior to study the feasibility of designating Washington's Trail—1753, in Pennsylvania, Maryland, West Virginia, and Virginia, as a national historic trail. The trail extends approximately 500 miles from Williamsburg, Virginia, to Waterford, Pennsylvania, and follows the route that George Washington took on a diplomatic mission to meet with French representatives in 1753-1754.",
+    "version": "Reported to Senate"
+  },
   "v": 1
 }

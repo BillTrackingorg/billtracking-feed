@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-18T05:07:09Z",
-  "summary": null,
+  "confirmed": "2026-12-25T02:28:13Z",
+  "summary": {
+    "ai": {
+      "fp": "2e24683ff6d6eaeacbcd93e70630da608f4619f5d5c28a031f67bd89357921a2",
+      "model": "claude-haiku-5-5",
+      "text": "This bill requires the Forest Service to transfer about 8.97 acres of land in the Black Hills National Forest to Pennington County, South Dakota, including any improvements already on the land.\n\nThe county has to use the land for public purposes, such as a public works facility.\n\nThe county does not have to pay for the land. The Forest Service must transfer it at no cost."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "Pennington County Land Conveyance Act\nThis bill directs the Forest Service to convey approximately 8.97 acres of land within the Black Hills National Forest to Pennington County, South Dakota, along with any improvements made to the land.\nThe county must use the land for public purposes, including a public works facility.\nThe Forest Service must convey the land to the county without consideration (such as payment).",
+    "version": "Reported to Senate"
+  },
   "v": 1
 }

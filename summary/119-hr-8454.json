@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-25T02:30:05Z",
+  "summary": {
+    "ai": {
+      "fp": "a8eea0864a1a04afa88b12610fd7ab690a5b1582f35490ecff441d96fadfc382",
+      "model": "claude-haiku-5-5",
+      "text": "This law swaps the management responsibility for certain pieces of federal land between Yosemite National Park and Stanislaus National Forest, both in California.\n\nRight now, some of the land managed by the National Park Service has cattle grazing on it. Grazing on federal land usually takes place on land run by the Bureau of Land Management or the Forest Service instead. Under this transfer, the land where cattle graze would be handed to the Forest Service, whose management plan allows for multiple uses, including grazing."
+    },
+    "label": "Congressional Research Service, Public Law",
+    "text": "This act exchanges administrative jurisdiction over specified parcels of federal land between Yosemite National Park and Stanislaus National Forest in California.\nBy way of background, cattle are grazing on the land currently managed by the National Park Service. However, grazing on federal lands primarily occurs on lands managed by the Bureau of Land Management or the Forest Service. The transfer would allow the land with cattle grazing to be managed by the Forest Service, which has a multiple-use management plan that is consistent with grazing.",
+    "version": "Public Law"
+  },
+  "v": 1
+}

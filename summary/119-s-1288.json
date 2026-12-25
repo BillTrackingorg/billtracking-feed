@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-18T05:07:50Z",
-  "summary": null,
+  "confirmed": "2026-12-25T02:29:05Z",
+  "summary": {
+    "ai": {
+      "fp": "0d9635a5d858d5d100ec65b48d486045431ae02ba03964e715045ef0602522f2",
+      "model": "claude-haiku-5-5",
+      "text": "This bill names the Finger Lakes region of New York a National Heritage Area, which makes it part of a national system of places where natural, cultural, and historic features combine to form a landscape of national importance. The National Park Service oversees these areas. The region covers fourteen counties: Cayuga, Chemung, Cortland, Livingston, Monroe, Onondaga, Ontario, Schuyler, Seneca, Steuben, Tioga, Tompkins, Wayne, and Yates.\n\nThe bill also names the Finger Lakes Tourism Alliance as the local group that will coordinate work in the area. That group must send the National Park Service a proposed management plan for the area."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "Finger Lakes National Heritage Area Act\nThis bill designates the Finger Lakes National Heritage Area in New York as a component of the National Heritage Area System. The area consists of Cayuga, Chemung, Cortland, Livingston, Monroe, Onondaga, Ontario, Schuyler, Seneca, Steuben, Tioga, Tompkins, Wayne, and Yates Counties. (The National Park Service administers National Heritage Areas, which Congress designates as places where natural, cultural, and historic resources come together to form a nationally important landscape.)\nThe Finger Lakes Tourism Alliance is designated as the local coordinating entity for the area and must submit to the National Park Service a proposed management plan for the area.",
+    "version": "Reported to Senate"
+  },
   "v": 1
 }

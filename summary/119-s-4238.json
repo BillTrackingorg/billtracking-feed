@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-18T05:07:55Z",
-  "summary": null,
+  "confirmed": "2026-12-25T02:29:06Z",
+  "summary": {
+    "ai": {
+      "fp": "8c26147b7eafa4ccad9fabe93c3a0a90d3886741862f9e3c5a4fd4633c1a446a",
+      "model": "claude-haiku-5-5",
+      "text": "This bill makes the Endless Mountains National Heritage Area part of the country's National Heritage Area System. The new heritage area will cover four counties in Pennsylvania: Bradford, Sullivan, Susquehanna, and Wyoming."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "Endless Mountains National Heritage Area Act\nThis bill designates the Endless Mountains National Heritage Area as a component of the National Heritage Area System. The new heritage area must consist of Bradford, Sullivan, Susquehanna, and Wyoming Counties in Pennsylvania.",
+    "version": "Reported to Senate"
+  },
   "v": 1
 }
