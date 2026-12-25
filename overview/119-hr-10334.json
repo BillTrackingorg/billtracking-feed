@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hswm00",
+      "name": "Ways and Means"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Ron Estes (R-KS)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-09-10"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

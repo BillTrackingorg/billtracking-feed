@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsif00",
+      "name": "Energy and Commerce"
+    },
+    {
+      "chamber": "House",
+      "code": "hswm00",
+      "name": "Ways and Means"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Carol Miller (R-WV)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-05-19"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}
