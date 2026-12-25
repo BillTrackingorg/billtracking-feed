@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-25T17:38:53Z",
+  "summary": {
+    "ai": {
+      "fp": "77e2817d05e6ae499785db78554aad4eeb09f332cace6e2170c3f208d7ef4dbf",
+      "model": "claude-haiku-5-5",
+      "text": "The EFIN Verification Act of 2026 would require that a special filing number, called an electronic filing identification number (EFIN), be checked before a federal tax return or other document can be sent electronically to the IRS. An EFIN is issued by the IRS to a person or business that is allowed to file federal tax returns and other documents for other taxpayers. The check could be done by the IRS or by a designated validator, such as a software provider or a state agency.\n\nUnder the bill, the IRS would have to build a program that can confirm, as it happens, whether an EFIN is authorized and active. Each EFIN would have to be checked before it is first used, and then again at intervals that the IRS sets."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "EFIN Verification Act of 2026\nThis bill requires the Internal Revenue Service (IRS) or a specified validator (e.g., software provider or state agency) to validate that an electronic filing identification number (EFIN) is authorized and active before a federal tax return or other document may be electronically filed with the IRS. (As background, an EFIN is assigned by the IRS to an individual or entity who is authorized to file federal tax returns and other documents on behalf of other taxpayers.)\nSpecifically, the bill requires (1) the IRS to develop a program to validate the status of an EFIN in real time, and (2) EFINs to be validated prior to the initial use and at intervals determined by the IRS.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}
