@@ -5,9 +5,9 @@
  "year": "2025",
  "number": "0847",
  "ptype": "COD",
- "built_at": "2026-12-21T16:59:10+00:00",
+ "built_at": "2026-12-26T20:57:19+00:00",
  "source": "oeil-key-events",
- "source_count": 7,
+ "source_count": 10,
  "holds_full_record": true,
  "overrides_applied": null,
  "texture_count": 34,
@@ -577,6 +577,22 @@
   },
   {
    "order": 32,
+   "date": "2026-07-16",
+   "text": "Interinstitutional negotiation to reach an agreement (trilogue)",
+   "doc": null,
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-483707ce0c968f78",
+   "emoji": null
+  },
+  {
+   "order": 33,
    "date": "2026-09-04",
    "text": "Deliberations in Council working party",
    "doc": null,
@@ -594,7 +610,7 @@
    "emoji": null
   },
   {
-   "order": 33,
+   "order": 34,
    "date": "2026-09-25",
    "text": "Deliberations in Council working party",
    "doc": null,
@@ -612,7 +628,7 @@
    "emoji": null
   },
   {
-   "order": 34,
+   "order": 35,
    "date": "2026-10-02",
    "text": "Deliberations in Council working party",
    "doc": null,
@@ -630,7 +646,7 @@
    "emoji": null
   },
   {
-   "order": 35,
+   "order": 36,
    "date": "2026-10-06",
    "text": "Deliberations in Coreper",
    "doc": null,
@@ -648,7 +664,23 @@
    "emoji": null
   },
   {
-   "order": 36,
+   "order": 37,
+   "date": "2026-10-20",
+   "text": "Interinstitutional negotiation to reach an agreement (trilogue)",
+   "doc": null,
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-8331d7bbb190fc79",
+   "emoji": null
+  },
+  {
+   "order": 38,
    "date": "2026-10-30",
    "text": "Deliberations in Council working party",
    "doc": null,
@@ -666,7 +698,7 @@
    "emoji": null
   },
   {
-   "order": 37,
+   "order": 39,
    "date": "2026-11-13",
    "text": "Deliberations in Council working party",
    "doc": null,
@@ -684,7 +716,7 @@
    "emoji": null
   },
   {
-   "order": 38,
+   "order": 40,
    "date": "2026-11-24",
    "text": "Deliberations in Council working party",
    "doc": null,
@@ -702,7 +734,7 @@
    "emoji": null
   },
   {
-   "order": 39,
+   "order": 41,
    "date": "2026-11-27",
    "text": "Deliberations in Council working party",
    "doc": null,
@@ -720,7 +752,7 @@
    "emoji": null
   },
   {
-   "order": 40,
+   "order": 42,
    "date": "2026-12-02",
    "text": "Deliberations in Coreper",
    "doc": null,
@@ -735,6 +767,22 @@
    "spine": false,
    "subordinate": null,
    "key": "1-cb4b061664b5942d",
+   "emoji": null
+  },
+  {
+   "order": 43,
+   "date": "2026-12-09",
+   "text": "Interinstitutional negotiation to reach an agreement (trilogue)",
+   "doc": null,
+   "family": null,
+   "label": null,
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-3b76e5d3d87f9690",
    "emoji": null
   }
  ]
