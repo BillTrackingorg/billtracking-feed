@@ -1,14 +1,14 @@
 {
-  "confirmed": "2026-12-18T16:50:07Z",
+  "confirmed": "2026-12-26T20:49:35Z",
   "summary": {
     "ai": {
-      "fp": "b9b845739bb21ead179b8ec3c009b10c3741fb2868db491ad2ed5e6a2ab88bc9",
+      "fp": "d0414f334348ddde71ffcbe6523a6f398db3da5a31384827abd5c4fcf577eb42",
       "model": "claude-haiku-5-5",
-      "text": "This bill, the Scipio Jones House Assessment Act, asks the Department of the Interior to study two possible ways of recognizing the Scipio A. Jones House in Little Rock, Arkansas. The first option is making it a National Historic Landmark or an affiliated area of the National Park System. The second is adding it to the Little Rock Central High School National Historic Site. As part of the study, Interior must judge how nationally important the house is and look at different ways it could be preserved."
+      "text": "The Scipio Jones House Assessment Act would require the Department of the Interior to study two possibilities for the Scipio A. Jones House in Little Rock, Arkansas. The first is whether the house should be designated a National Historic Landmark or an affiliated area of the National Park System. The second is whether the house should be added to the Little Rock Central High School National Historic Site.\n\nAs part of this study, the Interior Department would have to judge how nationally important the house is. It would also have to look at different options for preserving it."
     },
-    "label": "Congressional Research Service, Introduced in House",
-    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nScipio Jones House Assessment Act\nThis bill requires the Department of the Interior to study and determine the suitability and feasibility of (1) designating the Scipio A. Jones House in Little Rock, Arkansas, as a a National Historic Landmark or affiliated area of the National Park System; and (2) including the house as a part of the Little Rock Central High School National Historic Site. In conducting the study, Interior must evaluate the national significance of the house and consider alternatives for preservation.",
-    "version": "Introduced in House"
+    "label": "Congressional Research Service, Passed House",
+    "text": "Scipio Jones House Assessment Act\nThis bill requires the Department of the Interior to study and determine the suitability and feasibility of (1) designating the Scipio A. Jones House in Little Rock, Arkansas, as a a National Historic Landmark or affiliated area of the National Park System; and (2) including the house as a part of the Little Rock Central High School National Historic Site. In conducting the study, Interior must evaluate the national significance of the house and consider alternatives for preservation.",
+    "version": "Passed House"
   },
   "v": 1
 }

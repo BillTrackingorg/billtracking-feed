@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-21T14:57:53Z",
-  "summary": null,
+  "confirmed": "2026-12-26T20:49:34Z",
+  "summary": {
+    "ai": {
+      "fp": "6e4e1bcde3a4920052123f554af6a0d68a3e0ced0c218491c9cce47eeb04944f",
+      "model": "claude-haiku-5-5",
+      "text": "This bill lets families and others use the Peace Corps name and logo on a deceased person's death announcement, gravestone, plaque, or other grave marker. It applies to anyone who served the Peace Corps as a volunteer, officer, or employee."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Memorializing Peace Corps Service Act\nThis bill authorizes the use of the Peace Corps name and logo on any death announcement, gravestone, plaque, or other grave marker for a person who served as a Peace Corps volunteer, officer, or employee.",
+    "version": "Passed Senate"
+  },
   "v": 1
 }
