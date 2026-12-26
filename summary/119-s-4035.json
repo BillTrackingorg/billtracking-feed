@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-18T05:07:30Z",
-  "summary": null,
+  "confirmed": "2026-12-26T16:16:26Z",
+  "summary": {
+    "ai": {
+      "fp": "4caf3be00e7fdfa0cc265103c094c34bb75780ee402c5b0ee06b052978cfb0f8",
+      "model": "claude-haiku-5-5",
+      "text": "This bill, known as the DEATH BETS Act, would stop businesses registered with the Commodity Futures Trading Commission from offering or accepting certain bets and financial contracts. Those banned include any that are tied to terrorism, assassination, war, a U.S. military operation, or similar activity. Also banned are contracts whose outcome, at the time they are listed, is reasonably expected to depend mainly on whether a particular person dies."
+    },
+    "label": "Congressional Research Service, Passed Senate",
+    "text": "Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act or the DEATH BETS Act\nThis bill prohibits entities registered with the Commodity Futures Trading Commission from listing or accepting an agreement, contract, transaction, or swap (1) that references terrorism, assassination, war, a U.S. Armed Forces military operation, or similar activity; or (2) in which the event for the contract at the time of listing is reasonably expected to resolve principally based on the death of an individual.",
+    "version": "Passed Senate"
+  },
   "v": 1
 }

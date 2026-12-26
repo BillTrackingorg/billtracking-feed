@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-26T16:15:37Z",
+  "summary": {
+    "ai": {
+      "fp": "b302bd2a16a0641abc6acfa9bf5fadb98aeb48732061f46a5d7ffb75a51444e9",
+      "model": "claude-haiku-5-5",
+      "text": "The Vicksburg National Military Park Boundary Modification Act directs the Department of the Interior to transfer about 7 acres of land, in two separate pieces, inside Vicksburg National Military Park to the State of Mississippi. The land is meant for an interpretive center.\n\nThe transferred land must help the public reach the park. It cannot be used in any way that harms the park's resources or the experience of visitors. Interior may also place whatever use restrictions it decides are appropriate on the land.\n\nThe land must be transferred by quitclaim deed, and the state does not have to pay for it. Once the transfer happens, Interior must change the park's official boundary so that the transferred land is no longer part of the park."
+    },
+    "label": "Congressional Research Service, Public Law",
+    "text": "Vicksburg National Military Park Boundary Modification Act\nThis act directs the Department of the Interior to convey approximately 7 acres of specified land (in two parcels) within the Vicksburg National Military Park to Mississippi for an interpretive center.\nThe conveyed land must facilitate public access to the park, may not be used in a manner that adversely impacts the park's resources or visitor experience, and remains subject to any use restriction that Interior determines is appropriate.\nInterior must convey the land by quitclaim deed and without consideration, such as payment. Upon the conveyance of the land, Interior must modify the park's boundary to exclude the land.",
+    "version": "Public Law"
+  },
+  "v": 1
+}

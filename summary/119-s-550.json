@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-26T16:15:30Z",
+  "summary": {
+    "ai": {
+      "fp": "9be9e505a160a7abb115c3e43cbc06138bd0dd08d59426d58465b7f80a0245e4",
+      "model": "claude-haiku-5-5",
+      "text": "This law lets the Miami Tribe of Oklahoma take its claim to land under the Treaty of Grouseland to the U.S. Court of Federal Claims. The court must decide the case without applying the usual time limits or any defense based on the claim being brought late. The chance to bring this claim ends after one year unless the tribe files it within that time.\n\nAny other claims the tribe has, or might have in the future, to land in Illinois are wiped out."
+    },
+    "label": "Congressional Research Service, Public Law",
+    "text": "This act confers jurisdiction to the U.S. Court of Federal Claims for the Miami Tribe of Oklahoma's land claim arising under the Treaty of Grouseland. The court must render judgement without regard to the statute of limitations or any delay-based defense. This jurisdiction expires unless such a claim is filed within one year.\nAll other claims, including any future claims, of the tribe to land in Illinois are extinguished.",
+    "version": "Public Law"
+  },
+  "v": 1
+}

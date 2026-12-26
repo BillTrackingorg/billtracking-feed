@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-26T16:15:31Z",
+  "summary": {
+    "ai": {
+      "fp": "21324451ab8af76778316ed13220d5fab56b417e824cc0f3534e2bb98a048d9e",
+      "model": "claude-haiku-5-5",
+      "text": "This law makes the General George C. Marshall House in Leesburg, Virginia, an affiliated area of the National Park System, meaning it is recognized as part of the national park family, so that people can learn about and appreciate the contributions of George Catlett Marshall, Jr. Marshall served as Army Chief of Staff during World War II and later as Secretary of State, president of the American Red Cross, and Secretary of Defense.\n\nThe law names the George C. Marshall International Center as the group that will manage the site. The Department of the Interior must sign an agreement with the Center that spells out who is responsible for what in running the site.\n\nThe Department of the Interior may also offer technical help and enter into cooperative agreements with the Center. These agreements can provide financial help for marketing, marking, interpreting, and preserving the site."
+    },
+    "label": "Congressional Research Service, Public Law",
+    "text": "This act establishes the General George C. Marshall House in Leesburg, Virginia, as an affiliated area of the National Park System to promote public appreciation of the historic contributions made by George Catlett Marshall, Jr. (George Catlett Marshall, Jr. served as Army Chief of Staff during World War II, and later as Secretary of State, president of the American Red Cross, and Secretary of Defense.)\nThe act designates the George C. Marshall International Center as the management entity for the affiliated area. The Department of the Interior must enter into an agreement with the center that describes the roles and responsibilities for management of the affiliated area. Further, Interior may provide technical assistance and enter into cooperative agreements with the center for the purpose of providing financial assistance for the marketing, marking, interpretation, and preservation of the affiliated area.",
+    "version": "Public Law"
+  },
+  "v": 1
+}

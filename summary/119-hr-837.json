@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-26T16:15:38Z",
+  "summary": {
+    "ai": {
+      "fp": "648f11287b6479315335f5c81771f0d67c737b6c92a506c33c5360acf5f87229",
+      "model": "claude-haiku-5-5",
+      "text": "This measure requires the U.S. Forest Service to transfer a parcel of land to Gila County, Arizona, once the county submits a written request. The parcel, called the Gila County Area, covers about 232.9 acres of national forest land within the Tonto National Forest in Arizona.\n\nThe county must use the land to serve and support veterans. If the county stops using the land for that purpose, the land goes back to the United States, if the Forest Service chooses to take it back.\n\nThe land is transferred through a quitclaim deed, which transfers whatever interest the government has without any guarantee of its condition or title, and the county pays nothing for it.\n\nThe Forest Service does not have to promise anything about the land or the buildings on it, such as guaranteeing their condition.\n\nAs a condition of the transfer, the county must cover all of the costs involved. These include surveys, the environmental or resource studies required by federal law, and the analysis needed to comply with certain parts of the National Historic Preservation Act."
+    },
+    "label": "Congressional Research Service, Public Law",
+    "text": "This act directs the Forest Service to convey specified property to Gila County, Arizona, upon the county's submission of a written request for such conveyance. The property, identified as the Gila County Area, consists of approximately 232.9 acres of National Forest System land located in the Tonto National Forest in Arizona.\nThe county must use the land for the purposes of serving and supporting veterans. If any land conveyed under this act ceases to be used for such purpose, all right, title, and interest in and to the land shall revert to the United States, at the discretion of the Forest Service.\nThe conveyance must be made with a quitclaim deed and without consideration (value, such as payment, provided in exchange for the property).\nThe Forest Service must not be required to provide any covenant or warranty for the land and improvements conveyed to the county under such conveyance.\nAs a condition of the conveyance, the county must pay all the costs associated with the conveyance, including any (1) surveys, (2) environmental analysis or resource survey required under federal law, and (3) analysis required to comply with certain provisions of the National Historic Preservation Act.",
+    "version": "Public Law"
+  },
+  "v": 1
+}

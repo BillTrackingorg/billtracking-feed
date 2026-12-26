@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-26T16:15:29Z",
+  "summary": {
+    "ai": {
+      "fp": "da4e8df961dcc7154b1b8a215d99d0708c0d1981093a2dcff1a1274f5d8704ab",
+      "model": "claude-haiku-5-5",
+      "text": "This law extends, through fiscal year 2028, the authority to plan, design, and build two rural water systems in Montana: the Assiniboine and Sioux Rural Water System and the Dry Prairie Rural Water System."
+    },
+    "label": "Congressional Research Service, Public Law",
+    "text": "This act reauthorizes through FY2028 the planning, design, and construction of the Assiniboine and Sioux Rural Water System and the Dry Prairie Rural Water System, both located in Montana.",
+    "version": "Public Law"
+  },
+  "v": 1
+}

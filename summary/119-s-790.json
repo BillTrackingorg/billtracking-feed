@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-26T16:15:34Z",
+  "summary": {
+    "ai": {
+      "fp": "a5d8a29e8d7f543ad2a1cf4e3d7f346e3b4f8a04c696870a8f55c018cac962f6",
+      "model": "claude-haiku-5-5",
+      "text": "This law renames the National Historic Trails Interpretive Center in Casper, Wyoming, to the Barbara L. Cubin National Historic Trails Interpretive Center."
+    },
+    "label": "Congressional Research Service, Public Law",
+    "text": "This act renames the National Historic Trails Interpretive Center located in Casper, Wyoming, as the Barbara L. Cubin National Historic Trails Interpretive Center.",
+    "version": "Public Law"
+  },
+  "v": 1
+}

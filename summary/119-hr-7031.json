@@ -1,14 +1,14 @@
 {
-  "confirmed": "2026-12-19T23:51:37Z",
+  "confirmed": "2026-12-26T16:19:49Z",
   "summary": {
     "ai": {
-      "fp": "62687e84846bb061cd2fdc844a7c61891c57c39bb21fcd01b109526bea49b5dd",
+      "fp": "018bedf7c3a7016f95d7fc977c68768dced05a657eeabc01180d12f0319aad36",
       "model": "claude-haiku-5-5",
-      "text": "This bill tells the National Park Service (NPS) to check how far along Next Generation 911 (NG911) systems are at the emergency communications centers in national park units, and to estimate what those systems would cost. NG911 is an updated way of receiving 911 calls. It uses digital, secure, internet-based technology that can work across different systems."
+      "text": "This bill would require the National Park Service to check how far along existing emergency communications centers in national parks are in setting up Next Generation 911 systems, and to estimate what those systems would cost. Next Generation 911 is a modern way of receiving 911 calls. It uses digital, secure, internet-based technology that can work across different systems."
     },
-    "label": "Congressional Research Service, Introduced in House",
-    "text": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nMaking National Parks Safer Act\nThis bill directs the National Park Service (NPS) to assess the implementation status and estimated costs of Next Generation 911 (NG911) systems at existing emergency communications centers in NPS units. NG911 systems are certain interoperable, digital, and secure Internet Protocol-based systems for receiving 9-1-1 calls.",
-    "version": "Introduced in House"
+    "label": "Congressional Research Service, Passed House",
+    "text": "Making National Parks Safer Act\nThis bill directs the National Park Service (NPS) to assess the implementation status and estimated costs of Next Generation 911 (NG911) systems at existing emergency communications centers in NPS units. NG911 systems are certain interoperable, digital, and secure Internet Protocol-based systems for receiving 9-1-1 calls.",
+    "version": "Passed House"
   },
   "v": 1
 }

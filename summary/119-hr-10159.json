@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-26T16:15:50Z",
+  "summary": {
+    "ai": {
+      "fp": "bd249ac13e1f52be575f2a42be496bb1106118a5a4b73d3e605660ec5f4535e7",
+      "model": "claude-haiku-5-5",
+      "text": "This measure lets the Department of the Army give a 20-acre piece of land on Fort Bragg to the State of North Carolina at no cost, so the state can build a state home for veterans. The land, known as Parcel 3B, is in the Fort Bragg Training Area in Harnett County. The state will run the home through its Department of Military and Veterans Affairs.\n\nA state home is a facility a state sets up for veterans who cannot earn a living because of a disability caused by age, disease, or something else. The term also covers homes that provide nursing home care for veterans.\n\nNorth Carolina has to pay all the costs of transferring the land.\n\nIf the Army decides the property is no longer being used for purposes tied to a state home, ownership of the land can go back to the United States."
+    },
+    "label": "Congressional Research Service, Public Law",
+    "text": "This act authorizes the Department of the Army to transfer, without compensation or other consideration, all right, title, and interest to a specified 20-acre parcel of land on Fort Bragg to the State of North Carolina for the purpose of constructing a state home under the jurisdiction of the North Carolina Department of Military and Veterans Affairs. (A state home is a home established by a state for veterans who are disabled by age, disease, or otherwise and are incapable of earning a living because of such disability. The term also includes a home that furnishes nursing home care for veterans.)\nSpecifically, the act authorizes the conveyance of a 20-acre parcel of land situated on the Fort Bragg Training Area in Harnett County, North Carolina, that is commonly referred to as Parcel 3B.\nThe State of North Carolina must cover all costs to carry out the conveyance.\nIf the Department of the Army determines the property is not being used for activities related to a state home, all right, title, and interest in the property may revert to the United States.",
+    "version": "Public Law"
+  },
+  "v": 1
+}
