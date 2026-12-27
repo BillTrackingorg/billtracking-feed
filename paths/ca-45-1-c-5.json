@@ -1,5 +1,11 @@
 {
-  "built_at": "2026-12-27T05:25:28Z",
+  "built_at": "2026-12-27T12:11:50Z",
+  "count_words": {
+    "house": "Yeas {yeas}, Nays {nays}",
+    "house_paired": null,
+    "method/12": "By unanimous consent",
+    "method/9": "On division"
+  },
   "entries": [
     {
       "code": 60110,
@@ -84,6 +90,7 @@
     },
     {
       "date": "2025-06-20",
+      "division": 33,
       "label": "3rd reading - part 1 and short title (House)",
       "list": "HouseBillStages",
       "order": 5,
@@ -97,6 +104,7 @@
     },
     {
       "date": "2025-06-20",
+      "division": 34,
       "label": "3rd reading - part 2 and the schedule (House)",
       "list": "HouseBillStages",
       "order": 6,
