@@ -1,5 +1,11 @@
 {
-  "built_at": "2026-12-26T16:10:45Z",
+  "built_at": "2026-12-27T16:11:32Z",
+  "count_words": {
+    "house": "Yeas {yeas}, Nays {nays}",
+    "house_paired": null,
+    "method/12": "By unanimous consent",
+    "method/9": "On division"
+  },
   "entries": [
     {
       "code": 60110,
