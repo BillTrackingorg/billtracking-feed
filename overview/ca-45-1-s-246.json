@@ -1,0 +1,28 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "NDDN",
+      "name": "Standing Committee on National Defence"
+    },
+    {
+      "chamber": "Senate",
+      "code": "SECD",
+      "name": "Standing Senate Committee on National Security, Defence and Veterans Affairs"
+    }
+  ],
+  "law": "S.C. 2026, c. 29",
+  "lead": "Hon. Hassan Yussuff, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-04-16"
+  },
+  "status": {
+    "closed": true,
+    "how": "law",
+    "on": "2026-12-16"
+  },
+  "v": 1
+}

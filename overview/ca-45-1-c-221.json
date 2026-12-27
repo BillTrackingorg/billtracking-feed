@@ -1,0 +1,25 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "SECU",
+      "name": "Standing Committee on Public Safety and National Security"
+    },
+    {
+      "chamber": "Senate",
+      "code": "LCJC",
+      "name": "Standing Senate Committee on Legal and Constitutional Affairs"
+    }
+  ],
+  "lead": "Mel Arnold, Member of Parliament",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-09-17"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

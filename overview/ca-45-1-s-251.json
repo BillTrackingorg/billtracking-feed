@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "ENEV",
+      "name": "Standing Senate Committee on Energy, the Environment and Natural Resources"
+    }
+  ],
+  "lead": "Hon. Mary Coyle, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-10-01"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

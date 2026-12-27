@@ -1,0 +1,25 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "HUMA",
+      "name": "Standing Committee on Human Resources, Skills and Social Development and the Status of Persons with Disabilities"
+    },
+    {
+      "chamber": "Senate",
+      "code": "LCJC",
+      "name": "Standing Senate Committee on Legal and Constitutional Affairs"
+    }
+  ],
+  "lead": "Hon. Julie Miville-Dechêne, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-05-28"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

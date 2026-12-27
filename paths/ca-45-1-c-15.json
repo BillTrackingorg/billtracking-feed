@@ -1,0 +1,388 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2025-11-18",
+      "key": "1-13128c4f519330db",
+      "label": "Introduction and first reading (House)",
+      "list": "HouseBillStages",
+      "order": 0,
+      "qualified": "House",
+      "sittings": [
+        "55"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "date": "2025-11-20",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 1,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "57"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2025-11-21",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 2,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "58"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2025-11-24",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 3,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "59"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2025-11-25",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 4,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "60"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2025-11-26",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 5,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "61"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60109,
+      "date": "2025-11-26",
+      "key": "1-d864f87dc8bb20a9",
+      "label": "Pre-study of House bill (Senate)",
+      "list": "SenateBillStages",
+      "order": 6,
+      "qualified": "Senate",
+      "sittings": [
+        "38"
+      ],
+      "spine": true,
+      "stage": 60038,
+      "text": "Pre-study of House bill",
+      "text_fr": "Étude préalable d’un projet de loi émanant de la Chambre des communes"
+    },
+    {
+      "date": "2025-11-27",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 7,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "62"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2025-12-02",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 8,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "65"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2025-12-04",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 9,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "67"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2025-12-05",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 10,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "68"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2025-12-08",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 11,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "69"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60121,
+      "date": "2025-12-10",
+      "key": "1-0f3882ea8894adba",
+      "label": "Second reading and referral to committee (House)",
+      "list": "HouseBillStages",
+      "method_note": "On division",
+      "order": 12,
+      "qualified": "House",
+      "sittings": [
+        "71"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading and referral to committee",
+      "text_fr": "Deuxième lecture et renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2026-02-24",
+      "key": "1-7338a2a78d35f9b6",
+      "label": "Committee report presented with amendments (House)",
+      "list": "HouseBillStages",
+      "order": 13,
+      "qualified": "House",
+      "sittings": [
+        "88"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented with amendments",
+      "text_fr": "Présentation du rapport de comité avec des amendements"
+    },
+    {
+      "code": 60285,
+      "date": "2026-02-25",
+      "key": "1-386979cd8cade389",
+      "label": "Concurrence at report stage (House)",
+      "list": "HouseBillStages",
+      "order": 14,
+      "qualified": "House",
+      "sittings": [
+        "89"
+      ],
+      "spine": true,
+      "stage": 60032,
+      "text": "Concurrence at report stage",
+      "text_fr": "Adoption à l’étape du rapport"
+    },
+    {
+      "code": 60134,
+      "date": "2026-02-26",
+      "key": "1-15ee58ca9c8a6ee0",
+      "label": "Third reading (House)",
+      "list": "HouseBillStages",
+      "method_note": "On division",
+      "order": 15,
+      "qualified": "House",
+      "sittings": [
+        "90"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "code": 60111,
+      "date": "2026-02-26",
+      "key": "1-7ce7bb70b7b40b01",
+      "label": "First reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 16,
+      "qualified": "Senate",
+      "sittings": [
+        "54"
+      ],
+      "spine": false,
+      "stage": 60029,
+      "text": "First reading",
+      "text_fr": "Première lecture"
+    },
+    {
+      "code": 90362,
+      "date": "2026-03-09",
+      "key": "1-4e723baea91a6698",
+      "label": "Pre-Study of Commons Bill Completed (Senate)",
+      "list": "SenateBillStages",
+      "order": 17,
+      "qualified": "Senate",
+      "sittings": [
+        "55"
+      ],
+      "spine": true,
+      "stage": 60038,
+      "text": "Pre-Study of Commons Bill Completed",
+      "text_fr": "Étude préalable d’un projet de loi émanant de la Chambre des communes complétée"
+    },
+    {
+      "date": "2026-03-09",
+      "label": "Debate at second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 18,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "55"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60120,
+      "date": "2026-03-10",
+      "key": "1-d73967b890fa1e56",
+      "label": "Second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 19,
+      "qualified": "Senate",
+      "sittings": [
+        "56"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading",
+      "text_fr": "Deuxième lecture"
+    },
+    {
+      "code": 60123,
+      "date": "2026-03-10",
+      "key": "1-13ccfe6e83f6b53f",
+      "label": "Referral to committee (Senate)",
+      "list": "SenateBillStages",
+      "order": 20,
+      "qualified": "Senate",
+      "sittings": [
+        "56"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Referral to committee",
+      "text_fr": "Renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2026-03-24",
+      "key": "1-5a0da9cb3cb2296c",
+      "label": "Committee report presented without amendment (Senate)",
+      "list": "SenateBillStages",
+      "order": 21,
+      "qualified": "Senate",
+      "sittings": [
+        "59"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented without amendment",
+      "text_fr": "Présentation du rapport de comité sans amendement"
+    },
+    {
+      "code": 60134,
+      "date": "2026-03-26",
+      "key": "1-21d623d70b181074",
+      "label": "Third reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 22,
+      "qualified": "Senate",
+      "sittings": [
+        "61"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "chapter": "S.C. 2026, c. 3",
+      "code": 60149,
+      "date": "2026-03-26",
+      "key": "1-8338587637eefd86",
+      "label": "Royal assent",
+      "list": "RoyalAssent",
+      "order": 23,
+      "sittings": [
+        "61"
+      ],
+      "spine": true,
+      "stage": 60050,
+      "text": "Royal assent",
+      "text_fr": "Sanction royale"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-c-15",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "C-15",
+  "slug": "45-1-c-15",
+  "v": 1
+}

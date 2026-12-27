@@ -1,0 +1,89 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2025-09-23",
+      "key": "1-7118fd157f2dacf9",
+      "label": "Introduction and first reading (House)",
+      "list": "HouseBillStages",
+      "order": 0,
+      "qualified": "House",
+      "sittings": [
+        "27"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "code": 60112,
+      "date": "2025-09-23",
+      "key": "1-89eb2bed3a036646",
+      "label": "Placed in the Order of Precedence (House)",
+      "list": "HouseBillStages",
+      "order": 1,
+      "qualified": "House",
+      "spine": true,
+      "stage": 60030,
+      "text": "Placed in the Order of Precedence",
+      "text_fr": "Ajouté à l'Ordre de priorité"
+    },
+    {
+      "date": "2025-12-04",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 2,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "67"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2026-03-11",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 3,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "94"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60119,
+      "date": "2026-03-25",
+      "key": "1-9c208074876979b9",
+      "label": "Bill defeated at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 4,
+      "qualified": "House",
+      "sittings": [
+        "99"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "tally": "Yeas 157, Nays 169",
+      "text": "Bill defeated at second reading",
+      "text_fr": "Rejet du projet de loi à l’étape de la deuxième lecture"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-c-246",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "C-246",
+  "slug": "45-1-c-246",
+  "v": 1
+}

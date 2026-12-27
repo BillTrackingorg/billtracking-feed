@@ -1,0 +1,76 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2026-06-10",
+      "key": "1-75f4e34a2f3bb55d",
+      "label": "Introduction and first reading (House)",
+      "list": "HouseBillStages",
+      "order": 0,
+      "qualified": "House",
+      "sittings": [
+        "133"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "date": "2026-10-21",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 1,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "152"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2026-10-28",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 2,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "157"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60121,
+      "date": "2026-10-29",
+      "key": "1-e6e514b579389226",
+      "label": "Second reading and referral to committee (House)",
+      "list": "HouseBillStages",
+      "method_note": "On division",
+      "order": 3,
+      "qualified": "House",
+      "sittings": [
+        "158"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading and referral to committee",
+      "text_fr": "Deuxième lecture et renvoi en comité"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-c-34",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "C-34",
+  "slug": "45-1-c-34",
+  "v": 1
+}

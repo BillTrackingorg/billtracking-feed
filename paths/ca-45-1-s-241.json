@@ -1,0 +1,139 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2025-11-20",
+      "key": "1-21e9e2b8efb24eb9",
+      "label": "Introduction and first reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 0,
+      "qualified": "Senate",
+      "sittings": [
+        "36"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "code": 60110,
+      "date": "2025-11-20",
+      "key": "1-21e9e2b8efb24eb9",
+      "label": "Introduction and first reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 1,
+      "qualified": "Senate",
+      "sittings": [
+        "36"
+      ],
+      "spine": false,
+      "stage": 60029,
+      "stands_in": 0,
+      "subordinate": true,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "date": "2025-12-02",
+      "label": "Debate at second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 2,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "40"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2026-02-05",
+      "label": "Debate at second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 3,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "48"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2026-02-10",
+      "label": "Debate at second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 4,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "49"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2026-03-10",
+      "label": "Debate at second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 5,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "56"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60120,
+      "date": "2026-03-12",
+      "key": "1-f6a28369d24e7205",
+      "label": "Second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 6,
+      "qualified": "Senate",
+      "sittings": [
+        "58"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading",
+      "text_fr": "Deuxième lecture"
+    },
+    {
+      "code": 60123,
+      "date": "2026-03-12",
+      "key": "1-3c2c6ea53d0de230",
+      "label": "Referral to committee (Senate)",
+      "list": "SenateBillStages",
+      "order": 7,
+      "qualified": "Senate",
+      "sittings": [
+        "58"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Referral to committee",
+      "text_fr": "Renvoi en comité"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-s-241",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "S-241",
+  "slug": "45-1-s-241",
+  "v": 1
+}

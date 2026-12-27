@@ -1,0 +1,47 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2026-10-29",
+      "key": "1-dcb9e423ee1f7a4e",
+      "label": "Introduction and first reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 0,
+      "qualified": "Senate",
+      "sittings": [
+        "98"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "code": 60110,
+      "date": "2026-10-29",
+      "key": "1-dcb9e423ee1f7a4e",
+      "label": "Introduction and first reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 1,
+      "qualified": "Senate",
+      "sittings": [
+        "98"
+      ],
+      "spine": false,
+      "stage": 60029,
+      "stands_in": 0,
+      "subordinate": true,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-s-253",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "S-253",
+  "slug": "45-1-s-253",
+  "v": 1
+}

@@ -1,0 +1,25 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "CHPC",
+      "name": "Standing Committee on Canadian Heritage"
+    },
+    {
+      "chamber": "Senate",
+      "code": "TRCM",
+      "name": "Standing Senate Committee on Transport and Communications"
+    }
+  ],
+  "lead": "Hon. Marty Deacon, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-05-28"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

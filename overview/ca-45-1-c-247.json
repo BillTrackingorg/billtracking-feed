@@ -1,0 +1,15 @@
+{
+  "lead": "Leah Gazan, Member of Parliament",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-10-06"
+  },
+  "status": {
+    "closed": true,
+    "how": "defeated",
+    "on": "2026-10-28"
+  },
+  "v": 1
+}

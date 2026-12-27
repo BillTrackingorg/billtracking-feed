@@ -1,0 +1,90 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2026-03-10",
+      "key": "1-20004cf6c80e478e",
+      "label": "Introduction and first reading (House)",
+      "list": "HouseBillStages",
+      "order": 0,
+      "qualified": "House",
+      "sittings": [
+        "93"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "code": 60112,
+      "date": "2026-03-19",
+      "key": "1-143dbc70aa104b84",
+      "label": "Placed in the Order of Precedence (House)",
+      "list": "HouseBillStages",
+      "order": 1,
+      "qualified": "House",
+      "spine": true,
+      "stage": 60030,
+      "text": "Placed in the Order of Precedence",
+      "text_fr": "Ajouté à l'Ordre de priorité"
+    },
+    {
+      "date": "2026-05-06",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 2,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "118"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60121,
+      "date": "2026-06-05",
+      "key": "1-8b548a86505caf36",
+      "label": "Second reading and referral to committee (House)",
+      "list": "HouseBillStages",
+      "method_note": "On division",
+      "order": 3,
+      "qualified": "House",
+      "sittings": [
+        "130"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading and referral to committee",
+      "text_fr": "Deuxième lecture et renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2026-12-07",
+      "key": "1-50612cf929471e6d",
+      "label": "Committee report presented with amendments (House)",
+      "list": "HouseBillStages",
+      "order": 4,
+      "qualified": "House",
+      "sittings": [
+        "180"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented with amendments",
+      "text_fr": "Présentation du rapport de comité avec des amendements"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-c-263",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "C-263",
+  "slug": "45-1-c-263",
+  "v": 1
+}

@@ -1,0 +1,92 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60111,
+      "date": "2026-02-12",
+      "key": "1-fce7a7dbcbfd8c45",
+      "label": "First reading (House)",
+      "list": "HouseBillStages",
+      "order": 0,
+      "qualified": "House",
+      "sittings": [
+        "85"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "First reading",
+      "text_fr": "Première lecture"
+    },
+    {
+      "code": 60110,
+      "date": "2026-02-12",
+      "key": "1-e4e04b73d68028b2",
+      "label": "Introduction and first reading (House)",
+      "list": "HouseBillStages",
+      "order": 1,
+      "qualified": "House",
+      "sittings": [
+        "85"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "date": "2026-04-22",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 2,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "108"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 3,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "176"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60121,
+      "date": "2026-12-09",
+      "key": "1-3e1f35c58ca7ef39",
+      "label": "Second reading and referral to committee (House)",
+      "list": "HouseBillStages",
+      "method_note": "On division",
+      "order": 4,
+      "qualified": "House",
+      "sittings": [
+        "182"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading and referral to committee",
+      "text_fr": "Deuxième lecture et renvoi en comité"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-c-21",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "C-21",
+  "slug": "45-1-c-21",
+  "v": 1
+}

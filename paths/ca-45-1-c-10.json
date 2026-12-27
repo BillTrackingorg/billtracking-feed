@@ -1,0 +1,236 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2025-09-25",
+      "key": "1-ca925718fa8a622c",
+      "label": "Introduction and first reading (House)",
+      "list": "HouseBillStages",
+      "order": 0,
+      "qualified": "House",
+      "sittings": [
+        "29"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "date": "2025-10-07",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 1,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "35"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2025-11-28",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 2,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "63"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60121,
+      "date": "2026-02-09",
+      "key": "1-0edd5aeb49eb242a",
+      "label": "Second reading and referral to committee (House)",
+      "list": "HouseBillStages",
+      "method_note": "On division",
+      "order": 3,
+      "qualified": "House",
+      "sittings": [
+        "82"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading and referral to committee",
+      "text_fr": "Deuxième lecture et renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2026-03-23",
+      "key": "1-c020e6faf8b9adef",
+      "label": "Committee report presented without an amendment (House)",
+      "list": "HouseBillStages",
+      "order": 4,
+      "qualified": "House",
+      "sittings": [
+        "97"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented without an amendment",
+      "text_fr": "Présentation du rapport de comité sans amendement"
+    },
+    {
+      "code": 60285,
+      "date": "2026-04-21",
+      "key": "1-aa5ef38d3fe1b8ec",
+      "label": "Concurrence at report stage (House)",
+      "list": "HouseBillStages",
+      "order": 5,
+      "qualified": "House",
+      "sittings": [
+        "107"
+      ],
+      "spine": true,
+      "stage": 60032,
+      "text": "Concurrence at report stage",
+      "text_fr": "Adoption à l’étape du rapport"
+    },
+    {
+      "code": 60134,
+      "date": "2026-09-21",
+      "key": "1-f389bad40af6b509",
+      "label": "Third reading (House)",
+      "list": "HouseBillStages",
+      "method_note": "On division",
+      "order": 6,
+      "qualified": "House",
+      "sittings": [
+        "140"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "code": 60111,
+      "date": "2026-09-28",
+      "key": "1-dbcde3dbd06b3a9c",
+      "label": "First reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 7,
+      "qualified": "Senate",
+      "sittings": [
+        "87"
+      ],
+      "spine": false,
+      "stage": 60029,
+      "text": "First reading",
+      "text_fr": "Première lecture"
+    },
+    {
+      "code": 60120,
+      "date": "2026-10-06",
+      "key": "1-f44cf1f2ce01aa01",
+      "label": "Second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 8,
+      "qualified": "Senate",
+      "sittings": [
+        "90"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading",
+      "text_fr": "Deuxième lecture"
+    },
+    {
+      "code": 60123,
+      "date": "2026-10-06",
+      "key": "1-267b694b600711f7",
+      "label": "Referral to committee (Senate)",
+      "list": "SenateBillStages",
+      "order": 9,
+      "qualified": "Senate",
+      "sittings": [
+        "90"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Referral to committee",
+      "text_fr": "Renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2026-11-05",
+      "key": "1-08f6d5fbe760ff1e",
+      "label": "Committee report presented without amendment (Senate)",
+      "list": "SenateBillStages",
+      "order": 10,
+      "qualified": "Senate",
+      "sittings": [
+        "101"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented without amendment",
+      "text_fr": "Présentation du rapport de comité sans amendement"
+    },
+    {
+      "date": "2026-11-17",
+      "label": "Debate at third reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 11,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "102"
+      ],
+      "spine": false,
+      "stage": 60031,
+      "text": "Debate at third reading",
+      "text_fr": "Débat à l’étape de la troisième lecture"
+    },
+    {
+      "code": 60134,
+      "date": "2026-11-19",
+      "key": "1-8a5b6cfe2a0276b6",
+      "label": "Third reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 12,
+      "qualified": "Senate",
+      "sittings": [
+        "104"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "chapter": "S.C. 2026, c. 27",
+      "code": 60149,
+      "date": "2026-11-19",
+      "key": "1-1d01fd38f95d5691",
+      "label": "Royal assent",
+      "list": "RoyalAssent",
+      "order": 13,
+      "sittings": [
+        "104"
+      ],
+      "spine": true,
+      "stage": 60050,
+      "text": "Royal assent",
+      "text_fr": "Sanction royale"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-c-10",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "C-10",
+  "slug": "45-1-c-10",
+  "v": 1
+}

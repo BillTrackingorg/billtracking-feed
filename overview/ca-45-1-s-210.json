@@ -1,0 +1,23 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "CHPC",
+      "name": "Standing Committee on Canadian Heritage"
+    }
+  ],
+  "law": "S.C. 2026, c. 24",
+  "lead": "Hon. Stanley Kutcher, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-05-28"
+  },
+  "status": {
+    "closed": true,
+    "how": "law",
+    "on": "2026-10-29"
+  },
+  "v": 1
+}

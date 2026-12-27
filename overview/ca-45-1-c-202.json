@@ -1,0 +1,23 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "WHOL",
+      "name": "Committee of the Whole"
+    }
+  ],
+  "law": "S.C. 2025, c. 1",
+  "lead": "Yves-François Blanchet, Member of Parliament",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-05-29"
+  },
+  "status": {
+    "closed": true,
+    "how": "law",
+    "on": "2025-06-26"
+  },
+  "v": 1
+}

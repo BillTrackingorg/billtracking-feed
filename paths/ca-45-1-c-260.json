@@ -1,0 +1,57 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2026-02-05",
+      "key": "1-2b882dcd9fb3bfb9",
+      "label": "Introduction and first reading (House)",
+      "list": "HouseBillStages",
+      "order": 0,
+      "qualified": "House",
+      "sittings": [
+        "80"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "code": 60112,
+      "date": "2026-03-19",
+      "key": "1-491f3641ac76f51f",
+      "label": "Placed in the Order of Precedence (House)",
+      "list": "HouseBillStages",
+      "order": 1,
+      "qualified": "House",
+      "spine": true,
+      "stage": 60030,
+      "text": "Placed in the Order of Precedence",
+      "text_fr": "Ajouté à l'Ordre de priorité"
+    },
+    {
+      "date": "2026-04-29",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 2,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "113"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-c-260",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "C-260",
+  "slug": "45-1-c-260",
+  "v": 1
+}

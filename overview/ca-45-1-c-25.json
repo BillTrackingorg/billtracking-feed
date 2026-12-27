@@ -1,0 +1,28 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "PROC",
+      "name": "Standing Committee on Procedure and House Affairs"
+    },
+    {
+      "chamber": "Senate",
+      "code": "LCJC",
+      "name": "Standing Senate Committee on Legal and Constitutional Affairs"
+    }
+  ],
+  "law": "S.C. 2026, c. 20",
+  "lead": "Hon. Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-03-26"
+  },
+  "status": {
+    "closed": true,
+    "how": "law",
+    "on": "2026-06-18"
+  },
+  "v": 1
+}

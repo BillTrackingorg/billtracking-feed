@@ -1,0 +1,22 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "SOCI",
+      "name": "Standing Senate Committee on Social Affairs, Science and Technology"
+    }
+  ],
+  "lead": "Hon. Rosemary Moodie, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-05-28"
+  },
+  "status": {
+    "closed": true,
+    "how": "not_proceeded_with",
+    "on": "2026-10-30"
+  },
+  "v": 1
+}

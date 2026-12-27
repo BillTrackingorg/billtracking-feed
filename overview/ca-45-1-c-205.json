@@ -1,0 +1,13 @@
+{
+  "lead": "Jenny Kwan, Member of Parliament",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-06-10"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

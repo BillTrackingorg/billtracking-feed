@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "JUST",
+      "name": "Standing Committee on Justice and Human Rights"
+    }
+  ],
+  "lead": "Hon. Sean Fraser, Minister of Justice",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-10-27"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

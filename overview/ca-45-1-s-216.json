@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "TRCM",
+      "name": "Standing Senate Committee on Transport and Communications"
+    }
+  ],
+  "lead": "Hon. Jim Quinn, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-05-28"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

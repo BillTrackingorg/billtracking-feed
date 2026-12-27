@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "AEFA",
+      "name": "Standing Senate Committee on Foreign Affairs and International Trade"
+    }
+  ],
+  "lead": "Donna Dasko, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-05-28"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

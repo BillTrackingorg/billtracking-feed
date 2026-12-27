@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "SOCI",
+      "name": "Standing Senate Committee on Social Affairs, Science and Technology"
+    }
+  ],
+  "lead": "Mohamed-Iqbal Ravalia, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-09-23"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

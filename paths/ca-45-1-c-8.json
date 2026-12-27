@@ -1,0 +1,236 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2025-06-18",
+      "key": "1-b61bfeaf2bc94781",
+      "label": "Introduction and first reading (House)",
+      "list": "HouseBillStages",
+      "order": 0,
+      "qualified": "House",
+      "sittings": [
+        "18"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "date": "2025-09-26",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 1,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "30"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60121,
+      "date": "2025-10-03",
+      "key": "1-8ea2c452f1136a57",
+      "label": "Second reading and referral to committee (House)",
+      "list": "HouseBillStages",
+      "method_note": "On division",
+      "order": 2,
+      "qualified": "House",
+      "sittings": [
+        "33"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading and referral to committee",
+      "text_fr": "Deuxième lecture et renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2026-03-11",
+      "key": "1-a271c5c1bcd7d24c",
+      "label": "Committee report presented with amendments (House)",
+      "list": "HouseBillStages",
+      "order": 3,
+      "qualified": "House",
+      "sittings": [
+        "94"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented with amendments",
+      "text_fr": "Présentation du rapport de comité avec des amendements"
+    },
+    {
+      "code": 60285,
+      "date": "2026-03-26",
+      "key": "1-74ff9a50d073d21e",
+      "label": "Concurrence at report stage (House)",
+      "list": "HouseBillStages",
+      "order": 4,
+      "qualified": "House",
+      "sittings": [
+        "100"
+      ],
+      "spine": true,
+      "stage": 60032,
+      "text": "Concurrence at report stage",
+      "text_fr": "Adoption à l’étape du rapport"
+    },
+    {
+      "code": 60134,
+      "date": "2026-03-26",
+      "key": "1-8ee8c7c9a68d4038",
+      "label": "Third reading (House)",
+      "list": "HouseBillStages",
+      "method_note": "On division",
+      "order": 5,
+      "qualified": "House",
+      "sittings": [
+        "100"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "code": 60111,
+      "date": "2026-03-26",
+      "key": "1-57643739e2925ee2",
+      "label": "First reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 6,
+      "qualified": "Senate",
+      "sittings": [
+        "61"
+      ],
+      "spine": false,
+      "stage": 60029,
+      "text": "First reading",
+      "text_fr": "Première lecture"
+    },
+    {
+      "date": "2026-04-21",
+      "label": "Debate at second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 7,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "65"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60120,
+      "date": "2026-04-23",
+      "key": "1-a5c28cdc3784fe27",
+      "label": "Second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 8,
+      "qualified": "Senate",
+      "sittings": [
+        "67"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading",
+      "text_fr": "Deuxième lecture"
+    },
+    {
+      "code": 60123,
+      "date": "2026-04-23",
+      "key": "1-785e2c525fb1842c",
+      "label": "Referral to committee (Senate)",
+      "list": "SenateBillStages",
+      "order": 9,
+      "qualified": "Senate",
+      "sittings": [
+        "67"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Referral to committee",
+      "text_fr": "Renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2026-06-02",
+      "key": "1-2a4bd0ba62645065",
+      "label": "Committee report presented without amendment (Senate)",
+      "list": "SenateBillStages",
+      "order": 10,
+      "qualified": "Senate",
+      "sittings": [
+        "77"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented without amendment",
+      "text_fr": "Présentation du rapport de comité sans amendement"
+    },
+    {
+      "date": "2026-06-03",
+      "label": "Debate at third reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 11,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "78"
+      ],
+      "spine": false,
+      "stage": 60031,
+      "text": "Debate at third reading",
+      "text_fr": "Débat à l’étape de la troisième lecture"
+    },
+    {
+      "code": 60134,
+      "date": "2026-06-04",
+      "key": "1-2ad62242b0617f19",
+      "label": "Third reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 12,
+      "qualified": "Senate",
+      "sittings": [
+        "79"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "chapter": "S.C. 2026, c. 9",
+      "code": 60149,
+      "date": "2026-06-15",
+      "key": "1-d26307e1d01471fd",
+      "label": "Royal assent",
+      "list": "RoyalAssent",
+      "order": 13,
+      "sittings": [
+        "83"
+      ],
+      "spine": true,
+      "stage": 60050,
+      "text": "Royal assent",
+      "text_fr": "Sanction royale"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-c-8",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "C-8",
+  "slug": "45-1-c-8",
+  "v": 1
+}

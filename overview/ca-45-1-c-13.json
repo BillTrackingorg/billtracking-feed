@@ -1,0 +1,28 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "CIIT",
+      "name": "Standing Committee on International Trade"
+    },
+    {
+      "chamber": "Senate",
+      "code": "AEFA",
+      "name": "Standing Senate Committee on Foreign Affairs and International Trade"
+    }
+  ],
+  "law": "S.C. 2026, c. 7",
+  "lead": "Hon. Maninder Sidhu, Minister of International Trade",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-10-21"
+  },
+  "status": {
+    "closed": true,
+    "how": "law",
+    "on": "2026-05-06"
+  },
+  "v": 1
+}

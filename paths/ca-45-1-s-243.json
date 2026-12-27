@@ -1,0 +1,91 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2025-12-09",
+      "key": "1-b315997aaf83ba4a",
+      "label": "Introduction and first reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 0,
+      "qualified": "Senate",
+      "sittings": [
+        "43"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "date": "2026-02-05",
+      "label": "Debate at second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 1,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "48"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2026-02-24",
+      "label": "Debate at second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 2,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "52"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60120,
+      "date": "2026-03-26",
+      "key": "1-982dd2c7509af183",
+      "label": "Second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 3,
+      "qualified": "Senate",
+      "sittings": [
+        "61"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading",
+      "text_fr": "Deuxième lecture"
+    },
+    {
+      "code": 60123,
+      "date": "2026-03-26",
+      "key": "1-cb41e1ea4c90d81e",
+      "label": "Referral to committee (Senate)",
+      "list": "SenateBillStages",
+      "order": 4,
+      "qualified": "Senate",
+      "sittings": [
+        "61"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Referral to committee",
+      "text_fr": "Renvoi en comité"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-s-243",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "S-243",
+  "slug": "45-1-s-243",
+  "v": 1
+}

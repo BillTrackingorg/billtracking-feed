@@ -1,0 +1,25 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "AGRI",
+      "name": "Standing Committee on Agriculture and Agri-Food"
+    },
+    {
+      "chamber": "Senate",
+      "code": "AGFO",
+      "name": "Standing Senate Committee on Agriculture and Forestry"
+    }
+  ],
+  "lead": "Hon. Robert Black, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-06-10"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

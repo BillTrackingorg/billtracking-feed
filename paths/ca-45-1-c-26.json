@@ -1,0 +1,173 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2026-03-26",
+      "key": "1-ff260176595755dc",
+      "label": "Introduction and first reading (House)",
+      "list": "HouseBillStages",
+      "order": 0,
+      "qualified": "House",
+      "sittings": [
+        "100"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "date": "2026-06-16",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 1,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "137"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60121,
+      "date": "2026-06-17",
+      "key": "1-d78d31f24fe4ba55",
+      "label": "Second reading and referral to committee (House)",
+      "list": "HouseBillStages",
+      "order": 2,
+      "qualified": "House",
+      "sittings": [
+        "138"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "tally": "Yeas 191, Nays 129",
+      "text": "Second reading and referral to committee",
+      "text_fr": "Deuxième lecture et renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2026-06-17",
+      "key": "1-333949f0ca7e3ab9",
+      "label": "Committee report presented without an amendment (House)",
+      "list": "HouseBillStages",
+      "order": 3,
+      "qualified": "House",
+      "sittings": [
+        "138"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented without an amendment",
+      "text_fr": "Présentation du rapport de comité sans amendement"
+    },
+    {
+      "code": 60285,
+      "date": "2026-06-17",
+      "key": "1-d7e13df951af1f5e",
+      "label": "Concurrence at report stage (House)",
+      "list": "HouseBillStages",
+      "order": 4,
+      "qualified": "House",
+      "sittings": [
+        "138"
+      ],
+      "spine": true,
+      "stage": 60032,
+      "text": "Concurrence at report stage",
+      "text_fr": "Adoption à l’étape du rapport"
+    },
+    {
+      "code": 60134,
+      "date": "2026-06-17",
+      "key": "1-ff90120261ae6a42",
+      "label": "Third reading (House)",
+      "list": "HouseBillStages",
+      "order": 5,
+      "qualified": "House",
+      "sittings": [
+        "138"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "code": 60111,
+      "date": "2026-06-17",
+      "key": "1-9e45d34761927227",
+      "label": "First reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 6,
+      "qualified": "Senate",
+      "sittings": [
+        "85"
+      ],
+      "spine": false,
+      "stage": 60029,
+      "text": "First reading",
+      "text_fr": "Première lecture"
+    },
+    {
+      "code": 60120,
+      "date": "2026-06-17",
+      "key": "1-770d5f625d472627",
+      "label": "Second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 7,
+      "qualified": "Senate",
+      "sittings": [
+        "85"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading",
+      "text_fr": "Deuxième lecture"
+    },
+    {
+      "code": 60134,
+      "date": "2026-06-18",
+      "key": "1-1d2eaf989411d199",
+      "label": "Third reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 8,
+      "qualified": "Senate",
+      "sittings": [
+        "86"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "chapter": "S.C. 2026, c. 21",
+      "code": 60149,
+      "date": "2026-06-18",
+      "key": "1-993893f1ecdf6851",
+      "label": "Royal assent",
+      "list": "RoyalAssent",
+      "order": 9,
+      "sittings": [
+        "86"
+      ],
+      "spine": true,
+      "stage": 60050,
+      "text": "Royal assent",
+      "text_fr": "Sanction royale"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-c-26",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "C-26",
+  "slug": "45-1-c-26",
+  "v": 1
+}

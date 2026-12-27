@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "SECU",
+      "name": "Standing Committee on Public Safety and National Security"
+    }
+  ],
+  "lead": "Dane Lloyd, Member of Parliament",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-09-22"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

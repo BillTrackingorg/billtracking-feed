@@ -1,0 +1,109 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2025-09-25",
+      "key": "1-117b598acab70380",
+      "label": "Introduction and first reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 0,
+      "qualified": "Senate",
+      "sittings": [
+        "19"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "code": 60120,
+      "date": "2026-05-26",
+      "key": "1-b9d1fb91d68bc757",
+      "label": "Second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 1,
+      "qualified": "Senate",
+      "sittings": [
+        "74"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading",
+      "text_fr": "Deuxième lecture"
+    },
+    {
+      "code": 60123,
+      "date": "2026-05-26",
+      "key": "1-86af7b9633fb5743",
+      "label": "Referral to committee (Senate)",
+      "list": "SenateBillStages",
+      "order": 2,
+      "qualified": "Senate",
+      "sittings": [
+        "74"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Referral to committee",
+      "text_fr": "Renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2026-11-25",
+      "key": "1-96d7aa7707e1ded5",
+      "label": "Committee report presented with an amendment (Senate)",
+      "list": "SenateBillStages",
+      "order": 3,
+      "qualified": "Senate",
+      "sittings": [
+        "106"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented with an amendment",
+      "text_fr": "Présentation du rapport de comité avec un amendement"
+    },
+    {
+      "code": 60130,
+      "date": "2026-12-01",
+      "key": "1-8b7ca140c4ba907e",
+      "label": "Committee report adopted (Senate)",
+      "list": "SenateBillStages",
+      "order": 4,
+      "qualified": "Senate",
+      "sittings": [
+        "108"
+      ],
+      "spine": true,
+      "stage": 60032,
+      "text": "Committee report adopted",
+      "text_fr": "Adoption du rapport de comité"
+    },
+    {
+      "code": 60134,
+      "date": "2026-12-03",
+      "key": "1-ad346c7668c47acb",
+      "label": "Third reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 5,
+      "qualified": "Senate",
+      "sittings": [
+        "110"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-s-235",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "S-235",
+  "slug": "45-1-s-235",
+  "v": 1
+}

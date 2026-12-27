@@ -1,0 +1,25 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "ENVI",
+      "name": "Standing Committee on Environment and Sustainable Development"
+    },
+    {
+      "chamber": "Senate",
+      "code": "ENEV",
+      "name": "Standing Senate Committee on Energy, the Environment and Natural Resources"
+    }
+  ],
+  "lead": "Tatiana Auguste, Member of Parliament",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-09-22"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

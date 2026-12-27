@@ -1,0 +1,25 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "HESA",
+      "name": "Standing Committee on Health"
+    },
+    {
+      "chamber": "Senate",
+      "code": "SOCI",
+      "name": "Standing Senate Committee on Social Affairs, Science and Technology"
+    }
+  ],
+  "lead": "Hon. Pierre Moreau, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-02-04"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

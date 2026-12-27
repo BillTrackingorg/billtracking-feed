@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "SOCI",
+      "name": "Standing Senate Committee on Social Affairs, Science and Technology"
+    }
+  ],
+  "lead": "Hon. Paulette Senior, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-05-26"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

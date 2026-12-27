@@ -1,0 +1,25 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "INDU",
+      "name": "Standing Committee on Industry and Technology"
+    },
+    {
+      "chamber": "Senate",
+      "code": "BANC",
+      "name": "Standing Senate Committee on Banking, Commerce and the Economy"
+    }
+  ],
+  "lead": "Hon. Pierre Moreau, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-10-28"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

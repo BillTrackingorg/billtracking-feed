@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "FINA",
+      "name": "Standing Committee on Finance"
+    }
+  ],
+  "lead": "Hon. Percy E. Downe, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-05-28"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

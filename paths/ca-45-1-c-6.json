@@ -1,0 +1,159 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60111,
+      "date": "2025-06-17",
+      "key": "1-aadcb6615528b6c9",
+      "label": "First reading (House)",
+      "list": "HouseBillStages",
+      "order": 0,
+      "qualified": "House",
+      "sittings": [
+        "17"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "First reading",
+      "text_fr": "Première lecture"
+    },
+    {
+      "code": 60121,
+      "date": "2025-06-17",
+      "key": "1-8495c7c7c9cc802d",
+      "label": "Second reading and referral to committee (House)",
+      "list": "HouseBillStages",
+      "order": 1,
+      "qualified": "House",
+      "sittings": [
+        "17"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "tally": "Yeas 194, Nays 141",
+      "text": "Second reading and referral to committee",
+      "text_fr": "Deuxième lecture et renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2025-06-17",
+      "key": "1-0908be5f679811e0",
+      "label": "Committee report presented without an amendment (House)",
+      "list": "HouseBillStages",
+      "order": 2,
+      "qualified": "House",
+      "sittings": [
+        "17"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented without an amendment",
+      "text_fr": "Présentation du rapport de comité sans amendement"
+    },
+    {
+      "code": 60285,
+      "date": "2025-06-17",
+      "key": "1-c692126dbe9f314d",
+      "label": "Concurrence at report stage (House)",
+      "list": "HouseBillStages",
+      "order": 3,
+      "qualified": "House",
+      "sittings": [
+        "17"
+      ],
+      "spine": true,
+      "stage": 60032,
+      "text": "Concurrence at report stage",
+      "text_fr": "Adoption à l’étape du rapport"
+    },
+    {
+      "code": 60134,
+      "date": "2025-06-17",
+      "key": "1-47474c95293d55eb",
+      "label": "Third reading (House)",
+      "list": "HouseBillStages",
+      "order": 4,
+      "qualified": "House",
+      "sittings": [
+        "17"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "tally": "Yeas 194, Nays 141",
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "code": 60111,
+      "date": "2025-06-18",
+      "key": "1-04ebe61279447e11",
+      "label": "First reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 5,
+      "qualified": "Senate",
+      "sittings": [
+        "13"
+      ],
+      "spine": false,
+      "stage": 60029,
+      "text": "First reading",
+      "text_fr": "Première lecture"
+    },
+    {
+      "code": 60120,
+      "date": "2025-06-25",
+      "key": "1-0daa3dd544b63ffc",
+      "label": "Second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 6,
+      "qualified": "Senate",
+      "sittings": [
+        "15"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading",
+      "text_fr": "Deuxième lecture"
+    },
+    {
+      "code": 60134,
+      "date": "2025-06-26",
+      "key": "1-f3bc729a5c112b89",
+      "label": "Third reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 7,
+      "qualified": "Senate",
+      "sittings": [
+        "16"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "chapter": "S.C. 2025, c. 3",
+      "code": 60149,
+      "date": "2025-06-26",
+      "key": "1-bfc95ce5d7361554",
+      "label": "Royal assent",
+      "list": "RoyalAssent",
+      "order": 8,
+      "sittings": [
+        "16"
+      ],
+      "spine": true,
+      "stage": 60050,
+      "text": "Royal assent",
+      "text_fr": "Sanction royale"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-c-6",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "C-6",
+  "slug": "45-1-c-6",
+  "v": 1
+}

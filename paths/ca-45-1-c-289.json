@@ -1,0 +1,29 @@
+{
+  "built_at": "2026-12-26T05:20:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2026-06-17",
+      "key": "1-e57dbbc92f3cd1b7",
+      "label": "Introduction and first reading (House)",
+      "list": "HouseBillStages",
+      "order": 0,
+      "qualified": "House",
+      "sittings": [
+        "138"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-c-289",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "C-289",
+  "slug": "45-1-c-289",
+  "v": 1
+}

@@ -1,0 +1,13 @@
+{
+  "lead": "Dan Albas, Member of Parliament",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-11-27"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

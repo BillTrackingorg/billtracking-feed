@@ -1,0 +1,45 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2026-04-27",
+      "key": "1-ecb6f5dab9f7b611",
+      "label": "Introduction and first reading (House)",
+      "list": "HouseBillStages",
+      "order": 0,
+      "qualified": "House",
+      "sittings": [
+        "111"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "code": 60121,
+      "date": "2026-06-18",
+      "key": "1-66d914402db70a20",
+      "label": "Second reading and referral to committee (House)",
+      "list": "HouseBillStages",
+      "order": 1,
+      "qualified": "House",
+      "sittings": [
+        "139"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading and referral to committee",
+      "text_fr": "Deuxième lecture et renvoi en comité"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-c-29",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "C-29",
+  "slug": "45-1-c-29",
+  "v": 1
+}

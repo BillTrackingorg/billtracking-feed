@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "INAN",
+      "name": "Standing Committee on Indigenous and Northern Affairs"
+    }
+  ],
+  "lead": "Hon. Mandy Gull-Masty, Minister of Indigenous Services",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-06-16"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

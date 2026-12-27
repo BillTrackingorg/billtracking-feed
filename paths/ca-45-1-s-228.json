@@ -1,0 +1,247 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2025-06-05",
+      "key": "1-f472a202cb7cf5d4",
+      "label": "Introduction and first reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 0,
+      "qualified": "Senate",
+      "sittings": [
+        "7"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "date": "2025-06-10",
+      "label": "Debate at second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 1,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "8"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60120,
+      "date": "2025-06-16",
+      "key": "1-aff24b76a26d926e",
+      "label": "Second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 2,
+      "qualified": "Senate",
+      "sittings": [
+        "11"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading",
+      "text_fr": "Deuxième lecture"
+    },
+    {
+      "code": 60123,
+      "date": "2025-06-16",
+      "key": "1-c4ed03b3099effc8",
+      "label": "Referral to committee (Senate)",
+      "list": "SenateBillStages",
+      "order": 3,
+      "qualified": "Senate",
+      "sittings": [
+        "11"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Referral to committee",
+      "text_fr": "Renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2025-09-25",
+      "key": "1-5073fcd62b0fb853",
+      "label": "Committee report presented without amendment (Senate)",
+      "list": "SenateBillStages",
+      "order": 4,
+      "qualified": "Senate",
+      "sittings": [
+        "19"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented without amendment",
+      "text_fr": "Présentation du rapport de comité sans amendement"
+    },
+    {
+      "date": "2025-10-01",
+      "label": "Debate at third reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 5,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "20"
+      ],
+      "spine": false,
+      "stage": 60031,
+      "text": "Debate at third reading",
+      "text_fr": "Débat à l’étape de la troisième lecture"
+    },
+    {
+      "code": 60134,
+      "date": "2025-10-02",
+      "key": "1-5389752b7ba162d7",
+      "label": "Third reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 6,
+      "qualified": "Senate",
+      "sittings": [
+        "21"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "code": 60111,
+      "date": "2025-11-18",
+      "key": "1-ff641932b792abc9",
+      "label": "First reading (House)",
+      "list": "HouseBillStages",
+      "order": 7,
+      "qualified": "House",
+      "sittings": [
+        "55"
+      ],
+      "spine": false,
+      "stage": 60029,
+      "text": "First reading",
+      "text_fr": "Première lecture"
+    },
+    {
+      "code": 60112,
+      "date": "2025-11-18",
+      "key": "1-1c6c56603fb256a6",
+      "label": "Placed in the Order of Precedence (House)",
+      "list": "HouseBillStages",
+      "order": 8,
+      "qualified": "House",
+      "spine": true,
+      "stage": 60030,
+      "text": "Placed in the Order of Precedence",
+      "text_fr": "Ajouté à l'Ordre de priorité"
+    },
+    {
+      "code": 60121,
+      "date": "2026-02-26",
+      "key": "1-068c6ee4091b274a",
+      "label": "Second reading and referral to committee (House)",
+      "list": "HouseBillStages",
+      "order": 9,
+      "qualified": "House",
+      "sittings": [
+        "90"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading and referral to committee",
+      "text_fr": "Deuxième lecture et renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2026-04-15",
+      "key": "1-2466b1a24076348c",
+      "label": "Committee report presented without an amendment (House)",
+      "list": "HouseBillStages",
+      "order": 10,
+      "qualified": "House",
+      "sittings": [
+        "103"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented without an amendment",
+      "text_fr": "Présentation du rapport de comité sans amendement"
+    },
+    {
+      "code": 60285,
+      "date": "2026-05-04",
+      "key": "1-7026bb08b667bee3",
+      "label": "Concurrence at report stage (House)",
+      "list": "HouseBillStages",
+      "order": 11,
+      "qualified": "House",
+      "sittings": [
+        "116"
+      ],
+      "spine": true,
+      "stage": 60032,
+      "text": "Concurrence at report stage",
+      "text_fr": "Adoption à l’étape du rapport"
+    },
+    {
+      "date": "2026-05-04",
+      "label": "Debate at third reading (House)",
+      "list": "HouseBillStages",
+      "order": 12,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "116"
+      ],
+      "spine": false,
+      "stage": 60031,
+      "text": "Debate at third reading",
+      "text_fr": "Débat à l’étape de la troisième lecture"
+    },
+    {
+      "code": 60134,
+      "date": "2026-06-08",
+      "key": "1-401af7e9cb4d77cd",
+      "label": "Third reading (House)",
+      "list": "HouseBillStages",
+      "order": 13,
+      "qualified": "House",
+      "sittings": [
+        "131"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "chapter": "S.C. 2026, c. 10",
+      "code": 60149,
+      "date": "2026-06-15",
+      "key": "1-6359408dafbe2e6f",
+      "label": "Royal assent",
+      "list": "RoyalAssent",
+      "order": 14,
+      "sittings": [
+        "83"
+      ],
+      "spine": true,
+      "stage": 60050,
+      "text": "Royal assent",
+      "text_fr": "Sanction royale"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-s-228",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "S-228",
+  "slug": "45-1-s-228",
+  "v": 1
+}

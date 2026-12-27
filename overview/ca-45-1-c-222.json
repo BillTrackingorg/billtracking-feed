@@ -1,0 +1,28 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "HUMA",
+      "name": "Standing Committee on Human Resources, Skills and Social Development and the Status of Persons with Disabilities"
+    },
+    {
+      "chamber": "Senate",
+      "code": "SOCI",
+      "name": "Standing Senate Committee on Social Affairs, Science and Technology"
+    }
+  ],
+  "law": "S.C. 2026, c. 32",
+  "lead": "Hon. Terry Beech, Member of Parliament",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-09-18"
+  },
+  "status": {
+    "closed": true,
+    "how": "law",
+    "on": "2026-12-16"
+  },
+  "v": 1
+}

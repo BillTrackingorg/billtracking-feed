@@ -1,0 +1,23 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "TRAN",
+      "name": "Standing Committee on Transport, Infrastructure and Communities"
+    }
+  ],
+  "law": "S.C. 2025, c. 2",
+  "lead": "Hon. Dominic LeBlanc, President of the King’s Privy Council for Canada and Minister responsible for Canada-U.S. Trade, Intergovernmental Affairs, Internal Trade, and One Canadian Economy",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-06-06"
+  },
+  "status": {
+    "closed": true,
+    "how": "law",
+    "on": "2025-06-26"
+  },
+  "v": 1
+}

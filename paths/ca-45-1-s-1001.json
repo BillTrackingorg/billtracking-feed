@@ -1,0 +1,217 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2025-06-03",
+      "key": "1-38001b1e2a05bfa6",
+      "label": "Introduction and first reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 0,
+      "qualified": "Senate",
+      "sittings": [
+        "5"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "date": "2025-06-10",
+      "label": "Debate at second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 1,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "8"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60120,
+      "date": "2025-06-11",
+      "key": "1-b0305044193fc2d4",
+      "label": "Second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 2,
+      "qualified": "Senate",
+      "sittings": [
+        "9"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading",
+      "text_fr": "Deuxième lecture"
+    },
+    {
+      "code": 60123,
+      "date": "2025-06-11",
+      "key": "1-baaf94bd7325cb02",
+      "label": "Referral to committee (Senate)",
+      "list": "SenateBillStages",
+      "order": 3,
+      "qualified": "Senate",
+      "sittings": [
+        "9"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Referral to committee",
+      "text_fr": "Renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2025-09-25",
+      "key": "1-53bec9e394e09bef",
+      "label": "Committee report presented without amendment (Senate)",
+      "list": "SenateBillStages",
+      "order": 4,
+      "qualified": "Senate",
+      "sittings": [
+        "19"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented without amendment",
+      "text_fr": "Présentation du rapport de comité sans amendement"
+    },
+    {
+      "code": 60134,
+      "date": "2025-10-02",
+      "key": "1-766e897c9548bb7a",
+      "label": "Third reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 5,
+      "qualified": "Senate",
+      "sittings": [
+        "21"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "code": 60111,
+      "date": "2025-10-02",
+      "key": "1-d784ca573c72ca48",
+      "label": "First reading (House)",
+      "list": "HouseBillStages",
+      "order": 6,
+      "qualified": "House",
+      "sittings": [
+        "32"
+      ],
+      "spine": false,
+      "stage": 60029,
+      "text": "First reading",
+      "text_fr": "Première lecture"
+    },
+    {
+      "code": 60112,
+      "date": "2025-10-02",
+      "key": "1-464af69d33911b22",
+      "label": "Placed in the Order of Precedence (House)",
+      "list": "HouseBillStages",
+      "order": 7,
+      "qualified": "House",
+      "spine": true,
+      "stage": 60030,
+      "text": "Placed in the Order of Precedence",
+      "text_fr": "Ajouté à l'Ordre de priorité"
+    },
+    {
+      "code": 60121,
+      "date": "2025-10-22",
+      "key": "1-ee3e2a00fbe4888c",
+      "label": "Second reading and referral to committee (House)",
+      "list": "HouseBillStages",
+      "order": 8,
+      "qualified": "House",
+      "sittings": [
+        "41"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading and referral to committee",
+      "text_fr": "Deuxième lecture et renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2025-10-22",
+      "key": "1-9e262b6e7d015121",
+      "label": "Committee report presented without an amendment (House)",
+      "list": "HouseBillStages",
+      "order": 9,
+      "qualified": "House",
+      "sittings": [
+        "41"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented without an amendment",
+      "text_fr": "Présentation du rapport de comité sans amendement"
+    },
+    {
+      "code": 60285,
+      "date": "2025-10-22",
+      "key": "1-1822964efec69629",
+      "label": "Concurrence at report stage (House)",
+      "list": "HouseBillStages",
+      "order": 10,
+      "qualified": "House",
+      "sittings": [
+        "41"
+      ],
+      "spine": true,
+      "stage": 60032,
+      "text": "Concurrence at report stage",
+      "text_fr": "Adoption à l’étape du rapport"
+    },
+    {
+      "code": 60134,
+      "date": "2025-10-22",
+      "key": "1-4ec3a705152c841c",
+      "label": "Third reading (House)",
+      "list": "HouseBillStages",
+      "order": 11,
+      "qualified": "House",
+      "sittings": [
+        "41"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "chapter": "S.C. 2025, c. 7",
+      "code": 60149,
+      "date": "2025-11-20",
+      "key": "1-a91c56db8e01f1fa",
+      "label": "Royal assent",
+      "list": "RoyalAssent",
+      "order": 12,
+      "sittings": [
+        "36"
+      ],
+      "spine": true,
+      "stage": 60050,
+      "text": "Royal assent",
+      "text_fr": "Sanction royale"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-s-1001",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "S-1001",
+  "slug": "45-1-s-1001",
+  "v": 1
+}

@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "TRAN",
+      "name": "Standing Committee on Transport, Infrastructure and Communities"
+    }
+  ],
+  "lead": "Hon. Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-04-21"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

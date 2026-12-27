@@ -1,0 +1,28 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "JUST",
+      "name": "Standing Committee on Justice and Human Rights"
+    },
+    {
+      "chamber": "Senate",
+      "code": "RIDR",
+      "name": "Standing Senate Committee on Human Rights"
+    }
+  ],
+  "law": "S.C. 2026, c. 15",
+  "lead": "Hon. Sean Fraser, Minister of Justice",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-09-19"
+  },
+  "status": {
+    "closed": true,
+    "how": "law",
+    "on": "2026-06-18"
+  },
+  "v": 1
+}

@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "LCJC",
+      "name": "Standing Senate Committee on Legal and Constitutional Affairs"
+    }
+  ],
+  "lead": "Hon. Mary Jane McCallum, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-06-03"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

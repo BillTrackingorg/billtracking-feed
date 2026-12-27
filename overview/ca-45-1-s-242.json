@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "FEWO",
+      "name": "Standing Committee on the Status of Women"
+    }
+  ],
+  "lead": "Hon. Fabian Manning, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-12-02"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

@@ -1,0 +1,28 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "INAN",
+      "name": "Standing Committee on Indigenous and Northern Affairs"
+    },
+    {
+      "chamber": "Senate",
+      "code": "APPA",
+      "name": "Standing Senate Committee on Indigenous Peoples"
+    }
+  ],
+  "law": "S.C. 2026, c. 27",
+  "lead": "Hon. Rebecca Alty, Minister of Crown-Indigenous Relations",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-09-25"
+  },
+  "status": {
+    "closed": true,
+    "how": "law",
+    "on": "2026-11-19"
+  },
+  "v": 1
+}

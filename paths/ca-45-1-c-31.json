@@ -1,0 +1,393 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2026-05-06",
+      "key": "1-24b871cca01e3baf",
+      "label": "Introduction and first reading (House)",
+      "list": "HouseBillStages",
+      "order": 0,
+      "qualified": "House",
+      "sittings": [
+        "118"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "date": "2026-05-27",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 1,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "123"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2026-05-29",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 2,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "125"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2026-06-01",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 3,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "126"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60121,
+      "date": "2026-06-03",
+      "key": "1-030818d720b8b890",
+      "label": "Second reading and referral to committee (House)",
+      "list": "HouseBillStages",
+      "order": 4,
+      "qualified": "House",
+      "sittings": [
+        "128"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading and referral to committee",
+      "text_fr": "Deuxième lecture et renvoi en comité"
+    },
+    {
+      "date": "2026-06-03",
+      "label": "2nd reading and referral to committee - Part 4, Division 17 (that is Clauses 339 to 364) (House)",
+      "list": "HouseBillStages",
+      "order": 5,
+      "qualified": "House",
+      "row": "decision",
+      "spine": false,
+      "stage": 60030,
+      "tally": "Yeas 177, Nays 158",
+      "text": "2nd reading and referral to committee - Part 4, Division 17 (that is Clauses 339 to 364)",
+      "text_fr": "2e lecture et renvoi en comité - partie 4, section 17 (soit les articles 339 à 364)"
+    },
+    {
+      "date": "2026-06-03",
+      "label": "2nd reading and referral to committee - all remaining provisions of the bill (House)",
+      "list": "HouseBillStages",
+      "order": 6,
+      "qualified": "House",
+      "row": "decision",
+      "spine": false,
+      "stage": 60030,
+      "tally": "Yeas 170, Nays 165",
+      "text": "2nd reading and referral to committee - all remaining provisions of the bill",
+      "text_fr": "2e lecture et renvoi en comité - toutes les autres dispositions du projet de loi"
+    },
+    {
+      "code": 60109,
+      "date": "2026-06-10",
+      "key": "1-19e560e457592141",
+      "label": "Pre-study of House bill (Senate)",
+      "list": "SenateBillStages",
+      "order": 7,
+      "qualified": "Senate",
+      "sittings": [
+        "81"
+      ],
+      "spine": true,
+      "stage": 60038,
+      "text": "Pre-study of House bill",
+      "text_fr": "Étude préalable d’un projet de loi émanant de la Chambre des communes"
+    },
+    {
+      "code": 60124,
+      "date": "2026-10-30",
+      "key": "1-ce627ebb95a7fbd2",
+      "label": "Committee report presented with amendments (House)",
+      "list": "HouseBillStages",
+      "order": 8,
+      "qualified": "House",
+      "sittings": [
+        "159"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented with amendments",
+      "text_fr": "Présentation du rapport de comité avec des amendements"
+    },
+    {
+      "date": "2026-11-03",
+      "label": "Debate at report stage (House)",
+      "list": "HouseBillStages",
+      "order": 9,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "161"
+      ],
+      "spine": false,
+      "stage": 60032,
+      "text": "Debate at report stage",
+      "text_fr": "Débat à l’étape du rapport"
+    },
+    {
+      "date": "2026-11-04",
+      "label": "Debate at report stage (House)",
+      "list": "HouseBillStages",
+      "order": 10,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "162"
+      ],
+      "spine": false,
+      "stage": 60032,
+      "text": "Debate at report stage",
+      "text_fr": "Débat à l’étape du rapport"
+    },
+    {
+      "date": "2026-11-23",
+      "label": "Debate at report stage (House)",
+      "list": "HouseBillStages",
+      "order": 11,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "170"
+      ],
+      "spine": false,
+      "stage": 60032,
+      "text": "Debate at report stage",
+      "text_fr": "Débat à l’étape du rapport"
+    },
+    {
+      "code": 60285,
+      "date": "2026-11-24",
+      "key": "1-8799c3610a744a3f",
+      "label": "Concurrence at report stage (House)",
+      "list": "HouseBillStages",
+      "order": 12,
+      "qualified": "House",
+      "sittings": [
+        "171"
+      ],
+      "spine": true,
+      "stage": 60032,
+      "text": "Concurrence at report stage",
+      "text_fr": "Adoption à l’étape du rapport"
+    },
+    {
+      "date": "2026-11-26",
+      "label": "Debate at third reading (House)",
+      "list": "HouseBillStages",
+      "order": 13,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "173"
+      ],
+      "spine": false,
+      "stage": 60031,
+      "text": "Debate at third reading",
+      "text_fr": "Débat à l’étape de la troisième lecture"
+    },
+    {
+      "code": 60134,
+      "date": "2026-11-30",
+      "key": "1-f59f3a790f8af123",
+      "label": "Third reading (House)",
+      "list": "HouseBillStages",
+      "order": 14,
+      "qualified": "House",
+      "sittings": [
+        "175"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "date": "2026-11-30",
+      "label": "3rd reading - Part 4, Division 17 (that is Clauses 339 to 364) (House)",
+      "list": "HouseBillStages",
+      "order": 15,
+      "qualified": "House",
+      "row": "decision",
+      "spine": false,
+      "stage": 60031,
+      "tally": "Yeas 167, Nays 155",
+      "text": "3rd reading - Part 4, Division 17 (that is Clauses 339 to 364)",
+      "text_fr": "3e lecture - partie 4, section 17 (soit les articles 339 à 364)"
+    },
+    {
+      "date": "2026-11-30",
+      "label": "3rd reading - all remaining provisions of the bill (House)",
+      "list": "HouseBillStages",
+      "order": 16,
+      "qualified": "House",
+      "row": "decision",
+      "spine": false,
+      "stage": 60031,
+      "tally": "Yeas 168, Nays 153",
+      "text": "3rd reading - all remaining provisions of the bill",
+      "text_fr": "3e lecture -  toutes les autres dispositions du projet de loi"
+    },
+    {
+      "code": 60111,
+      "date": "2026-12-01",
+      "key": "1-105f30fe637e9e74",
+      "label": "First reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 17,
+      "qualified": "Senate",
+      "sittings": [
+        "108"
+      ],
+      "spine": false,
+      "stage": 60029,
+      "text": "First reading",
+      "text_fr": "Première lecture"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "Debate at second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 18,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "108"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 90362,
+      "date": "2026-12-02",
+      "key": "1-1eaf14851077dbc8",
+      "label": "Pre-Study of Commons Bill Completed (Senate)",
+      "list": "SenateBillStages",
+      "order": 19,
+      "qualified": "Senate",
+      "sittings": [
+        "109"
+      ],
+      "spine": true,
+      "stage": 60038,
+      "text": "Pre-Study of Commons Bill Completed",
+      "text_fr": "Étude préalable d’un projet de loi émanant de la Chambre des communes complétée"
+    },
+    {
+      "code": 60120,
+      "date": "2026-12-02",
+      "key": "1-6cd6a64cb0162d3b",
+      "label": "Second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 20,
+      "qualified": "Senate",
+      "sittings": [
+        "109"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading",
+      "text_fr": "Deuxième lecture"
+    },
+    {
+      "code": 60123,
+      "date": "2026-12-02",
+      "key": "1-06eb397fbd6ccdb5",
+      "label": "Referral to committee (Senate)",
+      "list": "SenateBillStages",
+      "order": 21,
+      "qualified": "Senate",
+      "sittings": [
+        "109"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Referral to committee",
+      "text_fr": "Renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2026-12-09",
+      "key": "1-132e516f07c3af8f",
+      "label": "Committee report presented without amendment (Senate)",
+      "list": "SenateBillStages",
+      "order": 22,
+      "qualified": "Senate",
+      "sittings": [
+        "112"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented without amendment",
+      "text_fr": "Présentation du rapport de comité sans amendement"
+    },
+    {
+      "code": 60134,
+      "date": "2026-12-09",
+      "key": "1-d5fd470b26e4ab7b",
+      "label": "Third reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 23,
+      "qualified": "Senate",
+      "sittings": [
+        "112"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "chapter": "S.C. 2026, c. 33",
+      "code": 60149,
+      "date": "2026-12-16",
+      "key": "1-4e17d9482484d106",
+      "label": "Royal assent",
+      "list": "RoyalAssent",
+      "order": 24,
+      "sittings": [
+        "116"
+      ],
+      "spine": true,
+      "stage": 60050,
+      "text": "Royal assent",
+      "text_fr": "Sanction royale"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-c-31",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "C-31",
+  "slug": "45-1-c-31",
+  "v": 1
+}

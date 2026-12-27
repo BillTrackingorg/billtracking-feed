@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "AGRI",
+      "name": "Standing Committee on Agriculture and Agri-Food"
+    }
+  ],
+  "lead": "Gurbux Saini, Member of Parliament",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-09-18"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

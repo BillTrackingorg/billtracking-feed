@@ -1,0 +1,28 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "FAAE",
+      "name": "Standing Committee on Foreign Affairs and International Development"
+    },
+    {
+      "chamber": "Senate",
+      "code": "AEFA",
+      "name": "Standing Senate Committee on Foreign Affairs and International Trade"
+    }
+  ],
+  "law": "S.C. 2026, c. 28",
+  "lead": "James Bezan, Member of Parliament",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-09-16"
+  },
+  "status": {
+    "closed": true,
+    "how": "law",
+    "on": "2026-12-16"
+  },
+  "v": 1
+}

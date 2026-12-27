@@ -1,0 +1,13 @@
+{
+  "lead": "Dan Mazier, Member of Parliament",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-03-26"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

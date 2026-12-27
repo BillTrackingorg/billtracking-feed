@@ -1,0 +1,15 @@
+{
+  "lead": "Marilou McPhedran, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-05-29"
+  },
+  "status": {
+    "closed": true,
+    "how": "defeated",
+    "on": "2026-04-21"
+  },
+  "v": 1
+}

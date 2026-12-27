@@ -1,0 +1,366 @@
+{
+  "built_at": "2026-12-27T01:40:19Z",
+  "entries": [
+    {
+      "code": 60110,
+      "date": "2025-10-23",
+      "key": "1-565e13d00f59db78",
+      "label": "Introduction and first reading (House)",
+      "list": "HouseBillStages",
+      "order": 0,
+      "qualified": "House",
+      "sittings": [
+        "42"
+      ],
+      "spine": true,
+      "stage": 60029,
+      "text": "Introduction and first reading",
+      "text_fr": "Dépôt et première lecture"
+    },
+    {
+      "date": "2025-10-29",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 1,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "46"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2025-10-30",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 2,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "47"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2025-11-03",
+      "label": "Debate at second reading (House)",
+      "list": "HouseBillStages",
+      "order": 3,
+      "qualified": "House",
+      "row": "sitting",
+      "sittings": [
+        "49"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60121,
+      "date": "2025-11-18",
+      "key": "1-111b1f91ac69baa4",
+      "label": "Second reading and referral to committee (House)",
+      "list": "HouseBillStages",
+      "method_note": "On division",
+      "order": 4,
+      "qualified": "House",
+      "sittings": [
+        "55"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading and referral to committee",
+      "text_fr": "Deuxième lecture et renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2026-02-09",
+      "key": "1-57c10e291b8b670a",
+      "label": "Committee report presented with amendments (House)",
+      "list": "HouseBillStages",
+      "order": 5,
+      "qualified": "House",
+      "sittings": [
+        "82"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented with amendments",
+      "text_fr": "Présentation du rapport de comité avec des amendements"
+    },
+    {
+      "code": 60285,
+      "date": "2026-02-13",
+      "key": "1-12a44f681e7111ab",
+      "label": "Concurrence at report stage (House)",
+      "list": "HouseBillStages",
+      "order": 6,
+      "qualified": "House",
+      "sittings": [
+        "86"
+      ],
+      "spine": true,
+      "stage": 60032,
+      "text": "Concurrence at report stage",
+      "text_fr": "Adoption à l’étape du rapport"
+    },
+    {
+      "code": 60134,
+      "date": "2026-02-13",
+      "key": "1-28b1a5bfdaf69d2f",
+      "label": "Third reading (House)",
+      "list": "HouseBillStages",
+      "method_note": "On division",
+      "order": 7,
+      "qualified": "House",
+      "sittings": [
+        "86"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "code": 60111,
+      "date": "2026-02-24",
+      "key": "1-76b1107188912518",
+      "label": "First reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 8,
+      "qualified": "Senate",
+      "sittings": [
+        "52"
+      ],
+      "spine": false,
+      "stage": 60029,
+      "text": "First reading",
+      "text_fr": "Première lecture"
+    },
+    {
+      "date": "2026-03-09",
+      "label": "Debate at second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 9,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "55"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "date": "2026-03-11",
+      "label": "Debate at second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 10,
+      "qualified": "Senate",
+      "row": "sitting",
+      "sittings": [
+        "57"
+      ],
+      "spine": false,
+      "stage": 60030,
+      "text": "Debate at second reading",
+      "text_fr": "Débat à l’étape de la deuxième lecture"
+    },
+    {
+      "code": 60120,
+      "date": "2026-03-12",
+      "key": "1-443359345f7a1e6c",
+      "label": "Second reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 11,
+      "qualified": "Senate",
+      "sittings": [
+        "58"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Second reading",
+      "text_fr": "Deuxième lecture"
+    },
+    {
+      "code": 60123,
+      "date": "2026-03-12",
+      "key": "1-4aa2889e829e0a2d",
+      "label": "Referral to committee (Senate)",
+      "list": "SenateBillStages",
+      "order": 12,
+      "qualified": "Senate",
+      "sittings": [
+        "58"
+      ],
+      "spine": true,
+      "stage": 60030,
+      "text": "Referral to committee",
+      "text_fr": "Renvoi en comité"
+    },
+    {
+      "code": 60124,
+      "date": "2026-05-26",
+      "key": "1-fd50f1e1cb2736bd",
+      "label": "Committee report presented with amendments (Senate)",
+      "list": "SenateBillStages",
+      "order": 13,
+      "qualified": "Senate",
+      "sittings": [
+        "74"
+      ],
+      "spine": true,
+      "stage": 60049,
+      "text": "Committee report presented with amendments",
+      "text_fr": "Présentation du rapport de comité avec des amendements"
+    },
+    {
+      "code": 60130,
+      "date": "2026-05-27",
+      "key": "1-27deda54df325fcf",
+      "label": "Committee report adopted (Senate)",
+      "list": "SenateBillStages",
+      "order": 14,
+      "qualified": "Senate",
+      "sittings": [
+        "75"
+      ],
+      "spine": true,
+      "stage": 60032,
+      "text": "Committee report adopted",
+      "text_fr": "Adoption du rapport de comité"
+    },
+    {
+      "code": 60134,
+      "date": "2026-05-28",
+      "key": "1-96e9833794d075da",
+      "label": "Third reading (Senate)",
+      "list": "SenateBillStages",
+      "order": 15,
+      "qualified": "Senate",
+      "sittings": [
+        "76"
+      ],
+      "spine": true,
+      "stage": 60031,
+      "text": "Third reading",
+      "text_fr": "Troisième lecture"
+    },
+    {
+      "chamber_org": 2,
+      "date": "2026-05-28",
+      "key": "1-bd2d8fccd21d2206",
+      "label": "Message sent to the House of Commons (Senate)",
+      "list": "InterChamberMessages",
+      "order": 16,
+      "qualified": "Senate",
+      "spine": false,
+      "text": "Message sent to the House of Commons",
+      "text_fr": "Message envoyé à la Chambre des communes"
+    },
+    {
+      "chamber_org": 1,
+      "date": "2026-06-10",
+      "key": "1-10fc0d41f80c0938",
+      "label": "Consideration of Senate amendments (House)",
+      "list": "InterChamberMessages",
+      "order": 17,
+      "qualified": "House",
+      "spine": false,
+      "text": "Consideration of Senate amendments",
+      "text_fr": "Étude des amendements du Sénat"
+    },
+    {
+      "chamber_org": 1,
+      "date": "2026-06-12",
+      "key": "1-797423826f09b180",
+      "label": "Concurrence in the motion respecting Senate amendments (House)",
+      "list": "InterChamberMessages",
+      "order": 18,
+      "qualified": "House",
+      "spine": true,
+      "text": "Concurrence in the motion respecting Senate amendments",
+      "text_fr": "Adoption de la motion relative aux amendements du Sénat"
+    },
+    {
+      "chamber_org": 1,
+      "date": "2026-06-12",
+      "key": "1-8900b0f1fe58c8c2",
+      "label": "Consideration of Senate amendments (House)",
+      "list": "InterChamberMessages",
+      "order": 19,
+      "qualified": "House",
+      "spine": false,
+      "text": "Consideration of Senate amendments",
+      "text_fr": "Étude des amendements du Sénat"
+    },
+    {
+      "chamber_org": 1,
+      "date": "2026-06-12",
+      "key": "1-0a5a603a2eb6b56c",
+      "label": "Message sent to the Senate (House)",
+      "list": "InterChamberMessages",
+      "order": 20,
+      "qualified": "House",
+      "spine": false,
+      "text": "Message sent to the Senate",
+      "text_fr": "Message envoyé au Sénat"
+    },
+    {
+      "chamber_org": 2,
+      "date": "2026-06-15",
+      "key": "1-447acc895addc33e",
+      "label": "The Senate does not insist on its amendment(s) (Senate)",
+      "list": "InterChamberMessages",
+      "order": 21,
+      "qualified": "Senate",
+      "spine": true,
+      "text": "The Senate does not insist on its amendment(s)",
+      "text_fr": "Le Sénat n’insiste pas sur ses amendements"
+    },
+    {
+      "chamber_org": 2,
+      "date": "2026-06-15",
+      "key": "1-cce47b38341810b2",
+      "label": "Consideration of House of Commons amendments (Senate)",
+      "list": "InterChamberMessages",
+      "order": 22,
+      "qualified": "Senate",
+      "spine": false,
+      "text": "Consideration of House of Commons amendments",
+      "text_fr": "Étude des amendements de la Chambre des communes"
+    },
+    {
+      "chapter": "S.C. 2026, c. 11",
+      "code": 60149,
+      "date": "2026-06-15",
+      "key": "1-1046111e1fdbf562",
+      "label": "Royal assent",
+      "list": "RoyalAssent",
+      "order": 23,
+      "sittings": [
+        "83"
+      ],
+      "spine": true,
+      "stage": 60050,
+      "text": "Royal assent",
+      "text_fr": "Sanction royale"
+    }
+  ],
+  "holds_full_record": true,
+  "key": "ca/45-1-c-14",
+  "parl_session": "45-1",
+  "polity": "ca",
+  "record_opens": "introduction",
+  "reference": "C-14",
+  "slug": "45-1-c-14",
+  "v": 1
+}

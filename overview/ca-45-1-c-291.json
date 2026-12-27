@@ -1,0 +1,13 @@
+{
+  "lead": "Elizabeth May, Member of Parliament",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-06-17"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

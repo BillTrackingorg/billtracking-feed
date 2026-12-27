@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "JUST",
+      "name": "Standing Committee on Justice and Human Rights"
+    }
+  ],
+  "lead": "Hon. Leo Housakos, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-09-23"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

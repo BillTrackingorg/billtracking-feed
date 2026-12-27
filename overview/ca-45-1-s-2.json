@@ -1,0 +1,25 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "INAN",
+      "name": "Standing Committee on Indigenous and Northern Affairs"
+    },
+    {
+      "chamber": "Senate",
+      "code": "APPA",
+      "name": "Standing Senate Committee on Indigenous Peoples"
+    }
+  ],
+  "lead": "Marc Gold, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-05-29"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

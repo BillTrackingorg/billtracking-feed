@@ -1,0 +1,23 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "WHOL",
+      "name": "Committee of the Whole"
+    }
+  ],
+  "law": "S.C. 2025, c. 4",
+  "lead": "Hon. Shafqat Ali, President of the Treasury Board",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "first_reading",
+    "on": "2025-06-17"
+  },
+  "status": {
+    "closed": true,
+    "how": "law",
+    "on": "2025-06-26"
+  },
+  "v": 1
+}

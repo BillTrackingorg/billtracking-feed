@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "Senate",
+      "code": "RIDR",
+      "name": "Standing Senate Committee on Human Rights"
+    }
+  ],
+  "lead": "Hon. Leo Housakos, Senator",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-06-09"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

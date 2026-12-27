@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "CHPC",
+      "name": "Standing Committee on Canadian Heritage"
+    }
+  ],
+  "lead": "Hon. Marc Miller, Minister of Canadian Identity and Culture and Minister responsible for Official Languages",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-06-10"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

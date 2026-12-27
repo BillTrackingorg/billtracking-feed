@@ -1,0 +1,28 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "JUST",
+      "name": "Standing Committee on Justice and Human Rights"
+    },
+    {
+      "chamber": "Senate",
+      "code": "LCJC",
+      "name": "Standing Senate Committee on Legal and Constitutional Affairs"
+    }
+  ],
+  "law": "S.C. 2026, c. 11",
+  "lead": "Hon. Sean Fraser, Minister of Justice",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-10-23"
+  },
+  "status": {
+    "closed": true,
+    "how": "law",
+    "on": "2026-06-15"
+  },
+  "v": 1
+}

@@ -1,0 +1,28 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "HESA",
+      "name": "Standing Committee on Health"
+    },
+    {
+      "chamber": "Senate",
+      "code": "RIDR",
+      "name": "Standing Senate Committee on Human Rights"
+    }
+  ],
+  "law": "S.C. 2026, c. 26",
+  "lead": "Ziad Aboultaif, Member of Parliament",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-09-22"
+  },
+  "status": {
+    "closed": true,
+    "how": "law",
+    "on": "2026-11-19"
+  },
+  "v": 1
+}

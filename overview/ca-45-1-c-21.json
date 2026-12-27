@@ -1,0 +1,20 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "INAN",
+      "name": "Standing Committee on Indigenous and Northern Affairs"
+    }
+  ],
+  "lead": "Hon. Rebecca Alty, Minister of Crown-Indigenous Relations",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "first_reading",
+    "on": "2026-02-12"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

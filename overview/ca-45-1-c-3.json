@@ -1,0 +1,28 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "CIMM",
+      "name": "Standing Committee on Citizenship and Immigration"
+    },
+    {
+      "chamber": "Senate",
+      "code": "SOCI",
+      "name": "Standing Senate Committee on Social Affairs, Science and Technology"
+    }
+  ],
+  "law": "S.C. 2025, c. 5",
+  "lead": "Hon. Lena Metlege Diab, Minister of Immigration, Refugees and Citizenship",
+  "parl_session": "45-1",
+  "session": "ongoing",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-06-05"
+  },
+  "status": {
+    "closed": true,
+    "how": "law",
+    "on": "2025-11-20"
+  },
+  "v": 1
+}
