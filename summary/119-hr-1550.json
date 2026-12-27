@@ -1,14 +1,14 @@
 {
-  "confirmed": "2026-12-04T09:44:47Z",
+  "confirmed": "2026-12-27T19:40:05Z",
   "summary": {
     "ai": {
-      "fp": "c9d4ff4570354733de30152e8d7e0871a0d676a577f3bf5b0d70cffe12f04659",
+      "fp": "7010d0e95821159385f4ec1b8828dffda2638035e5dd8462a9004d282efd8f00",
       "model": "claude-haiku-5-5",
-      "text": "This bill renames the Saratoga National Historical Park, located in Stillwater, New York, as the Saratoga National Battlefield Park."
+      "text": "This measure renames the Saratoga National Historical Park, located in Stillwater, New York, as the Saratoga National Battlefield Park."
     },
-    "label": "Congressional Research Service, Introduced in House",
-    "text": "Strengthening America’s Turning Point Act\nThis bill renames the Saratoga National Historical Park, located in Stillwater, New York, as Saratoga National Battlefield Park.",
-    "version": "Introduced in House"
+    "label": "Congressional Research Service, Public Law",
+    "text": "Strengthening America’s Turning Point Act\nThis act renames the Saratoga National Historical Park, located in Stillwater, New York, as Saratoga National Battlefield Park.",
+    "version": "Public Law"
   },
   "v": 1
 }
