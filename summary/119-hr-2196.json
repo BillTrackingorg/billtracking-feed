@@ -1,14 +1,14 @@
 {
-  "confirmed": "2026-12-17T23:36:13Z",
+  "confirmed": "2026-12-27T23:46:58Z",
   "summary": {
     "ai": {
-      "fp": "b03428abfb3403382d63a7920c22de2655e690dd777dfa2dcf11fbb266f7a71f",
+      "fp": "8b22a513f26ee73b097bee32dfcc4b1f7e9b55d87a7efdc0d594ff926c4c4c34",
       "model": "claude-haiku-5-5",
-      "text": "This bill renews the authority of the National Emergency Medical Services Memorial Foundation to build a monument in Washington, DC, honoring the dedication and service of emergency medical workers. That permission ends seven years after the bill becomes law."
+      "text": "This act renews the authority of the National Emergency Medical Services Memorial Foundation to build a monument in Washington, DC, to honor the dedication and service of emergency medical workers. That authority runs for seven years and then ends."
     },
-    "label": "Congressional Research Service, Reported to House",
-    "text": "National Emergency Medical Services Memorial Extension Act\nThis bill reauthorizes the National Emergency Medical Services Memorial Foundation to establish in Washington, DC, a monument to commemorate the commitment and service represented by emergency medical services. This authorization expires seven years after enactment of the bill.",
-    "version": "Reported to House"
+    "label": "Congressional Research Service, Public Law",
+    "text": "National Emergency Medical Services Memorial Extension Act\nThis act reauthorizes the National Emergency Medical Services Memorial Foundation to establish in Washington, DC, a monument to commemorate the commitment and service represented by emergency medical services. This authorization expires in seven years.",
+    "version": "Public Law"
   },
   "v": 1
 }
