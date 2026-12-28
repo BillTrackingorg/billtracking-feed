@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "11270",
- "built_at": "2026-12-28T06:09:21+00:00",
- "source_count": 32,
+ "built_at": "2026-12-28T16:25:13+00:00",
+ "source_count": 34,
  "holds_full_record": true,
  "entries": [
   {
@@ -510,7 +510,7 @@
   {
    "order": 25,
    "date": "2026-12-18",
-   "text": "Considered by Senate.",
+   "text": "Considered by Senate. (consideration: CR S6701-6702)",
    "core": "Considered by Senate",
    "code": null,
    "source": "Senate",
@@ -605,6 +605,26 @@
    "qualified": null,
    "lead": true,
    "emoji": "📌",
+   "vote": null
+  },
+  {
+   "order": 30,
+   "date": "2026-12-23",
+   "text": "Signed by President.",
+   "core": "Signed by President",
+   "code": "36000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "signed",
+   "label": "Signed by Pres. Trump",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-2d8c9a7bcf324a18",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "📜✍️",
    "vote": null
   }
  ]
