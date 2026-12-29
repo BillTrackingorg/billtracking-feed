@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-29T22:41:48Z",
+  "summary": {
+    "ai": {
+      "fp": "c06d5212f7244ccb2669783abd72d3aeef19d50c69e70f00527a83c5f9d6f27f",
+      "model": "claude-haiku-5-5",
+      "text": "This bill changes how Medicare pays for certain long-term care hospital stays. Normally, when a patient's stay at a long-term care hospital does not qualify for the special long-term care payment rate, Medicare pays the lower of two amounts: the standard acute care hospital rate, or the full cost of the stay. This lower amount is called the site-neutral rate. The bill adds more kinds of stays that are exempt from this lower rate.\n\nUnder the bill, stays that end in discharge from a long-term care hospital are exempt from the site-neutral rate if the patient meets specified high-acuity criteria, meaning the patient is very seriously ill. A stay also qualifies for the exemption if the patient received certain intensive care or ventilator services at a critical access hospital right before the long-term care hospital stay.\n\nThese exemptions apply to discharges that occur on or after October 1, 2026.\n\nThe bill also extends an existing adjustment that lowers the site-neutral payment rate, keeping it in place through fiscal year 2032."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Securing Access to Care for Seniors in Critical Condition Act of 2025\nThis bill exempts additional types of hospital stays from the Medicare site-neutral payment rate for long-term care hospitals (LTCHs) and extends certain adjustments to the payment rate. (The site-neutral rate is the lower of Medicare’s acute care hospital payment rate under the inpatient prospective payment system or 100% of the cost of the stay. LTCH stays that do not qualify for the specialized LTCH payment rate under Medicare are instead paid at the lower, site-neutral rate.)\nSpecifically, the bill exempts discharges from LTCHs from the site-neutral payment rate if the discharge meets specified high acuity criteria. It also allows discharges to qualify for the exemption if certain intensive care or ventilator services were furnished by a critical access hospital immediately prior to the LTCH stay. These exemptions apply to discharges that occur on or after October 1, 2026.\nThe bill additionally extends an adjustment that reduces the site-neutral payment rate through FY2032.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

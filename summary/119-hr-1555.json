@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-29T22:40:50Z",
+  "summary": {
+    "ai": {
+      "fp": "bab59622fc58edca22b6b81b8a66ec92139d41b529a89eeb344a471236ee1ac1",
+      "model": "claude-haiku-5-5",
+      "text": "This bill would let oil and gas companies drill and do related work on privately owned land without getting a federal drilling permit, as long as the underlying minerals are mostly not owned by the federal government. Specifically, the federal Bureau of Land Management could not require a federal permit if less than half of the underground minerals being reached are federally owned and the company gives the agency a state permit for the work.\n\nActivities covered by this exemption would not count as major federal actions under the National Environmental Policy Act, so they would not need the environmental review that law normally requires. They would also be exempt from federal review requirements under the National Historic Preservation Act and the Endangered Species Act.\n\nThe bill does not apply to Indian lands."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Bureau of Land Management Mineral Spacing Act\nThis bill exempts certain oil and gas exploration and production activities from permit and environmental review requirements. This exemption applies to activities conducted on nonfederal surface estates located on partially federally-held mineral rights.\nSpecifically, the bill prohibits the Bureau of Land Management (BLM) from requiring an operator to obtain a federal drilling permit under the Mineral Leasing Act for oil and gas exploration and production activities conducted on a nonfederal surface estate if (1) less than 50% of the subsurface mineral estate to be accessed by the proposed action is federally owned, and (2) the operator submits to the BLM a state permit to conduct such activities on the nonfederal surface estate.\nThose activities are not considered to be a major federal action under the National Environmental Policy Act of 1969 (NEPA), and thus are exempt from environmental review requirements under NEPA. Further, those activities are exempt from requirements for federal actions under the National Historic Preservation Act of 1966 and the Endangered Species Act of 1973.\nThe bill does not apply to Indian lands.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}

@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hjres",
  "billNumber": "228",
- "built_at": "2026-12-27T23:48:15+00:00",
+ "built_at": "2026-12-29T22:46:35+00:00",
  "source_count": 16,
  "holds_full_record": true,
  "entries": [
@@ -210,7 +210,7 @@
   {
    "order": 10,
    "date": "2026-12-20",
-   "text": "Passed Senate without amendment by Unanimous Consent.",
+   "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6841)",
    "core": "Passed Senate without amendment by Unanimous Consent",
    "code": null,
    "source": "Senate",

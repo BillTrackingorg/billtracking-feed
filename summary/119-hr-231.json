@@ -1,0 +1,14 @@
+{
+  "confirmed": "2026-12-29T22:41:13Z",
+  "summary": {
+    "ai": {
+      "fp": "b646a05febbffacfd22d7bd93973257c0a46627bc611ed7fca126dbb44a413b0",
+      "model": "claude-haiku-5-5",
+      "text": "This bill extends a program run by the Bureau of Reclamation through the 2026 fiscal year. The program consists of pilot projects meant to raise water levels in the Upper Colorado River Basin and in Lake Mead, which have been falling because of drought."
+    },
+    "label": "Congressional Research Service, Introduced in House",
+    "text": "Colorado River Basin System Conservation Extension Act of 2025\nThis bill extends through FY2026 the Bureau of Reclamation's pilot projects to increase water levels in the Upper Colorado River Basin and Lake Mead due to drought conditions.",
+    "version": "Introduced in House"
+  },
+  "v": 1
+}
