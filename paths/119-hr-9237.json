@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "9237",
- "built_at": "2026-12-28T06:15:05+00:00",
- "source_count": 34,
+ "built_at": "2026-12-29T01:04:07+00:00",
+ "source_count": 36,
  "holds_full_record": true,
  "entries": [
   {
@@ -625,6 +625,26 @@
    "qualified": null,
    "lead": true,
    "emoji": "📌",
+   "vote": null
+  },
+  {
+   "order": 31,
+   "date": "2026-12-28",
+   "text": "Signed by President.",
+   "core": "Signed by President",
+   "code": "36000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "signed",
+   "label": "Signed by Pres. Trump",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-a8d60bb3a43ae9fd",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "📜✍️",
    "vote": null
   }
  ]
