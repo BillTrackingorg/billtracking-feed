@@ -1,5 +1,14 @@
 {
-  "confirmed": "2026-12-22T19:12:31Z",
-  "summary": null,
+  "confirmed": "2026-12-29T16:31:33Z",
+  "summary": {
+    "ai": {
+      "fp": "267e1710b904d19d7bf6c921eebc684f4a52ff318a0481e4aea568d7e1114762",
+      "model": "claude-haiku-5-5",
+      "text": "This bill asks two federal departments, the Department of Agriculture and the Department of the Interior, to create a plan for using livestock grazing as a way to lower the risk of wildfires. The plan must be published online for the public to see."
+    },
+    "label": "Congressional Research Service, Reported to Senate",
+    "text": "Strategic Grazing to Reduce Risk of Wildfire Act\nThis bill directs the Department of Agriculture and the Department of the Interior to develop and post online a strategy to utilize livestock grazing as a wildfire risk reduction tool.",
+    "version": "Reported to Senate"
+  },
   "v": 1
 }

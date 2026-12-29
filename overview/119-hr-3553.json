@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsag00",
+      "name": "Agriculture"
+    },
+    {
+      "chamber": "House",
+      "code": "hsii00",
+      "name": "Natural Resources"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Dave Min (D-CA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-05-21"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

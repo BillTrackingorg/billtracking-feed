@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsas00",
+      "name": "Armed Services"
+    },
+    {
+      "chamber": "House",
+      "code": "hsii00",
+      "name": "Natural Resources"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Gabe Vasquez (D-NM)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-07-02"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}
