@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "2252",
- "built_at": "2026-12-28T06:14:13+00:00",
+ "built_at": "2026-12-30T03:35:12+00:00",
  "source_count": 21,
  "holds_full_record": true,
  "entries": [
@@ -290,7 +290,7 @@
   {
    "order": 14,
    "date": "2026-12-18",
-   "text": "Measure laid before Senate by unanimous consent.",
+   "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6734)",
    "core": "Measure laid before Senate by unanimous consent",
    "code": null,
    "source": "Senate",

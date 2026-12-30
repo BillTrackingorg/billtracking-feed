@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "9600",
- "built_at": "2026-12-28T06:06:00+00:00",
+ "built_at": "2026-12-30T03:32:58+00:00",
  "source_count": 26,
  "holds_full_record": true,
  "entries": [
@@ -430,7 +430,7 @@
   {
    "order": 21,
    "date": "2026-12-20",
-   "text": "Passed Senate with an amendment by Unanimous Consent.",
+   "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6853)",
    "core": "Passed Senate with an amendment by Unanimous Consent",
    "code": null,
    "source": "Senate",

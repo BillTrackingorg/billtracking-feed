@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "hr",
  "billNumber": "3937",
- "built_at": "2026-12-28T06:13:24+00:00",
+ "built_at": "2026-12-30T03:35:06+00:00",
  "source_count": 26,
  "holds_full_record": true,
  "entries": [
@@ -410,7 +410,7 @@
   {
    "order": 20,
    "date": "2026-12-18",
-   "text": "Passed Senate with amendments by Unanimous Consent.",
+   "text": "Passed Senate with amendments by Unanimous Consent. (consideration: CR S6758)",
    "core": "Passed Senate with amendments by Unanimous Consent",
    "code": null,
    "source": "Senate",

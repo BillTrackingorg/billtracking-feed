@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "sres",
  "billNumber": "763",
- "built_at": "2026-12-28T06:06:39+00:00",
+ "built_at": "2026-12-30T03:33:13+00:00",
  "source_count": 7,
  "holds_full_record": true,
  "entries": [
@@ -110,7 +110,7 @@
   {
    "order": 5,
    "date": "2026-12-20",
-   "text": "Resolution agreed to in Senate with an amendment and an amended preamble by Unanimous Consent.",
+   "text": "Resolution agreed to in Senate with an amendment and an amended preamble by Unanimous Consent. (consideration: CR S6843-6844)",
    "core": "Resolution agreed to in Senate with an amendment and an amended preamble by Unanimous Consent",
    "code": null,
    "source": "Senate",

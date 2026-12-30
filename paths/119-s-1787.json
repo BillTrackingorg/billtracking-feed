@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "1787",
- "built_at": "2026-12-28T06:14:06+00:00",
+ "built_at": "2026-12-30T03:35:12+00:00",
  "source_count": 11,
  "holds_full_record": true,
  "entries": [
@@ -130,7 +130,7 @@
   {
    "order": 6,
    "date": "2026-12-18",
-   "text": "Passed Senate without amendment by Unanimous Consent.",
+   "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6734-6737; text: CR S6734-6737)",
    "core": "Passed Senate without amendment by Unanimous Consent",
    "code": null,
    "source": "Senate",
