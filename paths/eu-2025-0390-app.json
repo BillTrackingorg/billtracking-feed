@@ -5,13 +5,13 @@
  "year": "2025",
  "number": "0390",
  "ptype": "APP",
- "built_at": "2026-12-25T23:05:53+00:00",
+ "built_at": "2026-12-30T23:55:31+00:00",
  "source": "oeil-key-events",
  "source_count": 7,
  "holds_full_record": true,
  "overrides_applied": null,
- "texture_count": null,
- "texture_source": null,
+ "texture_count": 1,
+ "texture_source": "cellar-authority-events",
  "entries": [
   {
    "order": 0,
@@ -124,6 +124,27 @@
    "subordinate": null,
    "key": "1-980b76aab918fefa",
    "emoji": null
+  },
+  {
+   "order": 7,
+   "date": "2026-07-17",
+   "text": "Publication in the Official Journal",
+   "doc": null,
+   "code": "PUB_OJ",
+   "src": "cellar",
+   "family": "oj_published",
+   "label": "Publication in the Official Journal",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": "Verified by one of two sources",
+   "spine": true,
+   "subordinate": null,
+   "key": "1-524d0d87f993958c",
+   "emoji": "📜",
+   "linked_posts": [
+    "2026-07-17T06:10"
+   ]
   }
  ]
 }

@@ -5,13 +5,13 @@
  "year": "2023",
  "number": "0441",
  "ptype": "CNS",
- "built_at": "2026-12-26T22:16:21+00:00",
+ "built_at": "2026-12-30T23:53:42+00:00",
  "source": "oeil-key-events",
  "source_count": 10,
  "holds_full_record": true,
  "overrides_applied": null,
- "texture_count": null,
- "texture_source": null,
+ "texture_count": 2,
+ "texture_source": "cellar-authority-events",
  "entries": [
   {
    "order": 0,
@@ -172,6 +172,48 @@
    "subordinate": null,
    "key": "1-2ae566187031a84b",
    "emoji": null
+  },
+  {
+   "order": 10,
+   "date": "2026-12-14",
+   "text": "Adoption of the legislative act",
+   "doc": null,
+   "code": "ADP_FRM_byCONSIL",
+   "src": "cellar",
+   "family": "council_adoption",
+   "label": "Adoption of the legislative act",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": "Verified by one of two sources",
+   "spine": true,
+   "subordinate": null,
+   "key": "1-9bc4355393f95a8f",
+   "emoji": "✅",
+   "linked_posts": [
+    "2026-12-16T12:26"
+   ]
+  },
+  {
+   "order": 11,
+   "date": "2026-12-16",
+   "text": "Publication in the Official Journal",
+   "doc": null,
+   "code": "PUB_OJ",
+   "src": "cellar",
+   "family": "oj_published",
+   "label": "Publication in the Official Journal",
+   "tally": null,
+   "method_note": null,
+   "review_note": null,
+   "source_note": "Verified by one of two sources",
+   "spine": true,
+   "subordinate": null,
+   "key": "1-531940366f6ac867",
+   "emoji": "📜",
+   "linked_posts": [
+    "2026-12-30T23:50"
+   ]
   }
  ]
 }
