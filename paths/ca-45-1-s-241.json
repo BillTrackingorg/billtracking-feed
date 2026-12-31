@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-31T05:32:00Z",
+  "built_at": "2026-12-31T12:22:42Z",
   "count_words": {
     "house": "Yeas {yeas}, Nays {nays}",
     "house_paired": null,
@@ -19,7 +19,7 @@
         "36"
       ],
       "spine": true,
-      "stage": 60029,
+      "stage": 60038,
       "text": "Introduction and first reading",
       "text_fr": "Dépôt et première lecture"
     },
