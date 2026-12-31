@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "1874",
- "built_at": "2026-12-30T03:33:05+00:00",
+ "built_at": "2026-12-31T22:43:34+00:00",
  "source_count": 13,
  "holds_full_record": true,
  "entries": [
@@ -170,7 +170,7 @@
   {
    "order": 8,
    "date": "2026-12-19",
-   "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6776-6779; text of amendment in the nature of a substitute: CR S6778-6779)",
+   "text": "Passed Senate with an amendment by Unanimous Consent.",
    "core": "Passed Senate with an amendment by Unanimous Consent",
    "code": null,
    "source": "Senate",

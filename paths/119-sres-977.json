@@ -3,7 +3,7 @@
  "congress": 119,
  "billType": "sres",
  "billNumber": "977",
- "built_at": "2026-12-30T03:33:21+00:00",
+ "built_at": "2026-12-31T22:43:39+00:00",
  "source_count": 6,
  "holds_full_record": true,
  "entries": [
@@ -90,7 +90,7 @@
   {
    "order": 4,
    "date": "2026-12-20",
-   "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S6843)",
+   "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent.",
    "core": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent",
    "code": null,
    "source": "Senate",
