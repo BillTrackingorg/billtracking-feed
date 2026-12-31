@@ -3,8 +3,8 @@
  "congress": 119,
  "billType": "s",
  "billNumber": "5848",
- "built_at": "2026-12-30T03:34:09+00:00",
- "source_count": 14,
+ "built_at": "2026-12-31T16:24:01+00:00",
+ "source_count": 16,
  "holds_full_record": true,
  "entries": [
   {
@@ -265,6 +265,26 @@
    "qualified": null,
    "lead": true,
    "emoji": "📌",
+   "vote": null
+  },
+  {
+   "order": 13,
+   "date": "2026-12-30",
+   "text": "Vetoed by President.",
+   "core": "Vetoed by President",
+   "code": "31000",
+   "source": "Library of Congress",
+   "chamber": null,
+   "family": "vetoed",
+   "label": "Vetoed by Pres. Trump",
+   "tally": null,
+   "spine": true,
+   "subordinate": null,
+   "key": "1-c633189f6d4bcdaf",
+   "stands_in": null,
+   "qualified": null,
+   "lead": true,
+   "emoji": "❌",
    "vote": null
   }
  ]
