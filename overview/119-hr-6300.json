@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsii00",
+      "name": "Natural Resources"
+    },
+    {
+      "chamber": "House",
+      "code": "hsag00",
+      "name": "Agriculture"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Harriet Hageman (R-WY)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-11-25"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

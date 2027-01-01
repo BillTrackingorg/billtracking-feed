@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsif00",
+      "name": "Energy and Commerce"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. John Joyce (R-PA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-11-17"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

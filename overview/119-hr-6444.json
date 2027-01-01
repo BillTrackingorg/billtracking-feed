@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsvr00",
+      "name": "Veterans' Affairs"
+    },
+    {
+      "chamber": "House",
+      "code": "hsas00",
+      "name": "Armed Services"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Ronny Jackson (R-TX)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-12-04"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

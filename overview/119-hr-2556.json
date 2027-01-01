@@ -1,0 +1,29 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsii00",
+      "name": "Natural Resources"
+    },
+    {
+      "chamber": "House",
+      "code": "hsif00",
+      "name": "Energy and Commerce"
+    },
+    {
+      "chamber": "House",
+      "code": "hsfa00",
+      "name": "Foreign Affairs"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Wesley Hunt (R-TX)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-04-01"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

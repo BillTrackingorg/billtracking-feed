@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsii00",
+      "name": "Natural Resources"
+    },
+    {
+      "chamber": "House",
+      "code": "hsas00",
+      "name": "Armed Services"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Paul Gosar (R-AZ)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-05-07"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

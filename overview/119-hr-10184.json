@@ -1,0 +1,34 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsba00",
+      "name": "Financial Services"
+    },
+    {
+      "chamber": "House",
+      "code": "hsju00",
+      "name": "Judiciary"
+    },
+    {
+      "chamber": "House",
+      "code": "hssm00",
+      "name": "Small Business"
+    },
+    {
+      "chamber": "House",
+      "code": "hsgo00",
+      "name": "Oversight and Government Reform"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Andy Barr (R-KY)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-08-31"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

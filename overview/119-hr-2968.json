@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hssm00",
+      "name": "Small Business"
+    },
+    {
+      "chamber": "House",
+      "code": "hsha00",
+      "name": "House Administration"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Roger Williams (R-TX)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-04-17"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

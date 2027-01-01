@@ -1,0 +1,44 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hshm00",
+      "name": "Homeland Security"
+    },
+    {
+      "chamber": "House",
+      "code": "hsgo00",
+      "name": "Oversight and Government Reform"
+    },
+    {
+      "chamber": "House",
+      "code": "hlig00",
+      "name": "Intelligence (Permanent Select)"
+    },
+    {
+      "chamber": "House",
+      "code": "hsif00",
+      "name": "Energy and Commerce"
+    },
+    {
+      "chamber": "House",
+      "code": "hsas00",
+      "name": "Armed Services"
+    },
+    {
+      "chamber": "House",
+      "code": "hsju00",
+      "name": "Judiciary"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Andrew Garbarino (R-NY)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-09-02"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsvr00",
+      "name": "Veterans' Affairs"
+    },
+    {
+      "chamber": "House",
+      "code": "hsas00",
+      "name": "Armed Services"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Abraham Hamadeh (R-AZ)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-01-15"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

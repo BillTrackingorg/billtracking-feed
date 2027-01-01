@@ -1,0 +1,34 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsed00",
+      "name": "Education and Workforce"
+    },
+    {
+      "chamber": "House",
+      "code": "hsba00",
+      "name": "Financial Services"
+    },
+    {
+      "chamber": "House",
+      "code": "hsii00",
+      "name": "Natural Resources"
+    },
+    {
+      "chamber": "House",
+      "code": "hsgo00",
+      "name": "Oversight and Government Reform"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Mark Harris (R-NC)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-07-09"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

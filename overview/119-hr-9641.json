@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsif00",
+      "name": "Energy and Commerce"
+    },
+    {
+      "chamber": "House",
+      "code": "hswm00",
+      "name": "Ways and Means"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Claudia Tenney (R-NY)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-07-13"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

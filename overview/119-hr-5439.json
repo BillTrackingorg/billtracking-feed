@@ -1,0 +1,19 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hswm00",
+      "name": "Ways and Means"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. James McGovern (D-MA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-09-17"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

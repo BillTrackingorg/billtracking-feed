@@ -1,0 +1,34 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsii00",
+      "name": "Natural Resources"
+    },
+    {
+      "chamber": "House",
+      "code": "hsag00",
+      "name": "Agriculture"
+    },
+    {
+      "chamber": "House",
+      "code": "hssy00",
+      "name": "Science, Space, and Technology"
+    },
+    {
+      "chamber": "House",
+      "code": "hspw00",
+      "name": "Transportation and Infrastructure"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Joe Neguse (D-CO)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-06-11"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

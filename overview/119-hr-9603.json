@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsed00",
+      "name": "Education and Workforce"
+    },
+    {
+      "chamber": "House",
+      "code": "hsfa00",
+      "name": "Foreign Affairs"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Joe Wilson (R-SC)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-07-09"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

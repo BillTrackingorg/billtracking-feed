@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsed00",
+      "name": "Education and Workforce"
+    },
+    {
+      "chamber": "House",
+      "code": "hswm00",
+      "name": "Ways and Means"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Glenn Grothman (R-WI)",
+  "start": {
+    "kind": "introduced",
+    "on": "2026-02-04"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

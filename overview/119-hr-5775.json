@@ -1,0 +1,24 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hsba00",
+      "name": "Financial Services"
+    },
+    {
+      "chamber": "House",
+      "code": "hsju00",
+      "name": "Judiciary"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Barry Loudermilk (R-GA)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-10-17"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}

@@ -1,0 +1,29 @@
+{
+  "committees": [
+    {
+      "chamber": "House",
+      "code": "hspw00",
+      "name": "Transportation and Infrastructure"
+    },
+    {
+      "chamber": "House",
+      "code": "hsju00",
+      "name": "Judiciary"
+    },
+    {
+      "chamber": "House",
+      "code": "hshm00",
+      "name": "Homeland Security"
+    }
+  ],
+  "congress": 119,
+  "lead": "Rep. Andrew Garbarino (R-NY)",
+  "start": {
+    "kind": "introduced",
+    "on": "2025-08-29"
+  },
+  "status": {
+    "closed": false
+  },
+  "v": 1
+}
